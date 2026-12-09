@@ -103,7 +103,7 @@
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [CC-Switch](https://github.com/farion1231/cc-switch) | 管理和切换 Claude Code、Codex、OpenCode 等 AI 编程助手的配置与账号 | `brew install --cask cc-switch` | Rust | MIT | 160k | 2026-12-08 |
-| [Zed](https://github.com/zed-industries/zed) | Rust 编写的高性能多人协作代码编辑器，内置 AI 辅助 [官网](https://zed.dev) | `brew install --cask zed` | Rust | GPL-3.0 / Apache-2.0 | 97k | 2026-12-08 |
+| [Zed](https://github.com/zed-industries/zed) | Rust 编写的高性能多人协作代码编辑器，内置 AI 辅助 [官网](https://zed.dev) | `brew install --cask zed` | Rust | GPL-3.0 / Apache-2.0 | 97k | 2026-12-09 |
 | [Tabby](https://github.com/Eugeny/tabby) | 跨平台终端，内置 SSH 连接、标签分屏与高度自定义 [官网](https://tabby.sh) | `brew install --cask tabby` | TypeScript | MIT | 76k | 2026-12-08 |
 | [Alacritty](https://github.com/alacritty/alacritty) | 基于 OpenGL 的高性能跨平台终端模拟器 | `brew install --cask alacritty` | Rust | Apache-2.0 | 67k | 2026-12-06 |
 | [Ghostty](https://github.com/ghostty-org/ghostty) | 由 Zig 编写的快速、原生、跨平台终端模拟器，原生支持 macOS [官网](https://ghostty.org) | `brew install --cask ghostty` | Zig | MIT | 65k | 2026-12-08 |
@@ -321,7 +321,7 @@
 | --- | --- |
 | 收录应用 | 174 |
 | 分类 | 12 |
-| Star 总数 | 3,113,775 |
+| Star 总数 | 3,113,787 |
 | 原生语言（Swift / ObjC / C / C++）实现 | 104 |
 | 超过一年未提交 | 7 |
 | 元数据同步时间 | 2026-12-09 |

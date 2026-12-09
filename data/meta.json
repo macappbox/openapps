@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:54:17.258Z",
+  "generatedAt": "2026-12-09T04:00:46.485Z",
   "note": "此文件由 scripts/sync-meta.mjs 自动生成，请勿手工修改",
   "repos": {
     "0xmassi/stik_app": {
@@ -119,7 +119,7 @@
       }
     },
     "chidiwilliams/buzz": {
-      "stars": 23374,
+      "stars": 23375,
       "license": "MIT",
       "language": "Python",
       "archived": false,
@@ -275,7 +275,7 @@
       }
     },
     "ethanyoq/pagekin": {
-      "stars": 3169,
+      "stars": 3170,
       "license": "GPL-3.0",
       "language": "TypeScript",
       "archived": false,
@@ -359,7 +359,7 @@
       }
     },
     "flameshot-org/flameshot": {
-      "stars": 31843,
+      "stars": 31844,
       "license": "GPL-3.0",
       "language": "C++",
       "archived": false,
@@ -519,7 +519,7 @@
       }
     },
     "handbrake/handbrake": {
-      "stars": 25288,
+      "stars": 25290,
       "license": null,
       "language": "C",
       "archived": false,
@@ -779,7 +779,7 @@
       "license": "GPL-3.0",
       "language": "Python",
       "archived": false,
-      "pushedAt": "2026-12-09T03:35:20Z",
+      "pushedAt": "2026-12-09T03:56:17Z",
       "lastRelease": {
         "tag": "v0.51.1",
         "url": "https://github.com/kovidgoyal/kitty/releases/tag/v0.51.1",
@@ -907,7 +907,7 @@
       }
     },
     "localsend/localsend": {
-      "stars": 102926,
+      "stars": 102929,
       "license": "Apache-2.0",
       "language": "Dart",
       "archived": false,
@@ -1027,7 +1027,7 @@
       }
     },
     "mintplex-labs/anything-llm": {
-      "stars": 69015,
+      "stars": 69017,
       "license": "MIT",
       "language": "JavaScript",
       "archived": false,
@@ -1331,7 +1331,7 @@
       }
     },
     "playcover/playcover": {
-      "stars": 12259,
+      "stars": 12260,
       "license": "GPL-3.0",
       "language": "Swift",
       "archived": false,
@@ -1343,7 +1343,7 @@
       }
     },
     "predidit/kazumi": {
-      "stars": 45575,
+      "stars": 45576,
       "license": "GPL-3.0",
       "language": "Dart",
       "archived": false,
@@ -1679,7 +1679,7 @@
       }
     },
     "sxyazi/yazi": {
-      "stars": 44007,
+      "stars": 44008,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
@@ -1867,7 +1867,7 @@
       "license": null,
       "language": "Rust",
       "archived": false,
-      "pushedAt": "2026-12-09T02:31:20Z",
+      "pushedAt": "2026-12-09T03:55:54Z",
       "lastRelease": {
         "tag": "20240203-110809-5046fc22",
         "url": "https://github.com/wezterm/wezterm/releases/tag/20240203-110809-5046fc22",
@@ -1951,7 +1951,7 @@
       "license": "MIT",
       "language": "Rust",
       "archived": false,
-      "pushedAt": "2026-12-09T03:49:46Z",
+      "pushedAt": "2026-12-09T03:55:16Z",
       "lastRelease": {
         "tag": "v0.21.2",
         "url": "https://github.com/yicheng47/runner/releases/tag/v0.21.2",
@@ -1987,7 +1987,7 @@
       "license": null,
       "language": "Rust",
       "archived": false,
-      "pushedAt": "2026-12-08T21:23:23Z",
+      "pushedAt": "2026-12-09T03:56:08Z",
       "lastRelease": {
         "tag": "v1.31.0",
         "url": "https://github.com/zed-industries/zed/releases/tag/v1.31.0",
@@ -1995,7 +1995,7 @@
       }
     },
     "zen-browser/desktop": {
-      "stars": 46229,
+      "stars": 46228,
       "license": "MPL-2.0",
       "language": "C++",
       "archived": false,
