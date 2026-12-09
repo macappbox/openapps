@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:00:46.485Z",
+  "generatedAt": "2026-12-09T04:04:06.350Z",
   "note": "此文件由 scripts/sync-meta.mjs 自动生成，请勿手工修改",
   "repos": {
     "0xmassi/stik_app": {
@@ -111,7 +111,7 @@
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
-      "pushedAt": "2026-12-09T03:34:01Z",
+      "pushedAt": "2026-12-09T04:02:48Z",
       "lastRelease": {
         "tag": "v2.2.7",
         "url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.7",
@@ -287,7 +287,7 @@
       }
     },
     "eugeny/tabby": {
-      "stars": 75763,
+      "stars": 75764,
       "license": "MIT",
       "language": "TypeScript",
       "archived": false,
@@ -323,7 +323,7 @@
       }
     },
     "farion1231/cc-switch": {
-      "stars": 159984,
+      "stars": 159985,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
@@ -907,7 +907,7 @@
       }
     },
     "localsend/localsend": {
-      "stars": 102929,
+      "stars": 102930,
       "license": "Apache-2.0",
       "language": "Dart",
       "archived": false,
@@ -1475,7 +1475,7 @@
       }
     },
     "rssnext/folo": {
-      "stars": 39462,
+      "stars": 39461,
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
@@ -1487,7 +1487,7 @@
       }
     },
     "rustdesk/rustdesk": {
-      "stars": 134134,
+      "stars": 134133,
       "license": "AGPL-3.0",
       "language": "Rust",
       "archived": false,
@@ -1691,7 +1691,7 @@
       }
     },
     "team-spotube/spotube": {
-      "stars": 51234,
+      "stars": 51235,
       "license": "AGPL-3.0",
       "language": "Kotlin",
       "archived": false,
@@ -1771,7 +1771,7 @@
       }
     },
     "tw93/mole": {
-      "stars": 77621,
+      "stars": 77622,
       "license": "GPL-3.0",
       "language": "Shell",
       "archived": false,
