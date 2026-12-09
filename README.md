@@ -189,7 +189,7 @@
 
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Blender](https://github.com/blender/blender) | 开源的三维建模、动画与渲染套件，macOS 上有原生版本 [官网](https://www.blender.org) | `brew install --cask blender` | C++ | GPL-3.0 | 23k | 2026-12-08 |
+| [Blender](https://github.com/blender/blender) | 开源的三维建模、动画与渲染套件，macOS 上有原生版本 [官网](https://www.blender.org) | `brew install --cask blender` | C++ | GPL-3.0 | 23k | 2026-12-09 |
 | [Krita](https://github.com/KDE/krita) | 面向插画与概念设计的开源数字绘画软件 [官网](https://krita.org) | `brew install --cask krita` | C++ | GPL-3.0 | 11k | 2026-12-09 |
 | [ImageOptim](https://github.com/ImageOptim/ImageOptim) | 无损压缩 PNG、JPEG、GIF 图片，并可清理元数据 [官网](https://imageoptim.com) | `brew install --cask imageoptim` | HTML | GPL-2.0 | 10k | 2026-07-13 |
 
@@ -199,7 +199,7 @@
 | --- | --- |
 | 收录应用 | 62 |
 | 分类 | 11 |
-| Star 总数 | 2,195,555 |
+| Star 总数 | 2,195,584 |
 | 原生语言（Swift / ObjC / C / C++）实现 | 27 |
 | 超过一年未提交 | 3 |
 | 元数据同步时间 | 2026-12-09 |
