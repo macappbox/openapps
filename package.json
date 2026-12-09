@@ -1,0 +1,18 @@
+{
+  "name": "openapps",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "macOS 开源应用收集：data/apps.json 为唯一数据源，README 与网页由脚本生成",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "sync": "node scripts/sync-meta.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "all": "npm run validate && npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

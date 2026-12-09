@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenApps · macOS 开源应用收集</title>
+<meta name="description" content="收录 62 个 macOS 开源应用，按分类整理，支持搜索与筛选。">
+<style>
+  :root {
+    --bg: #f6f8fa; --panel: #ffffff; --border: #d0d7de; --text: #1f2328; --muted: #656d76;
+    --accent: #0969da; --accent-soft: #ddf4ff; --star: #9a6700; --shadow: 0 1px 2px rgba(31,35,40,.06);
+    --radius: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117; --panel: #161b22; --border: #30363d; --text: #e6edf3; --muted: #8b949e;
+      --accent: #4493f8; --accent-soft: #121d2f; --star: #e3b341; --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Segoe UI", sans-serif;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { background: var(--panel); border-bottom: 1px solid var(--border); padding: 28px 20px 22px; }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -.01em; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 8px; }
+  .stat { background: var(--accent-soft); border-radius: 999px; padding: 3px 12px; font-size: 13px; }
+  main { padding: 20px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; position: sticky; top: 0; background: var(--bg); padding: 10px 0; z-index: 5; }
+  input[type=search], select {
+    background: var(--panel); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px; font-size: 14px; font-family: inherit;
+  }
+  input[type=search] { flex: 1 1 260px; min-width: 200px; }
+  input[type=search]:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .chip {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 999px;
+    padding: 5px 13px; font-size: 13px; cursor: pointer; color: var(--text); font-family: inherit;
+  }
+  .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  section { margin-bottom: 30px; }
+  section h2 { font-size: 19px; margin: 0 0 2px; }
+  section .desc { color: var(--muted); margin: 0 0 12px; font-size: 13px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px 16px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 8px;
+  }
+  .card h3 { margin: 0; font-size: 16px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card p { margin: 0; color: var(--muted); font-size: 13.5px; flex: 1; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 12.5px; color: var(--muted); align-items: center; }
+  .star { color: var(--star); font-weight: 600; }
+  .tag { background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 0 6px; font-size: 12px; }
+  .brew {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px;
+    background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px;
+    display: flex; justify-content: space-between; gap: 8px; align-items: center; cursor: pointer;
+  }
+  .brew span { color: var(--muted); }
+  .archived { color: #bf3989; font-size: 12px; }
+  .empty { color: var(--muted); padding: 40px 0; text-align: center; }
+  footer { border-top: 1px solid var(--border); padding: 20px; color: var(--muted); font-size: 13px; background: var(--panel); }
+  .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: #1f2328; color: #fff; padding: 8px 16px; border-radius: 8px; font-size: 13px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.show { opacity: .92; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>🍎 OpenApps · macOS 开源应用收集</h1>
+    <p class="sub">只收真正开源、装上就能用的 macOS 应用。数据源在 <a href="https://github.com/macappbox/openapps/blob/main/data/apps.json">data/apps.json</a>。</p>
+    <div class="stats">
+      <span class="stat">收录 <b id="stat-total"></b> 个应用</span>
+      <span class="stat"><b id="stat-stars"></b> Star</span>
+      <span class="stat">数据同步于 <b id="stat-date"></b></span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="toolbar">
+    <input type="search" id="q" placeholder="搜索应用名、简介、标签、语言…" autocomplete="off">
+    <select id="sort">
+      <option value="stars">按 Star 排序</option>
+      <option value="name">按名称排序</option>
+      <option value="recent">按最近提交排序</option>
+    </select>
+    <label style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px;">
+      <input type="checkbox" id="brew-only"> 仅看可用 Homebrew 安装
+    </label>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div id="list"></div>
+  <div class="empty" id="empty" hidden>没有匹配的应用，换个关键词试试。</div>
+</main>
+<footer>
+  <div class="wrap">
+    发现了好用的开源应用？<a href="https://github.com/macappbox/openapps/issues/new?template=submit-app.yml">提交一个</a> ·
+    <a href="https://github.com/macappbox/openapps">GitHub 仓库</a> ·
+    许可证以各项目仓库为准
+  </div>
+</footer>
+<div class="toast" id="toast">已复制</div>
+<script id="data" type="application/json">{"generatedAt":"2026-12-09","total":62,"totalStars":2195555,"categories":[{"id":"productivity","name":"效率工具","icon":"⚡","description":"窗口管理、剪贴板、启动器、菜单栏等提升日常效率的工具","count":8},{"id":"system","name":"系统与硬件","icon":"🖥️","description":"系统监控、显示器、鼠标触控板、清理与维护","count":7},{"id":"developer","name":"开发者工具","icon":"🛠️","description":"终端、编辑器、数据库客户端、调试与构建工具","count":10},{"id":"media","name":"影音播放与处理","icon":"🎬","description":"播放器、录屏、转码、音频编辑","count":9},{"id":"notes","name":"笔记与阅读","icon":"📚","description":"Markdown 编辑器、知识库、RSS 阅读器、电子书","count":6},{"id":"communication","name":"通讯与邮件","icon":"💬","description":"即时通讯、邮件客户端、团队协作","count":4},{"id":"ai","name":"AI 客户端","icon":"🤖","description":"本地大模型、AI 聊天与智能体客户端","count":4},{"id":"browser","name":"浏览器","icon":"🌐","description":"开源浏览器与网页工具","count":2},{"id":"security","name":"安全与网络","icon":"🔒","description":"防火墙、远程桌面、网络监控、传输工具","count":6},{"id":"utilities","name":"实用小工具","icon":"🧰","description":"文件传输、文件管理、格式转换等杂项工具","count":3},{"id":"design","name":"设计与图像","icon":"🎨","description":"图像处理、三维建模、截图与标注","count":3}],"apps":[{"name":"Ollama","repo":"ollama/ollama","url":"https://github.com/ollama/ollama","homepage":"https://ollama.com","category":"ai","description":"一条命令在本地运行 Llama、Qwen、Gemma 等开源大模型","tags":["本地模型","命令行"],"install":"brew install ollama","stars":189658,"license":"MIT","language":"Go","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"RustDesk","repo":"rustdesk/rustdesk","url":"https://github.com/rustdesk/rustdesk","homepage":"https://rustdesk.com","category":"security","description":"可自建服务器的远程桌面工具，TeamViewer 的开源替代","tags":["远程桌面","自托管"],"install":"brew install --cask rustdesk","stars":134117,"license":"AGPL-3.0","language":"Rust","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"LocalSend","repo":"localsend/localsend","url":"https://github.com/localsend/localsend","homepage":"https://localsend.org","category":"utilities","description":"局域网内跨设备互传文件与文本，不走云端、不联网","tags":["文件传输","局域网"],"install":"brew install --cask localsend","stars":102916,"license":"Apache-2.0","language":"Dart","archived":false,"stale":false,"pushedAt":"2026-12-05","release":null},{"name":"Zed","repo":"zed-industries/zed","url":"https://github.com/zed-industries/zed","homepage":"https://zed.dev","category":"developer","description":"Rust 编写的高性能多人协作代码编辑器，内置 AI 辅助","tags":["编辑器","协作"],"install":"brew install --cask zed","stars":96580,"license":"GPL-3.0 / Apache-2.0","language":"Rust","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"OBS Studio","repo":"obsproject/obs-studio","url":"https://github.com/obsproject/obs-studio","homepage":"https://obsproject.com","category":"media","description":"录屏与直播推流的事实标准，支持多场景与丰富插件","tags":["录屏","直播"],"install":"brew install --cask obs","stars":80741,"license":"GPL-2.0","language":"C","archived":false,"stale":false,"pushedAt":"2026-12-04","release":null},{"name":"Mole","repo":"tw93/Mole","url":"https://github.com/tw93/Mole","homepage":"https://mole.fit","category":"system","description":"开源的 Mac 清理与优化工具，提供命令行与原生应用两种形态","tags":["清理","卸载"],"install":"brew install mole","stars":77613,"license":"GPL-3.0","language":"Shell","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"AnythingLLM","repo":"Mintplex-Labs/anything-llm","url":"https://github.com/Mintplex-Labs/anything-llm","homepage":"https://anythingllm.com","category":"ai","description":"把私有文档接入大模型的本地知识库应用，支持多种向量库与模型","tags":["知识库","RAG"],"install":"brew install --cask anythingllm","stars":69013,"license":"MIT","language":"JavaScript","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"Alacritty","repo":"alacritty/alacritty","url":"https://github.com/alacritty/alacritty","homepage":null,"category":"developer","description":"基于 OpenGL 的高性能跨平台终端模拟器","tags":["终端","Rust"],"install":"brew install --cask alacritty","stars":66567,"license":"Apache-2.0","language":"Rust","archived":false,"stale":false,"pushedAt":"2026-12-06","release":null},{"name":"Ghostty","repo":"ghostty-org/ghostty","url":"https://github.com/ghostty-org/ghostty","homepage":"https://ghostty.org","category":"developer","description":"由 Zig 编写的快速、原生、跨平台终端模拟器，原生支持 macOS","tags":["终端","Zig"],"install":"brew install --cask ghostty","stars":65072,"license":"MIT","language":"Zig","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"MarkText","repo":"marktext/marktext","url":"https://github.com/marktext/marktext","homepage":"https://marktext.app","category":"notes","description":"简洁优雅的实时预览 Markdown 编辑器","tags":["Markdown","编辑器"],"install":"brew install --cask mark-text","stars":64768,"license":"MIT","language":"TypeScript","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"Pake","repo":"tw93/Pake","url":"https://github.com/tw93/Pake","homepage":null,"category":"developer","description":"一条命令把任意网页打包成轻量的桌面应用，体积远小于 Electron","tags":["网页转应用","Rust"],"install":"brew install pake","stars":64336,"license":"GPL-3.0","language":"Rust","archived":false,"stale":false,"pushedAt":"2026-12-07","release":null},{"name":"Joplin","repo":"laurent22/joplin","url":"https://github.com/laurent22/joplin","homepage":"https://joplinapp.org","category":"notes","description":"端到端加密的笔记与待办应用，支持自建同步服务","tags":["笔记","加密"],"install":"brew install --cask joplin","stars":57536,"license":"AGPL-3.0","language":"TypeScript","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"Cherry Studio","repo":"CherryHQ/cherry-studio","url":"https://github.com/CherryHQ/cherry-studio","homepage":"https://cherry-ai.com","category":"ai","description":"支持多家大模型服务的桌面 AI 客户端，可自建知识库与智能体","tags":["AI 聊天","多模型"],"install":"brew install --cask cherry-studio","stars":54252,"license":"AGPL-3.0","language":"TypeScript","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"Spotube","repo":"team-spotube/spotube","url":"https://github.com/team-spotube/spotube","homepage":null,"category":"media","description":"开源的 Spotify 客户端，无需账号即可播放，跨平台","tags":["音乐"],"install":null,"stars":51234,"license":"AGPL-3.0","language":"Kotlin","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"IINA","repo":"iina/iina","url":"https://github.com/iina/iina","homepage":"https://iina.io","category":"media","description":"为 macOS 打造的现代视频播放器，基于 mpv，界面原生","tags":["播放器","视频"],"install":"brew install --cask iina","stars":47481,"license":"GPL-3.0","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"LosslessCut","repo":"mifi/lossless-cut","url":"https://github.com/mifi/lossless-cut","homepage":null,"category":"media","description":"不重新编码即可无损剪切、合并音视频文件","tags":["剪辑","无损"],"install":"brew install --cask losslesscut","stars":46863,"license":"GPL-2.0","language":"TypeScript","archived":false,"stale":false,"pushedAt":"2026-12-07","release":null},{"name":"Jan","repo":"janhq/jan","url":"https://github.com/janhq/jan","homepage":"https://jan.ai","category":"ai","description":"本地优先的 AI 助手，可离线运行开源大模型","tags":["本地模型","离线"],"install":"brew install --cask jan","stars":46543,"license":"Apache-2.0","language":"Rust","archived":false,"stale":false,"pushedAt":"2026-11-23","release":null},{"name":"Zen Browser","repo":"zen-browser/desktop","url":"https://github.com/zen-browser/desktop","homepage":"https://zen-browser.app","category":"browser","description":"基于 Firefox 的高可定制浏览器，主打侧边栏与分屏工作流","tags":["Firefox","可定制"],"install":"brew install --cask zen","stars":46229,"license":"MPL-2.0","language":"C++","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"Logseq","repo":"logseq/logseq","url":"https://github.com/logseq/logseq","homepage":"https://logseq.com","category":"notes","description":"面向知识管理的双链大纲笔记工具，支持本地 Markdown 文件","tags":["知识库","双链"],"install":"brew install --cask logseq","stars":45836,"license":"AGPL-3.0","language":"Clojure","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"Kazumi","repo":"Predidit/Kazumi","url":"https://github.com/Predidit/Kazumi","homepage":null,"category":"media","description":"基于自定义规则的番剧采集与在线观看应用，支持弹幕","tags":["动漫","播放器"],"install":null,"stars":45569,"license":"GPL-3.0","language":"Dart","archived":false,"stale":false,"pushedAt":"2026-12-07","release":null},{"name":"Yazi","repo":"sxyazi/yazi","url":"https://github.com/sxyazi/yazi","homepage":null,"category":"developer","description":"Rust 编写的极速终端文件管理器，异步 I/O、预览能力丰富","tags":["文件管理","终端"],"install":"brew install yazi","stars":44003,"license":"MIT","language":"Rust","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"Stats","repo":"exelban/stats","url":"https://github.com/exelban/stats","homepage":null,"category":"system","description":"菜单栏里的 macOS 系统监控：CPU、内存、磁盘、网络、温度、风扇","tags":["系统监控","菜单栏"],"install":"brew install --cask stats","stars":43916,"license":"MIT","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"Sniffnet","repo":"GyulyVGC/sniffnet","url":"https://github.com/GyulyVGC/sniffnet","homepage":"https://sniffnet.net","category":"security","description":"图形化的网络流量监控工具，界面直观好看","tags":["网络监控"],"install":"brew install sniffnet","stars":43754,"license":"Apache-2.0","language":"Rust","archived":false,"stale":false,"pushedAt":"2026-12-05","release":null},{"name":"kitty","repo":"kovidgoyal/kitty","url":"https://github.com/kovidgoyal/kitty","homepage":"https://sw.kovidgoyal.net/kitty/","category":"developer","description":"基于 GPU 加速的终端模拟器，支持图片显示、连字与分屏布局","tags":["终端","GPU"],"install":"brew install --cask kitty","stars":36108,"license":"GPL-3.0","language":"Python","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"MonitorControl","repo":"MonitorControl/MonitorControl","url":"https://github.com/MonitorControl/MonitorControl","homepage":null,"category":"system","description":"用键盘快捷键或 Apple 键盘调节外接显示器的亮度与音量","tags":["显示器","亮度"],"install":"brew install --cask monitorcontrol","stars":34958,"license":"MIT","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-10-14","release":null},{"name":"Rectangle","repo":"rxhanson/Rectangle","url":"https://github.com/rxhanson/Rectangle","homepage":"https://rectangleapp.com","category":"productivity","description":"用快捷键和屏幕边缘吸附来移动、缩放窗口，Spectacle 的现代替代品","tags":["窗口管理","快捷键"],"install":"brew install --cask rectangle","stars":30477,"license":"MIT","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-12-07","release":null},{"name":"Ice","repo":"jordanbaird/Ice","url":"https://github.com/jordanbaird/Ice","homepage":null,"category":"productivity","description":"强大的菜单栏管理器，可隐藏、折叠分组菜单栏图标","tags":["菜单栏"],"install":"brew install --cask jordanbaird-ice","stars":30186,"license":"GPL-3.0","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-10-06","release":null},{"name":"WezTerm","repo":"wezterm/wezterm","url":"https://github.com/wezterm/wezterm","homepage":null,"category":"developer","description":"Rust 编写的跨平台终端与多路复用器，配置能力极强","tags":["终端","Rust"],"install":"brew install --cask wezterm","stars":29879,"license":"MIT","language":"Rust","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"calibre","repo":"kovidgoyal/calibre","url":"https://github.com/kovidgoyal/calibre","homepage":"https://calibre-ebook.com","category":"notes","description":"电子书管理与格式转换工具，支持书库同步到设备","tags":["电子书","转换"],"install":"brew install --cask calibre","stars":26655,"license":"GPL-3.0","language":"Python","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"HandBrake","repo":"HandBrake/HandBrake","url":"https://github.com/HandBrake/HandBrake","homepage":"https://handbrake.fr","category":"media","description":"图形化的视频转码工具，适合批量压缩与格式转换","tags":["转码","视频"],"install":"brew install --cask handbrake-app","stars":25285,"license":"GPL-2.0","language":"C","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"AeroSpace","repo":"nikitabobko/AeroSpace","url":"https://github.com/nikitabobko/AeroSpace","homepage":null,"category":"productivity","description":"面向开发者的平铺式窗口管理器，配置即代码，键盘优先","tags":["平铺窗口","键盘优先"],"install":null,"stars":24079,"license":"MIT","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"Blender","repo":"blender/blender","url":"https://github.com/blender/blender","homepage":"https://www.blender.org","category":"design","description":"开源的三维建模、动画与渲染套件，macOS 上有原生版本","tags":["三维","建模"],"install":"brew install --cask blender","stars":23266,"license":"GPL-3.0","language":"C++","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"CodeEdit","repo":"CodeEditApp/CodeEdit","url":"https://github.com/CodeEditApp/CodeEdit","homepage":null,"category":"developer","description":"原生 macOS 代码编辑器，目标是替代臃肿的 Electron 编辑器","tags":["编辑器","Swift"],"install":"brew install --cask codeedit","stars":23146,"license":"MIT","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-10-17","release":null},{"name":"Maccy","repo":"p0deje/Maccy","url":"https://github.com/p0deje/Maccy","homepage":null,"category":"productivity","description":"轻量的剪贴板历史管理器，原生 Swift 实现，支持搜索","tags":["剪贴板"],"install":"brew install --cask maccy","stars":22629,"license":"MIT","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-12-06","release":null},{"name":"VLC","repo":"videolan/vlc","url":"https://github.com/videolan/vlc","homepage":"https://www.videolan.org/vlc/","category":"media","description":"老牌开源跨平台多媒体播放器，几乎支持所有格式","tags":["播放器","视频"],"install":"brew install --cask vlc","stars":20753,"license":"GPL-2.0","language":"C","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"Kap","repo":"wulkano/kap","url":"https://github.com/wulkano/kap","homepage":null,"category":"utilities","description":"开源的屏幕录制工具，擅长导出 GIF 与多种视频格式","tags":["录屏","GIF"],"install":"brew install --cask kap","stars":19447,"license":"MIT","language":"TypeScript","archived":false,"stale":true,"pushedAt":"2024-11-12","release":null},{"name":"Audacity","repo":"audacity/audacity","url":"https://github.com/audacity/audacity","homepage":"https://www.audacityteam.org","category":"media","description":"多轨音频编辑与录音软件，适合播客与简单剪辑","tags":["音频","剪辑"],"install":"brew install --cask audacity","stars":19289,"license":"GPL-3.0","language":"C++","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"OpenCore Legacy Patcher","repo":"dortania/OpenCore-Legacy-Patcher","url":"https://github.com/dortania/OpenCore-Legacy-Patcher","homepage":"https://dortania.github.io/OpenCore-Legacy-Patcher/","category":"system","description":"让官方已放弃的老款 Mac 升级到新版 macOS","tags":["老机型","系统升级"],"install":null,"stars":19222,"license":"BSD-4-Clause","language":"Python","archived":false,"stale":false,"pushedAt":"2026-11-29","release":null},{"name":"iTerm2","repo":"gnachman/iTerm2","url":"https://github.com/gnachman/iTerm2","homepage":"https://iterm2.com","category":"developer","description":"macOS 上功能最全面的终端模拟器，支持分屏、搜索、SSH 集成","tags":["终端"],"install":"brew install --cask iterm2","stars":18364,"license":"GPL-2.0","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"Mailspring","repo":"Foundry376/Mailspring","url":"https://github.com/Foundry376/Mailspring","homepage":"https://getmailspring.com","category":"communication","description":"界面现代的开源邮件客户端，支持统一收件箱与邮件追踪","tags":["邮件"],"install":"brew install --cask mailspring","stars":18062,"license":"GPL-3.0","language":"TypeScript","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"Signal Desktop","repo":"signalapp/Signal-Desktop","url":"https://github.com/signalapp/Signal-Desktop","homepage":"https://signal.org","category":"communication","description":"端到端加密通讯应用 Signal 的桌面客户端","tags":["即时通讯","加密"],"install":"brew install --cask signal","stars":16781,"license":"AGPL-3.0","language":"TypeScript","archived":false,"stale":false,"pushedAt":"2026-12-03","release":null},{"name":"AltTab","repo":"lwouis/alt-tab-macos","url":"https://github.com/lwouis/alt-tab-macos","homepage":null,"category":"productivity","description":"把 Windows 上的 Alt+Tab 窗口切换体验带到 macOS，带缩略图预览","tags":["窗口切换","快捷键"],"install":"brew install --cask alt-tab","stars":16635,"license":"GPL-3.0","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-12-03","release":null},{"name":"Zotero","repo":"zotero/zotero","url":"https://github.com/zotero/zotero","homepage":"https://www.zotero.org","category":"notes","description":"文献管理与引文工具，学术写作必备","tags":["文献","学术"],"install":"brew install --cask zotero","stars":16153,"license":"AGPL-3.0","language":"JavaScript","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"Espanso","repo":"espanso/espanso","url":"https://github.com/espanso/espanso","homepage":null,"category":"productivity","description":"跨平台的文本扩展工具，输入缩写自动展开为完整文本或脚本结果","tags":["文本扩展","自动化"],"install":"brew install --cask espanso","stars":14896,"license":"GPL-3.0","language":"Rust","archived":false,"stale":false,"pushedAt":"2026-12-06","release":null},{"name":"LuLu","repo":"objective-see/LuLu","url":"https://github.com/objective-see/LuLu","homepage":"https://objective-see.org/products/lulu.html","category":"security","description":"macOS 开源防火墙，拦截并管理应用的外发网络连接","tags":["防火墙","安全"],"install":null,"stars":13820,"license":"GPL-3.0","language":"Objective-C","archived":false,"stale":false,"pushedAt":"2026-12-04","release":null},{"name":"Element","repo":"element-hq/element-web","url":"https://github.com/element-hq/element-web","homepage":"https://element.io","category":"communication","description":"Matrix 去中心化通讯协议的官方客户端，桌面端与网页端共用同一仓库","tags":["Matrix","即时通讯"],"install":"brew install --cask element","stars":13699,"license":"AGPL-3.0","language":"TypeScript","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"qutebrowser","repo":"qutebrowser/qutebrowser","url":"https://github.com/qutebrowser/qutebrowser","homepage":"https://qutebrowser.org","category":"browser","description":"键盘驱动的极简浏览器，借鉴 Vim 操作方式","tags":["键盘优先","Vim"],"install":"brew install --cask qutebrowser","stars":11793,"license":"GPL-3.0","language":"Python","archived":false,"stale":false,"pushedAt":"2026-12-07","release":null},{"name":"Krita","repo":"KDE/krita","url":"https://github.com/KDE/krita","homepage":"https://krita.org","category":"design","description":"面向插画与概念设计的开源数字绘画软件","tags":["绘画","插画"],"install":"brew install --cask krita","stars":10907,"license":"GPL-3.0","language":"C++","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"NetNewsWire","repo":"Ranchero-Software/NetNewsWire","url":"https://github.com/Ranchero-Software/NetNewsWire","homepage":"https://netnewswire.com","category":"notes","description":"原生 macOS RSS 阅读器，支持 iCloud 同步","tags":["RSS","阅读"],"install":"brew install --cask netnewswire","stars":10602,"license":"MIT","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null},{"name":"ImageOptim","repo":"ImageOptim/ImageOptim","url":"https://github.com/ImageOptim/ImageOptim","homepage":"https://imageoptim.com","category":"design","description":"无损压缩 PNG、JPEG、GIF 图片，并可清理元数据","tags":["图片压缩"],"install":"brew install --cask imageoptim","stars":10058,"license":"GPL-2.0","language":"HTML","archived":false,"stale":false,"pushedAt":"2026-07-13","release":null},{"name":"eul","repo":"gao-sun/eul","url":"https://github.com/gao-sun/eul","homepage":null,"category":"system","description":"界面清爽的菜单栏系统监控工具，SwiftUI 编写","tags":["系统监控","菜单栏"],"install":"brew install --cask eul","stars":9962,"license":"MIT","language":"Swift","archived":false,"stale":true,"pushedAt":"2024-05-25","release":null},{"name":"QuickRecorder","repo":"lihaoyun6/QuickRecorder","url":"https://github.com/lihaoyun6/QuickRecorder","homepage":null,"category":"media","description":"轻量的 macOS 录屏工具，支持窗口录制、音频采集与高帧率","tags":["录屏"],"install":null,"stars":8854,"license":"AGPL-3.0","language":"Swift","archived":false,"stale":true,"pushedAt":"2025-06-11","release":null},{"name":"Sequel Ace","repo":"Sequel-Ace/Sequel-Ace","url":"https://github.com/Sequel-Ace/Sequel-Ace","homepage":null,"category":"developer","description":"原生 macOS 的 MySQL / MariaDB 数据库客户端","tags":["数据库","MySQL"],"install":"brew install --cask sequel-ace","stars":7570,"license":"MIT","language":"Objective-C","archived":false,"stale":false,"pushedAt":"2026-12-07","release":null},{"name":"LinearMouse","repo":"linearmouse/linearmouse","url":"https://github.com/linearmouse/linearmouse","homepage":null,"category":"system","description":"精细调节鼠标与触控板的指针速度、加速曲线和滚动方向","tags":["鼠标","触控板"],"install":"brew install --cask linearmouse","stars":7305,"license":"MIT","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-12-01","release":null},{"name":"Cyberduck","repo":"iterate-ch/cyberduck","url":"https://github.com/iterate-ch/cyberduck","homepage":"https://cyberduck.io","category":"security","description":"支持 FTP、SFTP、S3、WebDAV 等协议的开源传输客户端","tags":["FTP","S3"],"install":"brew install --cask cyberduck","stars":4951,"license":"GPL-3.0","language":"Java","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"SwiftBar","repo":"swiftbar/SwiftBar","url":"https://github.com/swiftbar/SwiftBar","homepage":null,"category":"productivity","description":"用任意脚本（Shell、Python、JS 等）自定义 macOS 菜单栏内容","tags":["菜单栏","脚本"],"install":"brew install --cask swiftbar","stars":4871,"license":"MIT","language":"Swift","archived":false,"stale":false,"pushedAt":"2026-11-08","release":null},{"name":"Scroll Reverser","repo":"pilotmoon/Scroll-Reverser","url":"https://github.com/pilotmoon/Scroll-Reverser","homepage":null,"category":"system","description":"按设备分别设置滚动方向，让鼠标滚轮与触控板互不干扰","tags":["鼠标","滚动"],"install":"brew install --cask scroll-reverser","stars":3736,"license":"Apache-2.0","language":"Objective-C","archived":false,"stale":false,"pushedAt":"2026-11-04","release":null},{"name":"Sol","repo":"ospfranco/sol","url":"https://github.com/ospfranco/sol","homepage":"https://solapp.io","category":"productivity","description":"macOS 上的启动器与命令面板，快速搜索应用、文件与执行命令","tags":["启动器","命令面板"],"install":null,"stars":3242,"license":"MIT","language":"TypeScript","archived":false,"stale":false,"pushedAt":"2026-12-01","release":null},{"name":"muCommander","repo":"mucommander/mucommander","url":"https://github.com/mucommander/mucommander","homepage":"https://www.mucommander.com","category":"utilities","description":"双窗格跨平台文件管理器，支持压缩包、FTP 与多种协议","tags":["文件管理"],"install":"brew install --cask mucommander","stars":1298,"license":"GPL-3.0","language":"Java","archived":false,"stale":false,"pushedAt":"2026-12-08","release":null},{"name":"BlockBlock","repo":"objective-see/BlockBlock","url":"https://github.com/objective-see/BlockBlock","homepage":"https://objective-see.org/products/blockblock.html","category":"security","description":"监控持久化安装位置，阻止恶意软件在后台常驻","tags":["安全","防护"],"install":null,"stars":892,"license":"GPL-3.0","language":"Objective-C","archived":false,"stale":false,"pushedAt":"2026-09-14","release":null},{"name":"KnockKnock","repo":"objective-see/KnockKnock","url":"https://github.com/objective-see/KnockKnock","homepage":"https://objective-see.org/products/knockknock.html","category":"security","description":"扫描并列出开机自启动项、插件与持久化组件","tags":["安全","排查"],"install":null,"stars":851,"license":"GPL-3.0","language":"Objective-C","archived":false,"stale":false,"pushedAt":"2026-09-15","release":null},{"name":"Thunderbird","repo":"thunderbird/thunderbird-desktop","url":"https://github.com/thunderbird/thunderbird-desktop","homepage":"https://www.thunderbird.net","category":"communication","description":"Mozilla 出品的开源邮件客户端，支持多账户、日历与扩展","tags":["邮件"],"install":"brew install --cask thunderbird","stars":277,"license":"MPL-2.0","language":"JavaScript","archived":false,"stale":false,"pushedAt":"2026-12-09","release":null}]}</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const catMap = Object.fromEntries(DATA.categories.map(c => [c.id, c]));
+let activeCat = 'all';
+
+const $ = id => document.getElementById(id);
+const fmtStars = n => n == null ? '—' : n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1) + 'k' : String(n);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+$('stat-total').textContent = DATA.total;
+$('stat-stars').textContent = DATA.totalStars.toLocaleString('en-US');
+$('stat-date').textContent = DATA.generatedAt;
+
+function renderChips() {
+  const chips = [{ id: 'all', icon: '🗂️', name: '全部', count: DATA.total }, ...DATA.categories];
+  $('chips').innerHTML = chips.map(c =>
+    '<button class="chip' + (c.id === activeCat ? ' active' : '') + '" data-cat="' + c.id + '">' +
+    c.icon + ' ' + esc(c.name) + ' · ' + c.count + '</button>').join('');
+}
+
+function matches(app, q) {
+  if (!q) return true;
+  const hay = [app.name, app.repo, app.description, app.language, app.license, ...app.tags].join(' ').toLowerCase();
+  return q.split(/\s+/).every(t => hay.includes(t));
+}
+
+function render() {
+  const q = $('q').value.trim().toLowerCase();
+  const sort = $('sort').value;
+  const brewOnly = $('brew-only').checked;
+  let list = DATA.apps.filter(a => (activeCat === 'all' || a.category === activeCat) && matches(a, q) && (!brewOnly || a.install));
+  list.sort((a, b) => {
+    if (sort === 'name') return a.name.localeCompare(b.name, 'zh-CN');
+    if (sort === 'recent') return (b.pushedAt || '').localeCompare(a.pushedAt || '');
+    return (b.stars || 0) - (a.stars || 0);
+  });
+
+  const groups = DATA.categories
+    .map(c => ({ ...c, apps: list.filter(a => a.category === c.id) }))
+    .filter(g => g.apps.length);
+
+  $('list').innerHTML = groups.map(g =>
+    '<section><h2>' + g.icon + ' ' + esc(g.name) + '</h2><p class="desc">' + esc(g.description) + '</p><div class="grid">' +
+    g.apps.map(card).join('') + '</div></section>').join('');
+  $('empty').hidden = list.length > 0;
+}
+
+function card(app) {
+  const tags = app.tags.map(t => '<span class="tag">' + esc(t) + '</span>').join('');
+  const brew = app.install
+    ? '<div class="brew" data-brew="' + esc(app.install) + '" title="点击复制"><code>' + esc(app.install) + '</code><span>复制</span></div>'
+    : '';
+  return '<article class="card">' +
+    '<h3><a href="' + app.url + '" target="_blank" rel="noopener">' + esc(app.name) + '</a>' +
+      (app.homepage ? ' <a href="' + app.homepage + '" target="_blank" rel="noopener" style="font-size:12px;font-weight:400">官网</a>' : '') +
+      (app.archived ? ' <span class="archived">已归档</span>' : app.stale ? ' <span class="archived">维护停滞</span>' : '') + '</h3>' +
+    '<p>' + esc(app.description) + '</p>' +
+    '<div class="meta"><span class="star">★ ' + fmtStars(app.stars) + '</span>' +
+      (app.language ? '<span>' + esc(app.language) + '</span>' : '') +
+      (app.license ? '<span>' + esc(app.license) + '</span>' : '') +
+      (app.pushedAt ? '<span>更新于 ' + app.pushedAt + '</span>' : '') + tags + '</div>' +
+    brew + '</article>';
+}
+
+$('chips').addEventListener('click', e => {
+  const btn = e.target.closest('.chip');
+  if (!btn) return;
+  activeCat = btn.dataset.cat;
+  renderChips();
+  render();
+});
+['q', 'sort', 'brew-only'].forEach(id => $(id).addEventListener('input', render));
+$('list').addEventListener('click', e => {
+  const el = e.target.closest('.brew');
+  if (!el) return;
+  navigator.clipboard.writeText(el.dataset.brew);
+  const toast = $('toast');
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 1400);
+});
+
+renderChips();
+render();
+</script>
+</body>
+</html>

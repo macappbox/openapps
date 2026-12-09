@@ -1,0 +1,68 @@
+name: 提交应用
+description: 推荐一个 macOS 开源应用收录进 OpenApps
+title: "[提交应用] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！只需要填下面几项，维护者会负责补充元数据。
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub 仓库
+      description: 形如 owner/name，例如 rxhanson/Rectangle
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 应用名称
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      options:
+        - 效率工具
+        - 系统与硬件
+        - 开发者工具
+        - 影音播放与处理
+        - 笔记与阅读
+        - 通讯与邮件
+        - AI 客户端
+        - 浏览器
+        - 安全与网络
+        - 实用小工具
+        - 设计与图像
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 一句话简介（中文）
+      description: 说说它解决什么问题，控制在 60 字以内
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: 官网（可选）
+  - type: input
+    id: brew
+    attributes:
+      label: Homebrew 名称（可选）
+      description: 如果能用 brew 安装，填 cask 或 formula 的名称，并注明类型
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 收录确认
+      options:
+        - label: 该项目源码公开，且带有可识别的开源许可证
+          required: true
+        - label: 该项目提供 macOS 可用的版本
+          required: true
+        - label: 该项目仍在维护（近一年内有提交）
+          required: true

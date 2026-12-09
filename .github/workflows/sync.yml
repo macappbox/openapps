@@ -1,0 +1,46 @@
+name: 同步元数据
+
+on:
+  push:
+    branches: [main]
+    # 数据或脚本变更后立即重新生成；机器人自己提交的 meta.json / README / site 不会再次触发，避免循环
+    paths:
+      - 'data/apps.json'
+      - 'data/categories.json'
+      - 'scripts/**'
+  schedule:
+    # 每天北京时间 11:00 同步一次 star / 许可证 / 最近提交
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: 同步 GitHub 元数据并重新生成
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 校验数据
+        run: node scripts/validate.mjs
+      - name: 同步元数据
+        run: node scripts/sync-meta.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: 生成 README 与站点
+        run: node scripts/build.mjs
+      - name: 提交变更
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "没有变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/meta.json README.md site
+          git commit -m "chore: 同步 GitHub 元数据并重新生成页面"
+          git push

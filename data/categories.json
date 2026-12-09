@@ -1,0 +1,15 @@
+{
+  "categories": [
+    { "id": "productivity", "name": "效率工具", "icon": "⚡", "description": "窗口管理、剪贴板、启动器、菜单栏等提升日常效率的工具" },
+    { "id": "system", "name": "系统与硬件", "icon": "🖥️", "description": "系统监控、显示器、鼠标触控板、清理与维护" },
+    { "id": "developer", "name": "开发者工具", "icon": "🛠️", "description": "终端、编辑器、数据库客户端、调试与构建工具" },
+    { "id": "media", "name": "影音播放与处理", "icon": "🎬", "description": "播放器、录屏、转码、音频编辑" },
+    { "id": "notes", "name": "笔记与阅读", "icon": "📚", "description": "Markdown 编辑器、知识库、RSS 阅读器、电子书" },
+    { "id": "communication", "name": "通讯与邮件", "icon": "💬", "description": "即时通讯、邮件客户端、团队协作" },
+    { "id": "ai", "name": "AI 客户端", "icon": "🤖", "description": "本地大模型、AI 聊天与智能体客户端" },
+    { "id": "browser", "name": "浏览器", "icon": "🌐", "description": "开源浏览器与网页工具" },
+    { "id": "security", "name": "安全与网络", "icon": "🔒", "description": "防火墙、远程桌面、网络监控、传输工具" },
+    { "id": "utilities", "name": "实用小工具", "icon": "🧰", "description": "文件传输、文件管理、格式转换等杂项工具" },
+    { "id": "design", "name": "设计与图像", "icon": "🎨", "description": "图像处理、三维建模、截图与标注" }
+  ]
+}

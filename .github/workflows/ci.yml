@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    name: 校验数据与生成产物
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 校验 data/apps.json
+        run: node scripts/validate.mjs
+      - name: 检查 README 与站点是否最新
+        run: node scripts/build.mjs --check
