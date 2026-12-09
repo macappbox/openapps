@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:04:06.350Z",
+  "generatedAt": "2026-12-09T04:09:55.225Z",
   "note": "此文件由 scripts/sync-meta.mjs 自动生成，请勿手工修改",
   "repos": {
     "0xmassi/stik_app": {
@@ -111,7 +111,7 @@
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
-      "pushedAt": "2026-12-09T04:02:48Z",
+      "pushedAt": "2026-12-09T04:05:24Z",
       "lastRelease": {
         "tag": "v2.2.7",
         "url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.7",
@@ -287,7 +287,7 @@
       }
     },
     "eugeny/tabby": {
-      "stars": 75764,
+      "stars": 75766,
       "license": "MIT",
       "language": "TypeScript",
       "archived": false,
@@ -323,7 +323,7 @@
       }
     },
     "farion1231/cc-switch": {
-      "stars": 159985,
+      "stars": 159987,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
@@ -519,7 +519,7 @@
       }
     },
     "handbrake/handbrake": {
-      "stars": 25290,
+      "stars": 25291,
       "license": null,
       "language": "C",
       "archived": false,
@@ -683,7 +683,7 @@
       }
     },
     "jgraph/drawio-desktop": {
-      "stars": 64341,
+      "stars": 64343,
       "license": "GPL-3.0",
       "language": "JavaScript",
       "archived": false,
@@ -779,7 +779,7 @@
       "license": "GPL-3.0",
       "language": "Python",
       "archived": false,
-      "pushedAt": "2026-12-09T03:56:17Z",
+      "pushedAt": "2026-12-09T04:05:36Z",
       "lastRelease": {
         "tag": "v0.51.1",
         "url": "https://github.com/kovidgoyal/kitty/releases/tag/v0.51.1",
@@ -907,7 +907,7 @@
       }
     },
     "localsend/localsend": {
-      "stars": 102930,
+      "stars": 102932,
       "license": "Apache-2.0",
       "language": "Dart",
       "archived": false,
@@ -1027,11 +1027,11 @@
       }
     },
     "mintplex-labs/anything-llm": {
-      "stars": 69017,
+      "stars": 69018,
       "license": "MIT",
       "language": "JavaScript",
       "archived": false,
-      "pushedAt": "2026-12-09T00:06:55Z",
+      "pushedAt": "2026-12-09T04:05:58Z",
       "lastRelease": {
         "tag": "v1.20.0",
         "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0",
@@ -1099,7 +1099,7 @@
       }
     },
     "moonlight-stream/moonlight-qt": {
-      "stars": 20092,
+      "stars": 20091,
       "license": "GPL-3.0",
       "language": "C++",
       "archived": false,
@@ -1283,7 +1283,7 @@
       }
     },
     "ollama/ollama": {
-      "stars": 189666,
+      "stars": 189667,
       "license": "MIT",
       "language": "Go",
       "archived": false,
@@ -1487,7 +1487,7 @@
       }
     },
     "rustdesk/rustdesk": {
-      "stars": 134133,
+      "stars": 134135,
       "license": "AGPL-3.0",
       "language": "Rust",
       "archived": false,
@@ -1783,7 +1783,7 @@
       }
     },
     "tw93/pake": {
-      "stars": 64337,
+      "stars": 64336,
       "license": "GPL-3.0",
       "language": "Rust",
       "archived": false,
