@@ -7,7 +7,7 @@
 [![Star 总数](https://img.shields.io/badge/Star%20总数-3.1M-d29922?style=flat-square)](#-统计)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-**在线浏览**：<https://macappbox.github.io/openapps/>　|　**提交应用**：[Issue 投稿](https://github.com/macappbox/openapps/issues/new?template=submit-app.yml) / [Pull Request](CONTRIBUTING.md)　|　**维护者**：[macappbox.com](https://macappbox.com)
+**在线浏览**：<https://macappbox.github.io/openapps/>　|　**提交应用**：[Issue 投稿](https://github.com/macappbox/openapps/issues/new?template=submit-app.yml) / [Pull Request](CONTRIBUTING.md)　|　**维护者**：[www.macappbox.com](https://www.macappbox.com)
 
 ## 收录标准
 
@@ -351,4 +351,4 @@ npm run build      # 生成 README.md 与 site/index.html
 ---
 
 <!-- 下面是自动生成内容的结尾，请勿手工修改以下标记之外的部分 -->
-<sub>维护者 [macappbox.com](https://macappbox.com) · 数据同步于 2026-12-09 · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>
+<sub>维护者 [www.macappbox.com](https://www.macappbox.com) · 数据同步于 2026-12-09 · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>

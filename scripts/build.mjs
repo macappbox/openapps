@@ -78,7 +78,7 @@ function buildReadme() {
 [![Star 总数](https://img.shields.io/badge/Star%20总数-${formatStars(totalStars)}-d29922?style=flat-square)](#-统计)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-**在线浏览**：<https://macappbox.github.io/openapps/>　|　**提交应用**：[Issue 投稿](https://github.com/macappbox/openapps/issues/new?template=submit-app.yml) / [Pull Request](CONTRIBUTING.md)　|　**维护者**：[macappbox.com](https://macappbox.com)
+**在线浏览**：<https://macappbox.github.io/openapps/>　|　**提交应用**：[Issue 投稿](https://github.com/macappbox/openapps/issues/new?template=submit-app.yml) / [Pull Request](CONTRIBUTING.md)　|　**维护者**：[www.macappbox.com](https://www.macappbox.com)
 
 ## 收录标准
 
@@ -130,7 +130,7 @@ npm run build      # 生成 README.md 与 site/index.html
 ---
 
 <!-- 下面是自动生成内容的结尾，请勿手工修改以下标记之外的部分 -->
-<sub>维护者 [macappbox.com](https://macappbox.com) · 数据同步于 ${syncDate} · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>
+<sub>维护者 [www.macappbox.com](https://www.macappbox.com) · 数据同步于 ${syncDate} · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>
 `;
 }
 
@@ -237,7 +237,7 @@ function buildSite() {
 <header>
   <div class="wrap">
     <h1>🍎 OpenApps · macOS 开源应用收集</h1>
-    <p class="sub">只收真正开源、装上就能用的 macOS 应用。数据源在 <a href="https://github.com/macappbox/openapps/blob/main/data/apps.json">data/apps.json</a>。</p>
+    <p class="sub">只收真正开源、装上就能用的 macOS 应用。数据源在 <a href="https://github.com/macappbox/openapps/blob/main/data/apps.json" rel="nofollow noopener" target="_blank">data/apps.json</a>。</p>
     <div class="stats">
       <span class="stat">收录 <b id="stat-total"></b> 个应用</span>
       <span class="stat"><b id="stat-stars"></b> Star</span>
@@ -263,11 +263,11 @@ function buildSite() {
 </main>
 <footer>
   <div class="wrap">
-    发现了好用的开源应用？<a href="https://github.com/macappbox/openapps/issues/new?template=submit-app.yml">提交一个</a> ·
-    <a href="https://github.com/macappbox/openapps">GitHub 仓库</a> ·
+    发现了好用的开源应用？<a href="https://github.com/macappbox/openapps/issues/new?template=submit-app.yml" rel="nofollow noopener" target="_blank">提交一个</a> ·
+    <a href="https://github.com/macappbox/openapps" rel="nofollow noopener" target="_blank">GitHub 仓库</a> ·
     许可证以各项目仓库为准
     <br>
-    维护者：<a href="https://macappbox.com" target="_blank" rel="noopener">macappbox.com</a>
+    维护者：<a href="https://www.macappbox.com" target="_blank" rel="noopener">www.macappbox.com</a>
   </div>
 </footer>
 <div class="toast" id="toast">已复制</div>
@@ -325,8 +325,8 @@ function card(app) {
     ? '<div class="brew" data-brew="' + esc(app.install) + '" title="点击复制"><code>' + esc(app.install) + '</code><span>复制</span></div>'
     : '';
   return '<article class="card">' +
-    '<h3><a href="' + app.url + '" target="_blank" rel="noopener">' + esc(app.name) + '</a>' +
-      (app.homepage ? ' <a href="' + app.homepage + '" target="_blank" rel="noopener" style="font-size:12px;font-weight:400">官网</a>' : '') +
+    '<h3><a href="' + app.url + '" target="_blank" rel="nofollow noopener">' + esc(app.name) + '</a>' +
+      (app.homepage ? ' <a href="' + app.homepage + '" target="_blank" rel="nofollow noopener" style="font-size:12px;font-weight:400">官网</a>' : '') +
       (app.archived ? ' <span class="archived">已归档</span>' : app.stale ? ' <span class="archived">维护停滞</span>' : '') + '</h3>' +
     '<p>' + esc(app.description) + '</p>' +
     '<div class="meta"><span class="star">★ ' + fmtStars(app.stars) + '</span>' +
