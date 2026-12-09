@@ -78,7 +78,7 @@ function buildReadme() {
 [![Star 总数](https://img.shields.io/badge/Star%20总数-${formatStars(totalStars)}-d29922?style=flat-square)](#-统计)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-**在线浏览**：<https://macappbox.github.io/openapps/>　|　**提交应用**：[Issue 投稿](https://github.com/macappbox/openapps/issues/new?template=submit-app.yml) / [Pull Request](CONTRIBUTING.md)
+**在线浏览**：<https://macappbox.github.io/openapps/>　|　**提交应用**：[Issue 投稿](https://github.com/macappbox/openapps/issues/new?template=submit-app.yml) / [Pull Request](CONTRIBUTING.md)　|　**维护者**：[macappbox.com](https://macappbox.com)
 
 ## 收录标准
 
@@ -130,7 +130,7 @@ npm run build      # 生成 README.md 与 site/index.html
 ---
 
 <!-- 下面是自动生成内容的结尾，请勿手工修改以下标记之外的部分 -->
-<sub>数据同步于 ${syncDate} · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>
+<sub>维护者 [macappbox.com](https://macappbox.com) · 数据同步于 ${syncDate} · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>
 `;
 }
 
@@ -266,6 +266,8 @@ function buildSite() {
     发现了好用的开源应用？<a href="https://github.com/macappbox/openapps/issues/new?template=submit-app.yml">提交一个</a> ·
     <a href="https://github.com/macappbox/openapps">GitHub 仓库</a> ·
     许可证以各项目仓库为准
+    <br>
+    维护者：<a href="https://macappbox.com" target="_blank" rel="noopener">macappbox.com</a>
   </div>
 </footer>
 <div class="toast" id="toast">已复制</div>
