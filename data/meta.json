@@ -2053,6 +2053,153 @@
         "url": "https://github.com/zqqf16/SYM/releases/tag/v0.8.8",
         "publishedAt": "2022-11-12T14:31:28Z"
       }
+    },
+    "webadderallorg/recordly": {
+      "stars": 38394,
+      "license": "AGPL-3.0",
+      "language": "TypeScript",
+      "archived": false,
+      "pushedAt": "2026-12-13T10:24:06Z"
+    },
+    "permissionlesstech/bitchat": {
+      "stars": 37337,
+      "license": "Unlicense",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-13T14:37:38Z"
+    },
+    "ayangweb/bongocat": {
+      "stars": 25191,
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "archived": false,
+      "pushedAt": "2026-10-28T00:13:07Z"
+    },
+    "palmier-io/palmier-pro": {
+      "stars": 14853,
+      "license": "GPL-3.0",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-12T04:43:58Z"
+    },
+    "altic-dev/fluidvoice": {
+      "stars": 13561,
+      "license": "GPL-3.0",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-13T11:26:45Z"
+    },
+    "openwhispr/openwhispr": {
+      "stars": 13266,
+      "license": "MIT",
+      "language": "JavaScript",
+      "archived": false,
+      "pushedAt": "2026-12-12T18:57:52Z"
+    },
+    "thaw-app/thaw": {
+      "stars": 13172,
+      "license": "GPL-3.0",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-13T13:54:36Z"
+    },
+    "crmne/spotifast": {
+      "stars": 11831,
+      "license": "MIT",
+      "language": "Rust",
+      "archived": false,
+      "pushedAt": "2026-12-13T02:47:53Z"
+    },
+    "vicinaehq/vicinae": {
+      "stars": 10900,
+      "license": "GPL-3.0",
+      "language": "C++",
+      "archived": false,
+      "pushedAt": "2026-12-13T13:53:44Z"
+    },
+    "beingpax/voiceink": {
+      "stars": 7356,
+      "license": "NOASSERTION",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-08T14:43:13Z"
+    },
+    "darrylmorley/whatcable": {
+      "stars": 9532,
+      "license": "NOASSERTION",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-11T21:10:34Z"
+    },
+    "harry0703/mangodisk": {
+      "stars": 7050,
+      "license": "GPL-3.0",
+      "language": "Rust",
+      "archived": false,
+      "pushedAt": "2026-12-13T14:08:36Z"
+    },
+    "buxuku/smartsub": {
+      "stars": 6328,
+      "license": "MIT",
+      "language": "TypeScript",
+      "archived": false,
+      "pushedAt": "2026-12-10T06:48:33Z"
+    },
+    "nguyenphutrong/quotio": {
+      "stars": 4926,
+      "license": "MIT",
+      "language": "Rust",
+      "archived": false,
+      "pushedAt": "2026-12-10T14:44:53Z"
+    },
+    "f/textream": {
+      "stars": 4543,
+      "license": "MIT",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-11-30T08:52:09Z"
+    },
+    "grapedjuice/ytm-rs": {
+      "stars": 4443,
+      "license": "GPL-3.0",
+      "language": "Rust",
+      "archived": false,
+      "pushedAt": "2026-12-13T03:33:58Z"
+    },
+    "s1dashu/quiet-md": {
+      "stars": 4000,
+      "license": "MIT",
+      "language": "Rust",
+      "archived": false,
+      "pushedAt": "2026-12-13T13:17:40Z"
+    },
+    "hamed-elfayome/claude-usage-tracker": {
+      "stars": 3882,
+      "license": "MIT",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-11-13T18:07:36Z"
+    },
+    "duongductrong/snapzy": {
+      "stars": 3730,
+      "license": "BSD-3-Clause",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-13T14:20:41Z"
+    },
+    "xevrion/hatchzip": {
+      "stars": 3688,
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "archived": false,
+      "pushedAt": "2026-12-13T14:03:12Z"
+    },
+    "manaflow-ai/cmux": {
+      "stars": 29170,
+      "license": "NOASSERTION",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-13T15:17:27Z"
     }
   }
 }

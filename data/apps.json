@@ -1905,5 +1905,251 @@
       "自动化"
     ],
     "cask": "keyboard-cowboy"
+  },
+  {
+    "name": "bitchat",
+    "repo": "permissionlesstech/bitchat",
+    "category": "communication",
+    "description": "蓝牙 Mesh 点对点聊天，不走网络、不要账号，IRC 风格",
+    "license": "Unlicense",
+    "tags": [
+      "聊天",
+      "蓝牙"
+    ]
+  },
+  {
+    "name": "Recordly",
+    "repo": "webadderallorg/Recordly",
+    "category": "media",
+    "description": "录屏后自动加缩放和光标特效，不剪辑也能出演示视频",
+    "tags": [
+      "录屏",
+      "演示"
+    ],
+    "homepage": "https://recordly.dev",
+    "cask": "recordly"
+  },
+  {
+    "name": "BongoCat",
+    "repo": "ayangweb/BongoCat",
+    "category": "utilities",
+    "description": "跨平台桌面宠物，你敲键盘点鼠标时它会跟着一起动",
+    "tags": [
+      "桌面宠物",
+      "趣味"
+    ]
+  },
+  {
+    "name": "Palmier Pro",
+    "repo": "palmier-io/palmier-pro",
+    "category": "media",
+    "description": "为 AI 生成素材打造的 macOS 视频剪辑器",
+    "tags": [
+      "视频剪辑",
+      "AI"
+    ],
+    "homepage": "https://palmier.io",
+    "cask": "palmier-pro"
+  },
+  {
+    "name": "Thaw",
+    "repo": "thaw-app/Thaw",
+    "category": "system",
+    "description": "开源菜单栏图标管理器，把不常用的图标收起来",
+    "tags": [
+      "菜单栏",
+      "状态栏"
+    ],
+    "homepage": "https://www.getthaw.app",
+    "cask": "thaw"
+  },
+  {
+    "name": "Spotifast",
+    "repo": "crmne/spotifast",
+    "category": "media",
+    "description": "Rust 写的原生 Spotify 客户端，启动快、占用低",
+    "tags": [
+      "音乐",
+      "Spotify"
+    ],
+    "homepage": "https://spotifast.rocks"
+  },
+  {
+    "name": "Vicinae",
+    "repo": "vicinaehq/vicinae",
+    "category": "productivity",
+    "description": "原生快速的桌面启动器与命令面板，支持扩展，Raycast 的开源替代",
+    "tags": [
+      "启动器",
+      "命令面板"
+    ],
+    "homepage": "https://vicinae.com",
+    "cask": "vicinae"
+  },
+  {
+    "name": "FluidVoice",
+    "repo": "altic-dev/FluidVoice",
+    "category": "utilities",
+    "description": "本地离线的语音听写应用，可自定义词汇表",
+    "tags": [
+      "听写",
+      "语音识别"
+    ],
+    "homepage": "https://www.fluidvoice.com",
+    "cask": "fluidvoice"
+  },
+  {
+    "name": "OpenWhispr",
+    "repo": "OpenWhispr/openwhispr",
+    "category": "utilities",
+    "description": "语音转文字听写，本地模型和云端服务都能接",
+    "tags": [
+      "听写",
+      "语音识别"
+    ],
+    "homepage": "https://openwhispr.com",
+    "cask": "openwhispr"
+  },
+  {
+    "name": "VoiceInk",
+    "repo": "Beingpax/VoiceInk",
+    "category": "utilities",
+    "description": "开源的语音听写工具，Superwhisper 的替代品",
+    "license": "GPL-3.0",
+    "tags": [
+      "听写",
+      "语音识别"
+    ],
+    "homepage": "https://tryvoiceink.com",
+    "cask": "voiceink"
+  },
+  {
+    "name": "Snapzy",
+    "repo": "duongductrong/Snapzy",
+    "category": "utilities",
+    "description": "原生截图与录屏工具，自带标注和美化",
+    "tags": [
+      "截图",
+      "录屏"
+    ],
+    "homepage": "https://snapzy.app",
+    "cask": "snapzy"
+  },
+  {
+    "name": "Quotio",
+    "repo": "nguyenphutrong/quotio",
+    "category": "ai",
+    "description": "在菜单栏统一查看和管理多个 AI 账号的用量配额",
+    "tags": [
+      "AI 账号",
+      "用量"
+    ],
+    "homepage": "https://www.quotio.dev"
+  },
+  {
+    "name": "Textream",
+    "repo": "f/textream",
+    "category": "utilities",
+    "description": "macOS 与 iOS 提词器，跟着高亮念稿不卡壳",
+    "tags": [
+      "提词器",
+      "直播"
+    ],
+    "homepage": "https://textream.net",
+    "cask": "textream"
+  },
+  {
+    "name": "MangoDisk",
+    "repo": "harry0703/MangoDisk",
+    "category": "system",
+    "description": "以安全为先的磁盘清理与空间分析工具，先看清再删",
+    "tags": [
+      "磁盘清理",
+      "存储"
+    ],
+    "homepage": "https://mangodisk.app",
+    "cask": "mangodisk"
+  },
+  {
+    "name": "SmartSub",
+    "repo": "buxuku/SmartSub",
+    "category": "media",
+    "description": "视频转字幕、翻译、AI 配音与字幕烧录的一站式桌面工具",
+    "tags": [
+      "字幕",
+      "翻译"
+    ],
+    "homepage": "https://smartsub.linxiaodong.com"
+  },
+  {
+    "name": "Claude Usage Tracker",
+    "repo": "hamed-elfayome/Claude-Usage-Tracker",
+    "category": "ai",
+    "description": "菜单栏实时显示 Claude 的用量与限额，快超额时提醒",
+    "tags": [
+      "Claude",
+      "用量"
+    ],
+    "homepage": "https://claudetracker.com"
+  },
+  {
+    "name": "quiet.md",
+    "repo": "s1dashu/quiet-md",
+    "category": "notes",
+    "description": "轻快的原生 Markdown 笔记与富文本编辑器",
+    "tags": [
+      "Markdown",
+      "写作"
+    ],
+    "homepage": "https://quiet.md",
+    "cask": "quiet-md"
+  },
+  {
+    "name": "HatchZip",
+    "repo": "xevrion/hatchzip",
+    "category": "utilities",
+    "description": "免费的压缩包解压工具，常见格式都能开",
+    "tags": [
+      "解压",
+      "压缩"
+    ],
+    "homepage": "https://hatchzip.dev"
+  },
+  {
+    "name": "ytm-rs",
+    "repo": "grapedjuice/ytm-rs",
+    "category": "media",
+    "description": "原生 YouTube Music 桌面客户端，带全局媒体键支持",
+    "tags": [
+      "音乐",
+      "YouTube Music"
+    ],
+    "homepage": "https://grapedjuice.github.io/ytm-rs"
+  },
+  {
+    "name": "WhatCable",
+    "repo": "darrylmorley/whatcable",
+    "category": "system",
+    "description": "菜单栏用大白话告诉你每个 USB-C 口接了什么、能跑多快",
+    "license": "MIT",
+    "tags": [
+      "USB-C",
+      "硬件"
+    ],
+    "homepage": "https://whatcable.uk",
+    "cask": "whatcable"
+  },
+  {
+    "name": "cmux",
+    "repo": "manaflow-ai/cmux",
+    "category": "developer",
+    "description": "基于 Ghostty 的 macOS 终端，支持垂直标签和任务通知",
+    "license": "GPL-3.0",
+    "tags": [
+      "终端",
+      "Ghostty"
+    ],
+    "homepage": "https://cmux.com",
+    "cask": "cmux"
   }
 ]
