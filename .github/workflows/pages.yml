@@ -7,6 +7,7 @@ on:
       - 'site/**'
       - 'data/**'
       - 'scripts/**'
+      - '.github/workflows/pages.yml'
   # 机器人用 GITHUB_TOKEN 提交的元数据更新不会触发 push 事件，
   # 所以同步工作流跑完后在这里补一次部署
   workflow_run:
