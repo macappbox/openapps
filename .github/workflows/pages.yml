@@ -7,6 +7,11 @@ on:
       - 'site/**'
       - 'data/**'
       - 'scripts/**'
+  # 机器人用 GITHUB_TOKEN 提交的元数据更新不会触发 push 事件，
+  # 所以同步工作流跑完后在这里补一次部署
+  workflow_run:
+    workflows: ["同步元数据"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -24,6 +29,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          # workflow_run 触发时 github.sha 指向被触发的那个提交，
+          # 显式取 main 的最新提交，保证部署的是机器人刚生成的内容
+          ref: main
       - uses: actions/setup-node@v7
         with:
           node-version: 22
