@@ -2305,6 +2305,13 @@
         "url": "https://github.com/zqqf16/SYM/releases/tag/v0.8.8",
         "publishedAt": "2022-11-12T14:31:28Z"
       }
+    },
+    "fayazara/screendrop": {
+      "stars": 2614,
+      "license": "CC0-1.0",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-09T05:15:18Z"
     }
   }
 }

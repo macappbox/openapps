@@ -2116,6 +2116,17 @@
     "homepage": "https://hatchzip.dev"
   },
   {
+    "name": "Screendrop",
+    "repo": "fayazara/Screendrop",
+    "category": "utilities",
+    "description": "原生截图与录屏工具，一键生成可分享的链接，自带服务可自建，Loom 的替代品",
+    "tags": [
+      "截图",
+      "录屏"
+    ],
+    "cask": "screendrop"
+  },
+  {
     "name": "ytm-rs",
     "repo": "grapedjuice/ytm-rs",
     "category": "media",

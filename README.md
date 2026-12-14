@@ -2,7 +2,7 @@
 
 > 收录真正开源、装在 macOS 上就能用的应用。所有数据维护在 [`data/apps.json`](data/apps.json)，本 README 与网页均由脚本生成。
 
-[![收录应用](https://img.shields.io/badge/收录-195%20个应用-2ea44f?style=flat-square)](data/apps.json)
+[![收录应用](https://img.shields.io/badge/收录-196%20个应用-2ea44f?style=flat-square)](data/apps.json)
 [![分类](https://img.shields.io/badge/分类-12-0969da?style=flat-square)](data/categories.json)
 [![Star 总数](https://img.shields.io/badge/Star%20总数-3.4M-d29922?style=flat-square)](#-统计)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
@@ -29,7 +29,7 @@
 - [🤖 AI 客户端](#ai) · 11
 - [🌐 浏览器](#browser) · 3
 - [🔒 安全与网络](#security) · 11
-- [🧰 实用小工具](#utilities) · 29
+- [🧰 实用小工具](#utilities) · 30
 - [🎨 设计与图像](#design) · 14
 - [🎮 游戏](#games) · 2
 
@@ -291,6 +291,7 @@
 | [Snapzy](https://github.com/duongductrong/Snapzy) | 原生截图与录屏工具，自带标注和美化 [官网](https://snapzy.app) | `brew install --cask snapzy` | Swift | BSD-3-Clause | 3.7k | 2026-12-13 |
 | [HatchZip](https://github.com/xevrion/hatchzip) | 免费的压缩包解压工具，常见格式都能开 [官网](https://hatchzip.dev) | — | Rust | Apache-2.0 | 3.7k | 2026-12-13 |
 | [macUSB](https://github.com/Kruszoneq/macUSB) | 一键制作 macOS 启动安装盘 | `brew install --cask macusb` | Swift | MIT | 3.5k | 2026-12-05 |
+| [Screendrop](https://github.com/fayazara/Screendrop) | 原生截图与录屏工具，一键生成可分享的链接，自带服务可自建，Loom 的替代品 | `brew install --cask screendrop` | Swift | CC0-1.0 | 2.6k | 2026-12-09 |
 | [Table Habit](https://github.com/FriesI23/mhabit) | 习惯打卡应用，支持成长图表与离线同步 | — | Dart | Apache-2.0 | 1.8k | 2026-12-13 |
 | [FluxMarkdown](https://github.com/xykong/flux-markdown) | Quick Look 扩展，支持 Mermaid、KaTeX、GFM 的 Markdown 预览 | — | Swift | GPL-3.0 | 1.4k | 2026-12-13 |
 | [muCommander](https://github.com/mucommander/mucommander) | 双窗格跨平台文件管理器，支持压缩包、FTP 与多种协议 [官网](https://www.mucommander.com) | `brew install --cask mucommander` | Java | GPL-3.0 | 1.3k | 2026-12-13 |
@@ -340,10 +341,10 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 收录应用 | 195 |
+| 收录应用 | 196 |
 | 分类 | 12 |
-| Star 总数 | 3,389,998 |
-| 原生语言（Swift / ObjC / C / C++）实现 | 115 |
+| Star 总数 | 3,392,612 |
+| 原生语言（Swift / ObjC / C / C++）实现 | 116 |
 | 超过一年未提交 | 7 |
 | 元数据同步时间 | 2026-12-13 |
 
