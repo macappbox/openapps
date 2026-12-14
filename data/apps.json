@@ -2162,5 +2162,764 @@
     ],
     "homepage": "https://cmux.com",
     "cask": "cmux"
+  },
+  {
+    "name": "Applite",
+    "repo": "milanvarady/Applite",
+    "category": "productivity",
+    "description": "用图形界面管理 Homebrew Cask 应用，装、升级、卸载都在一个窗口里",
+    "tags": [
+      "Homebrew",
+      "应用管理"
+    ],
+    "homepage": "https://applite.app/",
+    "cask": "applite"
+  },
+  {
+    "name": "Itsycal",
+    "repo": "sfsam/Itsycal",
+    "category": "productivity",
+    "description": "菜单栏里的小日历，点开就是日程",
+    "tags": [
+      "日历",
+      "菜单栏"
+    ],
+    "homepage": "https://www.mowglii.com/itsycal/",
+    "cask": "itsycal"
+  },
+  {
+    "name": "MeetingBar",
+    "repo": "leits/MeetingBar",
+    "category": "productivity",
+    "description": "菜单栏直接进会议，自动抓日历里的会议链接",
+    "tags": [
+      "日历",
+      "会议"
+    ],
+    "cask": "meetingbar"
+  },
+  {
+    "name": "Super Productivity",
+    "repo": "super-productivity/super-productivity",
+    "category": "productivity",
+    "description": "待办、时间追踪和每日计划合在一起的专注工具",
+    "tags": [
+      "待办",
+      "时间追踪"
+    ],
+    "cask": "super-productivity"
+  },
+  {
+    "name": "ActivityWatch",
+    "repo": "ActivityWatch/activitywatch",
+    "category": "productivity",
+    "description": "自动记录你在各个应用上花了多少时间",
+    "tags": [
+      "时间追踪",
+      "统计"
+    ],
+    "homepage": "https://activitywatch.net",
+    "cask": "activitywatch"
+  },
+  {
+    "name": "Hammerspoon",
+    "repo": "Hammerspoon/hammerspoon",
+    "category": "productivity",
+    "description": "用 Lua 脚本自动化 macOS 的窗口、热键和一切",
+    "tags": [
+      "自动化",
+      "Lua"
+    ],
+    "homepage": "https://www.hammerspoon.org",
+    "cask": "hammerspoon"
+  },
+  {
+    "name": "SelfControl",
+    "repo": "SelfControlApp/selfcontrol",
+    "category": "productivity",
+    "description": "在设定时间内屏蔽让自己分心的网站",
+    "tags": [
+      "专注",
+      "屏蔽"
+    ],
+    "cask": "selfcontrol"
+  },
+  {
+    "name": "Stretchly",
+    "repo": "hovancik/stretchly",
+    "category": "productivity",
+    "description": "定时提醒你站起来休息、活动眼睛",
+    "tags": [
+      "休息提醒",
+      "健康"
+    ],
+    "cask": "stretchly"
+  },
+  {
+    "name": "eqMac",
+    "repo": "bitgapp/eqMac",
+    "category": "system",
+    "description": "系统级音频均衡器，菜单栏里调音量和音效",
+    "tags": [
+      "音频",
+      "均衡器"
+    ],
+    "cask": "eqmac"
+  },
+  {
+    "name": "Lunar",
+    "repo": "alin23/lunar",
+    "category": "system",
+    "description": "外接显示器跟着环境光自动调亮度",
+    "tags": [
+      "显示器",
+      "亮度"
+    ],
+    "homepage": "https://lunar.fyi",
+    "cask": "lunar"
+  },
+  {
+    "name": "NTFSTool",
+    "repo": "ntfstool/ntfstool",
+    "category": "system",
+    "description": "在 macOS 上读写 NTFS 磁盘，不需要装内核扩展",
+    "tags": [
+      "NTFS",
+      "磁盘"
+    ],
+    "homepage": "https://ntfstool.com",
+    "cask": "ntfstool"
+  },
+  {
+    "name": "Turbo Boost Switcher",
+    "repo": "rugarciap/Turbo-Boost-Switcher",
+    "category": "system",
+    "description": "关掉 Turbo Boost 给机器降温省电",
+    "tags": [
+      "温度",
+      "省电"
+    ],
+    "cask": "turbo-boost-switcher"
+  },
+  {
+    "name": "Crisp",
+    "repo": "didriksg/Crisp",
+    "category": "system",
+    "description": "菜单栏调外接显示器的 HiDPI 缩放、亮度和音量",
+    "tags": [
+      "显示器",
+      "缩放"
+    ],
+    "homepage": "https://crispmac.app/",
+    "cask": "crisp"
+  },
+  {
+    "name": "Karabiner-Elements",
+    "repo": "pqrs-org/Karabiner-Elements",
+    "category": "system",
+    "description": "强大的键盘改键工具，支持复杂规则和分层配置",
+    "tags": [
+      "键盘",
+      "改键"
+    ],
+    "cask": "karabiner-elements"
+  },
+  {
+    "name": "GitUp",
+    "repo": "git-up/GitUp",
+    "category": "developer",
+    "description": "图形化 Git 客户端，专注把提交历史看清楚",
+    "tags": [
+      "Git",
+      "版本控制"
+    ]
+  },
+  {
+    "name": "GitHub Desktop",
+    "repo": "desktop/desktop",
+    "category": "developer",
+    "description": "GitHub 官方桌面客户端，分支、提交、PR 都能点",
+    "tags": [
+      "Git",
+      "GitHub"
+    ],
+    "homepage": "https://github.com/apps/desktop",
+    "cask": "github"
+  },
+  {
+    "name": "Insomnia",
+    "repo": "Kong/insomnia",
+    "category": "developer",
+    "description": "REST、GraphQL 与 gRPC 的接口调试客户端",
+    "tags": [
+      "API",
+      "调试"
+    ],
+    "cask": "insomnia"
+  },
+  {
+    "name": "DBeaver",
+    "repo": "dbeaver/dbeaver",
+    "category": "developer",
+    "description": "通用数据库客户端，主流数据库几乎都支持",
+    "tags": [
+      "数据库",
+      "SQL"
+    ],
+    "cask": "dbeaver-community"
+  },
+  {
+    "name": "TablePro",
+    "repo": "TableProApp/TablePro",
+    "category": "developer",
+    "description": "原生 macOS 数据库客户端，MySQL、PostgreSQL、SQLite 都能连",
+    "tags": [
+      "数据库",
+      "SQL"
+    ],
+    "homepage": "https://tablepro.app",
+    "cask": "tablepro"
+  },
+  {
+    "name": "MQTTX",
+    "repo": "emqx/MQTTX",
+    "category": "developer",
+    "description": "MQTT 5.0 桌面客户端，调试物联网消息很方便",
+    "tags": [
+      "MQTT",
+      "物联网"
+    ],
+    "cask": "mqttx"
+  },
+  {
+    "name": "Xcodes",
+    "repo": "RobotsAndPencils/XcodesApp",
+    "category": "developer",
+    "description": "一键安装并在多个 Xcode 版本之间切换",
+    "tags": [
+      "Xcode",
+      "iOS"
+    ]
+  },
+  {
+    "name": "MiniSim",
+    "repo": "okwasniewski/MiniSim",
+    "category": "developer",
+    "description": "菜单栏里快速启动 iOS 与 Android 模拟器",
+    "tags": [
+      "模拟器",
+      "移动开发"
+    ],
+    "homepage": "https://www.minisim.app/",
+    "cask": "minisim"
+  },
+  {
+    "name": "VimR",
+    "repo": "qvacua/vimr",
+    "category": "developer",
+    "description": "macOS 上的 Neovim 图形前端",
+    "tags": [
+      "Neovim",
+      "编辑器"
+    ],
+    "cask": "vimr"
+  },
+  {
+    "name": "ImHex",
+    "repo": "WerWolv/ImHex",
+    "category": "developer",
+    "description": "面向逆向工程的十六进制编辑器",
+    "tags": [
+      "十六进制",
+      "逆向"
+    ],
+    "homepage": "https://imhex.werwolv.net/",
+    "cask": "imhex"
+  },
+  {
+    "name": "VSCodium",
+    "repo": "VSCodium/vscodium",
+    "category": "developer",
+    "description": "去掉微软品牌与遥测的 VS Code 构建",
+    "tags": [
+      "编辑器",
+      "VS Code"
+    ],
+    "homepage": "https://vscodium.com/",
+    "cask": "vscodium"
+  },
+  {
+    "name": "UTM",
+    "repo": "utmapp/UTM",
+    "category": "developer",
+    "description": "在 Mac 上跑 Windows、Linux 虚拟机的图形界面",
+    "tags": [
+      "虚拟机",
+      "模拟器"
+    ],
+    "homepage": "https://getutm.app",
+    "cask": "utm"
+  },
+  {
+    "name": "Gifski",
+    "repo": "sindresorhus/Gifski",
+    "category": "media",
+    "description": "把视频转成高质量 GIF，画质损失小",
+    "tags": [
+      "GIF",
+      "转换"
+    ]
+  },
+  {
+    "name": "WebTorrent Desktop",
+    "repo": "webtorrent/webtorrent-desktop",
+    "category": "media",
+    "description": "边下边播的种子流媒体客户端",
+    "tags": [
+      "BT",
+      "流媒体"
+    ],
+    "cask": "webtorrent"
+  },
+  {
+    "name": "Kodi",
+    "repo": "xbmc/xbmc",
+    "category": "media",
+    "description": "老牌家庭影院与媒体中心",
+    "tags": [
+      "影音中心",
+      "播放器"
+    ],
+    "homepage": "https://kodi.tv/",
+    "cask": "kodi"
+  },
+  {
+    "name": "Clementine",
+    "repo": "clementine-player/Clementine",
+    "category": "media",
+    "description": "音乐播放器与曲库管理工具",
+    "tags": [
+      "音乐",
+      "播放器"
+    ],
+    "homepage": "https://www.clementine-player.org/",
+    "cask": "clementine"
+  },
+  {
+    "name": "Cog",
+    "repo": "losnoco/Cog",
+    "category": "media",
+    "description": "轻巧的无损音频播放器",
+    "tags": [
+      "音乐",
+      "无损"
+    ],
+    "homepage": "https://cogx.org/"
+  },
+  {
+    "name": "YesPlayMusic",
+    "repo": "qier222/YesPlayMusic",
+    "category": "media",
+    "description": "第三方网易云音乐桌面客户端，界面清爽",
+    "tags": [
+      "音乐",
+      "网易云"
+    ],
+    "homepage": "https://yesplaymusic.0xtangerine.com",
+    "cask": "yesplaymusic"
+  },
+  {
+    "name": "fre:ac",
+    "repo": "enzo1982/freac",
+    "category": "media",
+    "description": "音频格式转换与 CD 抓轨工具",
+    "tags": [
+      "音频转换",
+      "抓轨"
+    ],
+    "cask": "freac"
+  },
+  {
+    "name": "gPodder",
+    "repo": "gpodder/gpodder",
+    "category": "media",
+    "description": "开源播客客户端，订阅、下载、同步",
+    "tags": [
+      "播客",
+      "订阅"
+    ],
+    "homepage": "https://gpodder.github.io/",
+    "cask": "gpodder"
+  },
+  {
+    "name": "Notesnook",
+    "repo": "streetwriters/notesnook",
+    "category": "notes",
+    "description": "端到端加密的笔记应用，Evernote 的替代品",
+    "tags": [
+      "笔记",
+      "加密"
+    ],
+    "homepage": "https://notesnook.com",
+    "cask": "notesnook"
+  },
+  {
+    "name": "FSNotes",
+    "repo": "glushchenko/fsnotes",
+    "category": "notes",
+    "description": "macOS 上的纯文本与 Markdown 笔记管理器",
+    "tags": [
+      "笔记",
+      "Markdown"
+    ],
+    "cask": "fsnotes"
+  },
+  {
+    "name": "MarkEdit",
+    "repo": "MarkEdit-app/MarkEdit",
+    "category": "notes",
+    "description": "原生轻量的 Markdown 编辑器，打开就能写",
+    "tags": [
+      "Markdown",
+      "写作"
+    ],
+    "homepage": "https://annexedit.com/",
+    "cask": "markedit"
+  },
+  {
+    "name": "Zettlr",
+    "repo": "Zettlr/Zettlr",
+    "category": "notes",
+    "description": "面向学术写作的 Markdown 编辑器，支持引用与导出",
+    "tags": [
+      "Markdown",
+      "学术写作"
+    ],
+    "homepage": "https://www.zettlr.com/",
+    "cask": "zettlr"
+  },
+  {
+    "name": "MiaoYan",
+    "repo": "tw93/MiaoYan",
+    "category": "notes",
+    "description": "轻量 Markdown 笔记，分栏预览、支持 LaTeX",
+    "tags": [
+      "笔记",
+      "Markdown"
+    ],
+    "homepage": "https://miaoyan.app/",
+    "cask": "miaoyan"
+  },
+  {
+    "name": "Koodo Reader",
+    "repo": "koodo-reader/koodo-reader",
+    "category": "notes",
+    "description": "电子书管理与阅读器，多格式、可同步",
+    "tags": [
+      "电子书",
+      "阅读器"
+    ],
+    "homepage": "https://koodoreader.com",
+    "cask": "koodo-reader"
+  },
+  {
+    "name": "Telegram Desktop",
+    "repo": "telegramdesktop/tdesktop",
+    "category": "communication",
+    "description": "Telegram 官方桌面客户端",
+    "tags": [
+      "即时通讯",
+      "Telegram"
+    ],
+    "homepage": "https://desktop.telegram.org/",
+    "cask": "telegram"
+  },
+  {
+    "name": "Franz",
+    "repo": "meetfranz/franz",
+    "category": "communication",
+    "description": "把多个聊天服务聚合到一个窗口里",
+    "tags": [
+      "聚合聊天",
+      "多账号"
+    ],
+    "cask": "franz"
+  },
+  {
+    "name": "meetily",
+    "repo": "Zackriya-Solutions/meetily",
+    "category": "ai",
+    "description": "本地优先的 AI 会议记录，录音转写后自动生成摘要",
+    "tags": [
+      "会议记录",
+      "转写"
+    ],
+    "homepage": "https://meetily.ai",
+    "cask": "meetily"
+  },
+  {
+    "name": "balenaEtcher",
+    "repo": "balena-io/etcher",
+    "category": "utilities",
+    "description": "把系统镜像安全刷进 SD 卡和 U 盘",
+    "tags": [
+      "镜像",
+      "U 盘"
+    ],
+    "homepage": "https://etcher.io/",
+    "cask": "etcher"
+  },
+  {
+    "name": "Gopeed",
+    "repo": "GopeedLab/gopeed",
+    "category": "utilities",
+    "description": "支持 HTTP、BT、磁力链的多协议下载器",
+    "tags": [
+      "下载",
+      "BT"
+    ],
+    "homepage": "https://gopeed.com",
+    "formula": "gopeed"
+  },
+  {
+    "name": "dupeGuru",
+    "repo": "arsenetar/dupeguru",
+    "category": "utilities",
+    "description": "扫描并清理重复文件，按内容比对",
+    "tags": [
+      "查重",
+      "清理"
+    ],
+    "homepage": "https://dupeguru.voltaicideas.net/",
+    "cask": "dupeguru"
+  },
+  {
+    "name": "Sloth",
+    "repo": "sveinbjornt/Sloth",
+    "category": "utilities",
+    "description": "查看某个进程占用了哪些文件和网络连接",
+    "tags": [
+      "进程",
+      "网络"
+    ],
+    "cask": "sloth"
+  },
+  {
+    "name": "TRex",
+    "repo": "amebalabs/TRex",
+    "category": "utilities",
+    "description": "从图片和视频里把不能复制的文字 OCR 出来",
+    "tags": [
+      "OCR",
+      "文字识别"
+    ],
+    "cask": "trex"
+  },
+  {
+    "name": "Input Source Pro",
+    "repo": "runjuu/InputSourcePro",
+    "category": "utilities",
+    "description": "按应用自动切换输入法，多语言用户的救星",
+    "tags": [
+      "输入法",
+      "键盘"
+    ],
+    "homepage": "https://inputsource.pro",
+    "cask": "input-source-pro"
+  },
+  {
+    "name": "Pika",
+    "repo": "superhighfives/pika",
+    "category": "utilities",
+    "description": "原生取色器，菜单栏随取随用",
+    "tags": [
+      "取色",
+      "设计"
+    ],
+    "homepage": "https://superhighfives.com/pika",
+    "cask": "pika"
+  },
+  {
+    "name": "DropPoint",
+    "repo": "GameGodS3/DropPoint",
+    "category": "utilities",
+    "description": "拖拽中转站，让跨窗口拖文件更顺手",
+    "tags": [
+      "拖拽",
+      "效率"
+    ]
+  },
+  {
+    "name": "MacPacker",
+    "repo": "sarensw/MacPacker",
+    "category": "utilities",
+    "description": "不解压也能预览压缩包里的内容",
+    "tags": [
+      "压缩",
+      "预览"
+    ],
+    "homepage": "https://macpacker.app/en",
+    "cask": "macpacker"
+  },
+  {
+    "name": "QLVideo",
+    "repo": "Marginal/QLVideo",
+    "category": "utilities",
+    "description": "让 Finder 的快速预览支持更多视频格式",
+    "tags": [
+      "QuickLook",
+      "视频"
+    ]
+  },
+  {
+    "name": "FreeCAD",
+    "repo": "FreeCAD/FreeCAD",
+    "category": "design",
+    "description": "开源参数化 3D 建模工具",
+    "tags": [
+      "3D",
+      "建模"
+    ],
+    "homepage": "https://www.freecad.org/",
+    "cask": "freecad"
+  },
+  {
+    "name": "Pencil2D",
+    "repo": "pencil2d/pencil",
+    "category": "design",
+    "description": "轻量的 2D 手绘动画工具",
+    "tags": [
+      "动画",
+      "手绘"
+    ],
+    "cask": "pencil"
+  },
+  {
+    "name": "ExifCleaner",
+    "repo": "szTheory/exifcleaner",
+    "category": "design",
+    "description": "批量清除图片元数据，发布前保护隐私",
+    "tags": [
+      "元数据",
+      "隐私"
+    ],
+    "homepage": "https://exifcleaner.com",
+    "cask": "exifcleaner"
+  },
+  {
+    "name": "Brave",
+    "repo": "brave/brave-browser",
+    "category": "browser",
+    "description": "内置广告与追踪拦截的浏览器",
+    "tags": [
+      "浏览器",
+      "隐私"
+    ],
+    "homepage": "https://brave.com",
+    "cask": "brave-browser"
+  },
+  {
+    "name": "Min",
+    "repo": "minbrowser/min",
+    "category": "browser",
+    "description": "极简快速的浏览器，专注阅读本身",
+    "tags": [
+      "浏览器",
+      "极简"
+    ],
+    "homepage": "https://minbrowser.org",
+    "cask": "min"
+  },
+  {
+    "name": "Finicky",
+    "repo": "johnste/finicky",
+    "category": "browser",
+    "description": "按规则把不同链接分发给不同浏览器打开",
+    "tags": [
+      "浏览器",
+      "默认应用"
+    ],
+    "cask": "finicky"
+  },
+  {
+    "name": "Cryptomator",
+    "repo": "cryptomator/cryptomator",
+    "category": "security",
+    "description": "给云盘里的文件做透明加密",
+    "tags": [
+      "加密",
+      "云存储"
+    ],
+    "homepage": "https://cryptomator.org/",
+    "cask": "cryptomator"
+  },
+  {
+    "name": "Tunnelblick",
+    "repo": "Tunnelblick/Tunnelblick",
+    "category": "security",
+    "description": "OpenVPN 的 macOS 图形客户端",
+    "tags": [
+      "VPN",
+      "OpenVPN"
+    ],
+    "cask": "tunnelblick"
+  },
+  {
+    "name": "LinkLiar",
+    "repo": "halo/LinkLiar",
+    "category": "security",
+    "description": "一键随机化 MAC 地址，保护隐私",
+    "tags": [
+      "隐私",
+      "网络"
+    ],
+    "homepage": "https://halo.github.io/LinkLiar/",
+    "cask": "linkliar"
+  },
+  {
+    "name": "OpenRCT2",
+    "repo": "OpenRCT2/OpenRCT2",
+    "category": "games",
+    "description": "过山车大亨 2 的开源重制版，支持联机",
+    "tags": [
+      "模拟经营",
+      "重制"
+    ],
+    "cask": "openrct2"
+  },
+  {
+    "name": "Battle for Wesnoth",
+    "repo": "wesnoth/wesnoth",
+    "category": "games",
+    "description": "回合制战棋策略游戏，单机与联机都有",
+    "tags": [
+      "战棋",
+      "策略"
+    ],
+    "homepage": "https://www.wesnoth.org/"
+  },
+  {
+    "name": "Widelands",
+    "repo": "widelands/widelands",
+    "category": "games",
+    "description": "开源即时战略游戏，采资源、建城镇、打部落",
+    "tags": [
+      "即时战略",
+      "建造"
+    ],
+    "homepage": "https://www.widelands.org",
+    "formula": "widelands"
+  },
+  {
+    "name": "Sabaki",
+    "repo": "SabakiHQ/Sabaki",
+    "category": "games",
+    "description": "优雅的围棋棋盘与 SGF 棋谱编辑器",
+    "tags": [
+      "围棋",
+      "棋谱"
+    ],
+    "homepage": "https://sabaki.yichuanshen.de/",
+    "cask": "sabaki"
   }
 ]
