@@ -358,7 +358,7 @@
 | [Harbor](https://github.com/thsnkhn/harbor) | 原生下载管理器，支持直链、磁力与 BT 种子 | — | Swift | GPL-3.0 | 840 | 2026-12-11 |
 | [OpenTypeless](https://github.com/tover0314-w/opentypeless) | 开源 AI 语音输入，按下快捷键说话即可在任何应用里输入文字 | — | Rust | MIT | 737 | 2026-12-13 |
 | [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) | 开源的 MTP 设备管理工具，在 Mac 与安卓之间传文件 | — | Swift | GPL-2.0 | 494 | 2026-12-07 |
-| [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) | 菜单栏里的 Google Drive 同步工具 | — | Swift | MIT | 445 | 2026-12-09 |
+| [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) | 菜单栏里的 Google Drive 同步工具 | — | Swift | MIT | 446 | 2026-12-09 |
 | [DNS Easy Switcher](https://github.com/glinford/dns-easy-switcher) ⏳ | 菜单栏里快速切换 DNS 服务商或自定义解析 | — | Swift | MIT | 367 | 2025-11-18 |
 | [MaCursor](https://github.com/writronic/MaCursor) | 为 macOS 换自定义鼠标指针主题 | — | Swift | GPL-3.0 | 275 | 2026-11-28 |
 
@@ -380,7 +380,7 @@
 | [ImageOptim](https://github.com/ImageOptim/ImageOptim) | 无损压缩 PNG、JPEG、GIF 图片，并可清理元数据 [官网](https://imageoptim.com) | `brew install --cask imageoptim` | HTML | GPL-2.0 | 10k | 2026-07-13 |
 | [Lap](https://github.com/julyx10/lap) | 离线优先的照片管理器，适合整理本地大型图库 | `brew install --cask lap` | Rust | GPL-3.0 | 4.8k | 2026-12-16 |
 | [macshot](https://github.com/sw33tLie/macshot) | 原生截图与录屏工具，支持标注、长截图、OCR 与 GIF | `brew install --cask macshot` | Swift | GPL-3.0 | 4.6k | 2026-11-24 |
-| [TinyPNG4Mac](https://github.com/kyleduo/TinyPNG4Mac) | TinyPNG 的原生 Mac 客户端，批量压缩图片 | `brew install --cask tinypng4mac` | Swift | MIT | 4.0k | 2026-04-13 |
+| [TinyPNG4Mac](https://github.com/kyleduo/TinyPNG4Mac) | TinyPNG 的原生 Mac 客户端，批量压缩图片 | `brew install --cask tinypng4mac` | Swift | MIT | 4.0k | 2026-12-16 |
 | [uPic](https://github.com/gee1k/uPic) | 原生图床客户端，把图片上传到自己的对象存储或图床 | — | Swift | Apache-2.0 | 3.8k | 2026-12-13 |
 | [ExifCleaner](https://github.com/szTheory/exifcleaner) | 批量清除图片元数据，发布前保护隐私 [官网](https://exifcleaner.com) | `brew install --cask exifcleaner` | TypeScript | MIT | 3.0k | 2026-12-07 |
 | [Equinox](https://github.com/rlxone/Equinox) | 制作 macOS 动态壁纸，让壁纸随时间变化 | `brew install --cask equinox` | Swift | MIT | 2.2k | 2026-09-25 |
@@ -409,7 +409,7 @@
 | --- | --- |
 | 收录应用 | 262 |
 | 分类 | 12 |
-| Star 总数 | 4,285,668 |
+| Star 总数 | 4,285,748 |
 | 原生语言（Swift / ObjC / C / C++）实现 | 156 |
 | 超过一年未提交 | 8 |
 | 元数据同步时间 | 2026-12-16 |
