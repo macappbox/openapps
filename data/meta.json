@@ -2543,18 +2543,6 @@
         "publishedAt": "2026-11-04T11:29:23Z"
       }
     },
-    "robotsandpencils/xcodesapp": {
-      "stars": 8680,
-      "license": "MIT",
-      "language": "Swift",
-      "archived": false,
-      "pushedAt": "2026-11-24T15:05:29Z",
-      "lastRelease": {
-        "tag": "v4.2.1b43",
-        "url": "https://github.com/XcodesOrg/XcodesApp/releases/tag/v4.2.1b43",
-        "publishedAt": "2026-11-24T15:04:53Z"
-      }
-    },
     "okwasniewski/minisim": {
       "stars": 3219,
       "license": "MIT",
@@ -2874,18 +2862,6 @@
         "publishedAt": "2022-09-12T13:31:23Z"
       }
     },
-    "marginal/qlvideo": {
-      "stars": 3690,
-      "license": "GPL-2.0",
-      "language": "Objective-C",
-      "archived": false,
-      "pushedAt": "2026-12-12T18:27:12Z",
-      "lastRelease": {
-        "tag": "rel-314",
-        "url": "https://github.com/Marginal/QuickLookVideo/releases/tag/rel-314",
-        "publishedAt": "2026-11-25T18:09:30Z"
-      }
-    },
     "freecad/freecad": {
       "stars": 36501,
       "license": "LGPL-2.1",
@@ -3073,7 +3049,19 @@
         "publishedAt": "2026-10-23T17:15:44Z"
       }
     },
-    "sarensw/macpacker": {
+    "xcodesorg/xcodesapp": {
+      "stars": 8680,
+      "license": "MIT",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-11-24T15:05:29Z",
+      "lastRelease": {
+        "tag": "v4.2.1b43",
+        "url": "https://github.com/XcodesOrg/XcodesApp/releases/tag/v4.2.1b43",
+        "publishedAt": "2026-11-24T15:04:53Z"
+      }
+    },
+    "macpacker/macpacker": {
       "stars": 1725,
       "license": "GPL-3.0",
       "language": "Swift",
@@ -3083,6 +3071,18 @@
         "tag": "v1.4.0",
         "url": "https://github.com/MacPacker/MacPacker/releases/tag/v1.4.0",
         "publishedAt": "2026-12-10T14:43:24Z"
+      }
+    },
+    "marginal/quicklookvideo": {
+      "stars": 3690,
+      "license": "GPL-2.0",
+      "language": "Objective-C",
+      "archived": false,
+      "pushedAt": "2026-12-12T18:27:12Z",
+      "lastRelease": {
+        "tag": "rel-314",
+        "url": "https://github.com/Marginal/QuickLookVideo/releases/tag/rel-314",
+        "publishedAt": "2026-11-25T18:09:30Z"
       }
     }
   }

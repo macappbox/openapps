@@ -2393,7 +2393,7 @@
   },
   {
     "name": "Xcodes",
-    "repo": "RobotsAndPencils/XcodesApp",
+    "repo": "XcodesOrg/XcodesApp",
     "category": "developer",
     "description": "一键安装并在多个 Xcode 版本之间切换",
     "tags": [
@@ -2751,7 +2751,7 @@
   },
   {
     "name": "MacPacker",
-    "repo": "sarensw/MacPacker",
+    "repo": "MacPacker/MacPacker",
     "category": "utilities",
     "description": "不解压也能预览压缩包里的内容",
     "tags": [
@@ -2763,7 +2763,7 @@
   },
   {
     "name": "QLVideo",
-    "repo": "Marginal/QLVideo",
+    "repo": "Marginal/QuickLookVideo",
     "category": "utilities",
     "description": "让 Finder 的快速预览支持更多视频格式",
     "tags": [

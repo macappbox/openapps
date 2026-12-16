@@ -142,7 +142,7 @@
 | [iTerm2](https://github.com/gnachman/iTerm2) | macOS 上功能最全面的终端模拟器，支持分屏、搜索、SSH 集成 [官网](https://iterm2.com) | `brew install --cask iterm2` | Swift | GPL-2.0 | 18k | 2026-12-14 |
 | [GitUp](https://github.com/git-up/GitUp) | 图形化 Git 客户端，专注把提交历史看清楚 | — | Objective-C | GPL-3.0 | 12k | 2026-12-07 |
 | [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) | 在 Apple Silicon 上虚拟化运行 macOS 与 ARM Linux 的图形工具 | `brew install --cask virtualbuddy` | Swift | BSD-2-Clause | 9.1k | 2026-12-08 |
-| [Xcodes](https://github.com/RobotsAndPencils/XcodesApp) | 一键安装并在多个 Xcode 版本之间切换 | — | Swift | MIT | 8.7k | 2026-11-24 |
+| [Xcodes](https://github.com/XcodesOrg/XcodesApp) | 一键安装并在多个 Xcode 版本之间切换 | — | Swift | MIT | 8.7k | 2026-11-24 |
 | [MacVim](https://github.com/macvim-dev/macvim) | Vim 的 macOS 图形版，完整支持 Vim 生态与插件 [官网](https://macvim.org) | `brew install macvim` | Vim Script | Vim | 7.9k | 2026-12-10 |
 | [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) | 原生 macOS 的 MySQL / MariaDB 数据库客户端 | `brew install --cask sequel-ace` | Objective-C | MIT | 7.6k | 2026-12-14 |
 | [VimR](https://github.com/qvacua/vimr) | macOS 上的 Neovim 图形前端 | `brew install --cask vimr` | Swift | MIT | 7.0k | 2026-12-10 |
@@ -344,13 +344,13 @@
 | [Input Source Pro](https://github.com/runjuu/InputSourcePro) | 按应用自动切换输入法，多语言用户的救星 [官网](https://inputsource.pro) | `brew install --cask input-source-pro` | Swift | GPL-3.0 | 3.8k | 2026-12-12 |
 | [Snapzy](https://github.com/duongductrong/Snapzy) | 原生截图与录屏工具，自带标注和美化 [官网](https://snapzy.app) | `brew install --cask snapzy` | Swift | BSD-3-Clause | 3.7k | 2026-12-13 |
 | [HatchZip](https://github.com/xevrion/hatchzip) | 免费的压缩包解压工具，常见格式都能开 [官网](https://hatchzip.dev) | — | Rust | Apache-2.0 | 3.7k | 2026-12-13 |
-| [QLVideo](https://github.com/Marginal/QLVideo) | 让 Finder 的快速预览支持更多视频格式 | — | Objective-C | GPL-2.0 | 3.7k | 2026-12-12 |
+| [QLVideo](https://github.com/Marginal/QuickLookVideo) | 让 Finder 的快速预览支持更多视频格式 | — | Objective-C | GPL-2.0 | 3.7k | 2026-12-12 |
 | [macUSB](https://github.com/Kruszoneq/macUSB) | 一键制作 macOS 启动安装盘 | `brew install --cask macusb` | Swift | MIT | 3.5k | 2026-12-05 |
 | [Pika](https://github.com/superhighfives/pika) | 原生取色器，菜单栏随取随用 [官网](https://superhighfives.com/pika) | `brew install --cask pika` | Swift | MIT | 2.6k | 2026-12-10 |
 | [Screendrop](https://github.com/fayazara/Screendrop) | 原生截图与录屏工具，一键生成可分享的链接，自带服务可自建，Loom 的替代品 | `brew install --cask screendrop` | Swift | CC0-1.0 | 2.6k | 2026-12-09 |
 | [TRex](https://github.com/amebalabs/TRex) | 从图片和视频里把不能复制的文字 OCR 出来 | `brew install --cask trex` | Swift | MIT | 2.0k | 2026-12-12 |
 | [Table Habit](https://github.com/FriesI23/mhabit) | 习惯打卡应用，支持成长图表与离线同步 | — | Dart | Apache-2.0 | 1.8k | 2026-12-14 |
-| [MacPacker](https://github.com/sarensw/MacPacker) | 不解压也能预览压缩包里的内容 [官网](https://macpacker.app/en) | `brew install --cask macpacker` | Swift | GPL-3.0 | 1.7k | 2026-12-13 |
+| [MacPacker](https://github.com/MacPacker/MacPacker) | 不解压也能预览压缩包里的内容 [官网](https://macpacker.app/en) | `brew install --cask macpacker` | Swift | GPL-3.0 | 1.7k | 2026-12-13 |
 | [FluxMarkdown](https://github.com/xykong/flux-markdown) | Quick Look 扩展，支持 Mermaid、KaTeX、GFM 的 Markdown 预览 | — | Swift | GPL-3.0 | 1.4k | 2026-12-13 |
 | [muCommander](https://github.com/mucommander/mucommander) | 双窗格跨平台文件管理器，支持压缩包、FTP 与多种协议 [官网](https://www.mucommander.com) | `brew install --cask mucommander` | Java | GPL-3.0 | 1.3k | 2026-12-13 |
 | [DropPoint](https://github.com/GameGodS3/DropPoint) | 拖拽中转站，让跨窗口拖文件更顺手 | — | JavaScript | GPL-3.0 | 1.1k | 2026-08-04 |
