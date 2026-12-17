@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:06:57.596Z",
+  "generatedAt": "2026-12-17T09:28:59.430Z",
   "note": "此文件由 scripts/sync-meta.mjs 自动生成，请勿手工修改",
   "repos": {
     "0xmassi/stik_app": {
@@ -27,7 +27,7 @@
       }
     },
     "activitywatch/activitywatch": {
-      "stars": 20111,
+      "stars": 20112,
       "license": "MPL-2.0",
       "language": "Python",
       "archived": false,
@@ -175,7 +175,7 @@
       "license": null,
       "language": "C++",
       "archived": false,
-      "pushedAt": "2026-12-17T05:15:54Z",
+      "pushedAt": "2026-12-17T09:08:26Z",
       "lastRelease": {
         "tag": "Audacity-4.0.2",
         "url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2",
@@ -195,7 +195,7 @@
       }
     },
     "ayangweb/bongocat": {
-      "stars": 25232,
+      "stars": 25234,
       "license": "Apache-2.0",
       "language": "Rust",
       "archived": false,
@@ -231,7 +231,7 @@
       }
     },
     "beingpax/voiceink": {
-      "stars": 7391,
+      "stars": 7392,
       "license": null,
       "language": "Swift",
       "archived": false,
@@ -255,7 +255,7 @@
       }
     },
     "blender/blender": {
-      "stars": 23815,
+      "stars": 23820,
       "license": null,
       "language": "C++",
       "archived": false,
@@ -287,7 +287,7 @@
       }
     },
     "browseros-ai/browseros": {
-      "stars": 14721,
+      "stars": 14722,
       "license": "AGPL-3.0",
       "language": "Rust",
       "archived": false,
@@ -299,7 +299,7 @@
       }
     },
     "buxuku/smartsub": {
-      "stars": 6355,
+      "stars": 6356,
       "license": "MIT",
       "language": "TypeScript",
       "archived": false,
@@ -347,11 +347,11 @@
       }
     },
     "cherryhq/cherry-studio": {
-      "stars": 54496,
+      "stars": 54501,
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
-      "pushedAt": "2026-12-17T08:03:25Z",
+      "pushedAt": "2026-12-17T09:22:54Z",
       "lastRelease": {
         "tag": "v2.2.8",
         "url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.8",
@@ -359,7 +359,7 @@
       }
     },
     "chidiwilliams/buzz": {
-      "stars": 23518,
+      "stars": 23520,
       "license": "MIT",
       "language": "Python",
       "archived": false,
@@ -455,7 +455,7 @@
       }
     },
     "crmne/spotifast": {
-      "stars": 12135,
+      "stars": 12139,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
@@ -471,7 +471,7 @@
       "license": "GPL-3.0",
       "language": "Java",
       "archived": false,
-      "pushedAt": "2026-12-17T08:02:12Z",
+      "pushedAt": "2026-12-17T09:23:57Z",
       "lastRelease": {
         "tag": "1.19.7",
         "url": "https://github.com/cryptomator/cryptomator/releases/tag/1.19.7",
@@ -491,11 +491,11 @@
       }
     },
     "dbeaver/dbeaver": {
-      "stars": 52722,
+      "stars": 52723,
       "license": "Apache-2.0",
       "language": "Java",
       "archived": false,
-      "pushedAt": "2026-12-17T07:20:17Z",
+      "pushedAt": "2026-12-17T09:13:32Z",
       "lastRelease": {
         "tag": "26.3.0",
         "url": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.0",
@@ -507,7 +507,7 @@
       "license": "GPL-3.0",
       "language": "JavaScript",
       "archived": false,
-      "pushedAt": "2026-12-16T10:29:03Z",
+      "pushedAt": "2026-12-17T09:27:15Z",
       "lastRelease": {
         "tag": "v7.3.7",
         "url": "https://github.com/dbgate/dbgate/releases/tag/v7.3.7",
@@ -533,9 +533,9 @@
       "archived": false,
       "pushedAt": "2026-12-17T03:26:17Z",
       "lastRelease": {
-        "tag": "release-4.0.0",
-        "url": "https://github.com/desktop/desktop/releases/tag/release-4.0.0",
-        "publishedAt": "2026-12-11T10:19:03Z"
+        "tag": "release-4.0.1",
+        "url": "https://github.com/desktop/desktop/releases/tag/release-4.0.1",
+        "publishedAt": "2026-12-17T09:22:05Z"
       }
     },
     "didriksg/crisp": {
@@ -551,7 +551,7 @@
       }
     },
     "dortania/opencore-legacy-patcher": {
-      "stars": 19302,
+      "stars": 19303,
       "license": null,
       "language": "Python",
       "archived": false,
@@ -575,7 +575,7 @@
       }
     },
     "duongductrong/snapzy": {
-      "stars": 3758,
+      "stars": 3759,
       "license": "BSD-3-Clause",
       "language": "Swift",
       "archived": false,
@@ -587,7 +587,7 @@
       }
     },
     "ebullioscopic/atoll": {
-      "stars": 5499,
+      "stars": 5501,
       "license": "GPL-3.0",
       "language": "Swift",
       "archived": false,
@@ -603,7 +603,7 @@
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
-      "pushedAt": "2026-12-17T07:37:23Z",
+      "pushedAt": "2026-12-17T08:55:09Z",
       "lastRelease": {
         "tag": "v1.12.37",
         "url": "https://github.com/element-hq/element-web/releases/tag/v1.12.37",
@@ -647,7 +647,7 @@
       }
     },
     "espanso/espanso": {
-      "stars": 14948,
+      "stars": 14950,
       "license": "GPL-3.0",
       "language": "Rust",
       "archived": false,
@@ -659,11 +659,11 @@
       }
     },
     "ethanyoq/pagekin": {
-      "stars": 3378,
+      "stars": 3380,
       "license": "GPL-3.0",
       "language": "TypeScript",
       "archived": false,
-      "pushedAt": "2026-12-17T05:06:57Z",
+      "pushedAt": "2026-12-17T09:17:55Z",
       "lastRelease": {
         "tag": "v1.5.6",
         "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6",
@@ -683,7 +683,7 @@
       }
     },
     "exelban/stats": {
-      "stars": 44076,
+      "stars": 44081,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -719,11 +719,11 @@
       }
     },
     "farion1231/cc-switch": {
-      "stars": 161989,
+      "stars": 162015,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
-      "pushedAt": "2026-12-17T07:55:33Z",
+      "pushedAt": "2026-12-17T08:11:46Z",
       "lastRelease": {
         "tag": "v4.0.56",
         "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.56",
@@ -779,7 +779,7 @@
       }
     },
     "fortography/prism-download-manager": {
-      "stars": 5217,
+      "stars": 5228,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
@@ -791,7 +791,7 @@
       }
     },
     "foundry376/mailspring": {
-      "stars": 18101,
+      "stars": 18103,
       "license": "GPL-3.0",
       "language": "TypeScript",
       "archived": false,
@@ -803,7 +803,7 @@
       }
     },
     "frankea/whisky": {
-      "stars": 1263,
+      "stars": 1264,
       "license": "GPL-3.0",
       "language": "Swift",
       "archived": false,
@@ -815,7 +815,7 @@
       }
     },
     "freecad/freecad": {
-      "stars": 36640,
+      "stars": 36645,
       "license": "LGPL-2.1",
       "language": "C++",
       "archived": false,
@@ -863,7 +863,7 @@
       }
     },
     "ganeshrvel/openmtp": {
-      "stars": 7890,
+      "stars": 7892,
       "license": "MIT",
       "language": "JavaScript",
       "archived": false,
@@ -911,7 +911,7 @@
       }
     },
     "getopenscreen/openscreen": {
-      "stars": 9591,
+      "stars": 9594,
       "license": "MIT",
       "language": "TypeScript",
       "archived": false,
@@ -923,7 +923,7 @@
       }
     },
     "ghostty-org/ghostty": {
-      "stars": 65236,
+      "stars": 65239,
       "license": "MIT",
       "language": "Zig",
       "archived": false,
@@ -955,7 +955,7 @@
       }
     },
     "gitemre/device-hub-pro": {
-      "stars": 217,
+      "stars": 218,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -1019,11 +1019,11 @@
       "license": "GPL-2.0",
       "language": "Swift",
       "archived": false,
-      "pushedAt": "2026-12-17T06:10:23Z",
+      "pushedAt": "2026-12-17T08:35:11Z",
       "lastRelease": null
     },
     "gopeedlab/gopeed": {
-      "stars": 30063,
+      "stars": 30068,
       "license": "GPL-3.0",
       "language": "Go",
       "archived": false,
@@ -1047,7 +1047,7 @@
       }
     },
     "grapedjuice/ytm-rs": {
-      "stars": 4937,
+      "stars": 4951,
       "license": "GPL-3.0",
       "language": "Rust",
       "archived": false,
@@ -1059,7 +1059,7 @@
       }
     },
     "grishka/neardrop": {
-      "stars": 6380,
+      "stars": 6379,
       "license": "Unlicense",
       "language": "Swift",
       "archived": false,
@@ -1071,7 +1071,7 @@
       }
     },
     "gyulyvgc/sniffnet": {
-      "stars": 43934,
+      "stars": 43937,
       "license": "Apache-2.0",
       "language": "Rust",
       "archived": false,
@@ -1135,7 +1135,7 @@
       "license": null,
       "language": "C",
       "archived": false,
-      "pushedAt": "2026-12-16T23:01:40Z",
+      "pushedAt": "2026-12-17T09:26:15Z",
       "lastRelease": {
         "tag": "1.11.2",
         "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.11.2",
@@ -1143,7 +1143,7 @@
       }
     },
     "harry0703/mangodisk": {
-      "stars": 7234,
+      "stars": 7241,
       "license": "GPL-3.0",
       "language": "Rust",
       "archived": false,
@@ -1251,7 +1251,7 @@
       }
     },
     "iliyami/macsai": {
-      "stars": 2292,
+      "stars": 2294,
       "license": "BSD-3-Clause",
       "language": "Swift",
       "archived": false,
@@ -1311,7 +1311,7 @@
       "license": "GPL-3.0",
       "language": "C++",
       "archived": false,
-      "pushedAt": "2026-12-17T07:55:52Z",
+      "pushedAt": "2026-12-17T09:18:31Z",
       "lastRelease": {
         "tag": "v0.16.15",
         "url": "https://github.com/islandmed/SculptForge/releases/tag/v0.16.15",
@@ -1323,7 +1323,7 @@
       "license": "GPL-3.0",
       "language": "Java",
       "archived": false,
-      "pushedAt": "2026-12-17T07:03:25Z",
+      "pushedAt": "2026-12-17T09:00:18Z",
       "lastRelease": {
         "tag": "release-9-6-0",
         "url": "https://github.com/iterate-ch/cyberduck/releases/tag/release-9-6-0",
@@ -1331,7 +1331,7 @@
       }
     },
     "ivoronin/tomatobar": {
-      "stars": 3623,
+      "stars": 3624,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -1367,7 +1367,7 @@
       }
     },
     "janhq/jan": {
-      "stars": 46701,
+      "stars": 46702,
       "license": null,
       "language": "Rust",
       "archived": false,
@@ -1391,7 +1391,7 @@
       }
     },
     "jgraph/drawio-desktop": {
-      "stars": 64483,
+      "stars": 64482,
       "license": "GPL-3.0",
       "language": "JavaScript",
       "archived": false,
@@ -1439,7 +1439,7 @@
       }
     },
     "jordanbaird/ice": {
-      "stars": 30244,
+      "stars": 30245,
       "license": "GPL-3.0",
       "language": "Swift",
       "archived": false,
@@ -1455,7 +1455,7 @@
       "license": "GPL-3.0",
       "language": "Rust",
       "archived": false,
-      "pushedAt": "2026-12-17T05:54:55Z",
+      "pushedAt": "2026-12-17T08:24:38Z",
       "lastRelease": {
         "tag": "v0.4.1",
         "url": "https://github.com/julyx10/lap/releases/tag/v0.4.1",
@@ -1475,7 +1475,7 @@
       }
     },
     "kde/krita": {
-      "stars": 10974,
+      "stars": 10975,
       "license": "GPL-3.0",
       "language": "C++",
       "archived": false,
@@ -1511,7 +1511,7 @@
       "license": "Apache-2.0",
       "language": "TypeScript",
       "archived": false,
-      "pushedAt": "2026-12-17T08:03:30Z",
+      "pushedAt": "2026-12-17T09:13:40Z",
       "lastRelease": {
         "tag": "core@13.5.0",
         "url": "https://github.com/Kong/insomnia/releases/tag/core%4013.5.0",
@@ -1519,11 +1519,11 @@
       }
     },
     "koodo-reader/koodo-reader": {
-      "stars": 29207,
+      "stars": 29209,
       "license": "AGPL-3.0",
       "language": "JavaScript",
       "archived": false,
-      "pushedAt": "2026-12-17T07:32:46Z",
+      "pushedAt": "2026-12-17T08:57:30Z",
       "lastRelease": {
         "tag": "v2.4.9",
         "url": "https://github.com/koodo-reader/koodo-reader/releases/tag/v2.4.9",
@@ -1535,7 +1535,7 @@
       "license": "GPL-3.0",
       "language": "Python",
       "archived": false,
-      "pushedAt": "2026-12-17T05:53:07Z",
+      "pushedAt": "2026-12-17T08:22:08Z",
       "lastRelease": {
         "tag": "v9.20.0",
         "url": "https://github.com/kovidgoyal/calibre/releases/tag/v9.20.0",
@@ -1547,7 +1547,7 @@
       "license": "GPL-3.0",
       "language": "Python",
       "archived": false,
-      "pushedAt": "2026-12-17T05:54:02Z",
+      "pushedAt": "2026-12-17T08:22:16Z",
       "lastRelease": {
         "tag": "v0.51.1",
         "url": "https://github.com/kovidgoyal/kitty/releases/tag/v0.51.1",
@@ -1615,7 +1615,7 @@
       }
     },
     "l0ng-ai/tty7": {
-      "stars": 1605,
+      "stars": 1606,
       "license": "Apache-2.0",
       "language": "Rust",
       "archived": false,
@@ -1655,7 +1655,7 @@
       "license": "GPL-3.0",
       "language": "Python",
       "archived": false,
-      "pushedAt": "2026-12-16T17:24:14Z",
+      "pushedAt": "2026-12-17T08:50:52Z",
       "lastRelease": {
         "tag": "v1.0.1",
         "url": "https://github.com/Lennolium/swiftGuard/releases/tag/v1.0.1",
@@ -1675,7 +1675,7 @@
       }
     },
     "linearmouse/linearmouse": {
-      "stars": 7339,
+      "stars": 7342,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -1687,7 +1687,7 @@
       }
     },
     "localsend/localsend": {
-      "stars": 104423,
+      "stars": 104449,
       "license": "Apache-2.0",
       "language": "Dart",
       "archived": false,
@@ -1699,11 +1699,11 @@
       }
     },
     "logseq/logseq": {
-      "stars": 45919,
+      "stars": 45921,
       "license": "AGPL-3.0",
       "language": "Clojure",
       "archived": false,
-      "pushedAt": "2026-12-17T08:03:40Z",
+      "pushedAt": "2026-12-17T09:20:25Z",
       "lastRelease": {
         "tag": "2.0.4",
         "url": "https://github.com/logseq/logseq/releases/tag/2.0.4",
@@ -1719,7 +1719,7 @@
       "lastRelease": null
     },
     "luckjiawei/frpc-desktop": {
-      "stars": 7018,
+      "stars": 7017,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
@@ -1755,7 +1755,7 @@
       }
     },
     "macpacker/macpacker": {
-      "stars": 1753,
+      "stars": 1754,
       "license": "GPL-3.0",
       "language": "Swift",
       "archived": false,
@@ -1779,11 +1779,11 @@
       }
     },
     "manaflow-ai/cmux": {
-      "stars": 29225,
+      "stars": 29226,
       "license": null,
       "language": "Swift",
       "archived": false,
-      "pushedAt": "2026-12-17T08:04:25Z",
+      "pushedAt": "2026-12-17T09:27:18Z",
       "lastRelease": {
         "tag": "v0.65.2.2",
         "url": "https://github.com/manaflow-ai/cmux/releases/tag/v0.65.2.2",
@@ -1827,7 +1827,7 @@
       }
     },
     "markedit-app/markedit": {
-      "stars": 6126,
+      "stars": 6127,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -1839,7 +1839,7 @@
       }
     },
     "marktext/marktext": {
-      "stars": 65025,
+      "stars": 65027,
       "license": "MIT",
       "language": "TypeScript",
       "archived": false,
@@ -1875,7 +1875,7 @@
       }
     },
     "mifi/lossless-cut": {
-      "stars": 47178,
+      "stars": 47180,
       "license": "GPL-2.0",
       "language": "TypeScript",
       "archived": false,
@@ -1911,7 +1911,7 @@
       }
     },
     "mintplex-labs/anything-llm": {
-      "stars": 69324,
+      "stars": 69326,
       "license": "MIT",
       "language": "JavaScript",
       "archived": false,
@@ -1935,7 +1935,7 @@
       }
     },
     "molunerfinn/picgo": {
-      "stars": 27577,
+      "stars": 27575,
       "license": "MIT",
       "language": "TypeScript",
       "archived": false,
@@ -1947,7 +1947,7 @@
       }
     },
     "momenbasel/pesty": {
-      "stars": 213,
+      "stars": 214,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -1983,7 +1983,7 @@
       }
     },
     "moonlight-stream/moonlight-qt": {
-      "stars": 20275,
+      "stars": 20276,
       "license": "GPL-3.0",
       "language": "C++",
       "archived": false,
@@ -1995,7 +1995,7 @@
       }
     },
     "mrkai77/loop": {
-      "stars": 12139,
+      "stars": 12140,
       "license": "GPL-3.0",
       "language": "Swift",
       "archived": false,
@@ -2079,7 +2079,7 @@
       }
     },
     "nikitabobko/aerospace": {
-      "stars": 24133,
+      "stars": 24134,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -2091,7 +2091,7 @@
       }
     },
     "nikolaeu/numi": {
-      "stars": 6548,
+      "stars": 6547,
       "license": "MIT",
       "language": "JavaScript",
       "archived": false,
@@ -2103,7 +2103,7 @@
       }
     },
     "nilbuild/pennywise": {
-      "stars": 3874,
+      "stars": 3875,
       "license": "MIT",
       "language": "JavaScript",
       "archived": false,
@@ -2195,7 +2195,7 @@
       }
     },
     "objective-see/lulu": {
-      "stars": 13881,
+      "stars": 13883,
       "license": "GPL-3.0",
       "language": "Objective-C",
       "archived": false,
@@ -2207,7 +2207,7 @@
       }
     },
     "obsproject/obs-studio": {
-      "stars": 81081,
+      "stars": 81086,
       "license": "GPL-2.0",
       "language": "C",
       "archived": false,
@@ -2231,11 +2231,11 @@
       }
     },
     "ollama/ollama": {
-      "stars": 190439,
+      "stars": 190445,
       "license": "MIT",
       "language": "Go",
       "archived": false,
-      "pushedAt": "2026-12-17T06:54:17Z",
+      "pushedAt": "2026-12-17T08:41:47Z",
       "lastRelease": {
         "tag": "v0.40.23",
         "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
@@ -2243,7 +2243,7 @@
       }
     },
     "openrct2/openrct2": {
-      "stars": 16691,
+      "stars": 16692,
       "license": "GPL-3.0",
       "language": "C++",
       "archived": false,
@@ -2255,11 +2255,11 @@
       }
     },
     "openwhispr/openwhispr": {
-      "stars": 13581,
+      "stars": 13582,
       "license": "MIT",
       "language": "JavaScript",
       "archived": false,
-      "pushedAt": "2026-12-17T08:03:31Z",
+      "pushedAt": "2026-12-17T09:24:05Z",
       "lastRelease": {
         "tag": "v1.12.7",
         "url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.7",
@@ -2279,7 +2279,7 @@
       }
     },
     "p0deje/maccy": {
-      "stars": 22722,
+      "stars": 22723,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -2319,7 +2319,7 @@
       "license": "GPL-2.0",
       "language": "C++",
       "archived": false,
-      "pushedAt": "2026-12-15T20:45:09Z",
+      "pushedAt": "2026-12-17T09:26:44Z",
       "lastRelease": {
         "tag": "v26.12.9",
         "url": "https://github.com/pbek/QOwnNotes/releases/tag/v26.12.9",
@@ -2327,7 +2327,7 @@
       }
     },
     "peazip/peazip": {
-      "stars": 8291,
+      "stars": 8292,
       "license": "LGPL-3.0",
       "language": "Pascal",
       "archived": false,
@@ -2339,7 +2339,7 @@
       }
     },
     "pencil2d/pencil": {
-      "stars": 1963,
+      "stars": 1964,
       "license": "GPL-2.0",
       "language": "C++",
       "archived": false,
@@ -2351,7 +2351,7 @@
       }
     },
     "permissionlesstech/bitchat": {
-      "stars": 37370,
+      "stars": 37371,
       "license": "Unlicense",
       "language": "Swift",
       "archived": false,
@@ -2399,7 +2399,7 @@
       }
     },
     "predidit/kazumi": {
-      "stars": 46328,
+      "stars": 46336,
       "license": "GPL-3.0",
       "language": "Dart",
       "archived": false,
@@ -2423,7 +2423,7 @@
       }
     },
     "qier222/yesplaymusic": {
-      "stars": 34061,
+      "stars": 34062,
       "license": "GPL-3.0",
       "language": "Dart",
       "archived": false,
@@ -2483,7 +2483,7 @@
       }
     },
     "qvacua/vimr": {
-      "stars": 7019,
+      "stars": 7020,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -2519,7 +2519,7 @@
       }
     },
     "readest/readest": {
-      "stars": 27420,
+      "stars": 27422,
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
@@ -2567,7 +2567,7 @@
       }
     },
     "roversx/launchnext": {
-      "stars": 3273,
+      "stars": 3274,
       "license": "GPL-3.0",
       "language": "Swift",
       "archived": false,
@@ -2579,7 +2579,7 @@
       }
     },
     "rssnext/folo": {
-      "stars": 39506,
+      "stars": 39509,
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
@@ -2611,11 +2611,11 @@
       }
     },
     "rustdesk/rustdesk": {
-      "stars": 135912,
+      "stars": 135934,
       "license": "AGPL-3.0",
       "language": "Rust",
       "archived": false,
-      "pushedAt": "2026-12-17T07:32:53Z",
+      "pushedAt": "2026-12-17T09:26:16Z",
       "lastRelease": {
         "tag": "1.5.5",
         "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
@@ -2635,7 +2635,7 @@
       }
     },
     "s1dashu/quiet-md": {
-      "stars": 4225,
+      "stars": 4230,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
@@ -2651,7 +2651,7 @@
       "license": "MIT",
       "language": "JavaScript",
       "archived": false,
-      "pushedAt": "2026-12-17T06:02:28Z",
+      "pushedAt": "2026-12-17T09:21:00Z",
       "lastRelease": {
         "tag": "v0.60.3",
         "url": "https://github.com/SabakiHQ/Sabaki/releases/tag/v0.60.3",
@@ -2723,7 +2723,7 @@
       "lastRelease": null
     },
     "shadps4-emu/shadps4": {
-      "stars": 34508,
+      "stars": 34510,
       "license": "GPL-2.0",
       "language": "C++",
       "archived": false,
@@ -2735,7 +2735,7 @@
       }
     },
     "signalapp/signal-desktop": {
-      "stars": 16800,
+      "stars": 16801,
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
@@ -2799,7 +2799,7 @@
       "license": "MIT",
       "language": "Swift",
       "archived": false,
-      "pushedAt": "2026-12-17T07:56:35Z",
+      "pushedAt": "2026-12-17T09:19:23Z",
       "lastRelease": {
         "tag": "v0.15.0",
         "url": "https://github.com/sozercan/kaset/releases/tag/v0.15.0",
@@ -2819,7 +2819,7 @@
       }
     },
     "stepn1k/capybar": {
-      "stars": 222,
+      "stars": 223,
       "license": "MIT",
       "language": "Swift",
       "archived": false,
@@ -2867,7 +2867,7 @@
       }
     },
     "super-productivity/super-productivity": {
-      "stars": 24709,
+      "stars": 24711,
       "license": "MIT",
       "language": "TypeScript",
       "archived": false,
@@ -2951,7 +2951,7 @@
       }
     },
     "sxyazi/yazi": {
-      "stars": 44127,
+      "stars": 44129,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
@@ -2991,7 +2991,7 @@
       "license": "AGPL-3.0",
       "language": "Swift",
       "archived": false,
-      "pushedAt": "2026-12-17T08:03:25Z",
+      "pushedAt": "2026-12-17T08:13:08Z",
       "lastRelease": {
         "tag": "v0.91.1",
         "url": "https://github.com/TableProApp/TablePro/releases/tag/v0.91.1",
@@ -2999,7 +2999,7 @@
       }
     },
     "team-spotube/spotube": {
-      "stars": 51397,
+      "stars": 51398,
       "license": "AGPL-3.0",
       "language": "Kotlin",
       "archived": false,
@@ -3011,7 +3011,7 @@
       }
     },
     "telegramdesktop/tdesktop": {
-      "stars": 33912,
+      "stars": 33914,
       "license": "GPL-3.0",
       "language": "C++",
       "archived": false,
@@ -3035,11 +3035,11 @@
       }
     },
     "thaw-app/thaw": {
-      "stars": 13263,
+      "stars": 13265,
       "license": "GPL-3.0",
       "language": "Swift",
       "archived": false,
-      "pushedAt": "2026-12-17T07:56:50Z",
+      "pushedAt": "2026-12-17T09:21:51Z",
       "lastRelease": {
         "tag": "3.0.1",
         "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.1",
@@ -3075,19 +3075,19 @@
       "license": null,
       "language": "JavaScript",
       "archived": false,
-      "pushedAt": "2026-12-17T04:08:29Z",
+      "pushedAt": "2026-12-17T09:05:06Z",
       "lastRelease": null
     },
     "tisfeng/easydict": {
-      "stars": 15650,
+      "stars": 15651,
       "license": "GPL-3.0",
       "language": "Swift",
       "archived": false,
-      "pushedAt": "2026-12-17T06:28:53Z",
+      "pushedAt": "2026-12-17T08:22:41Z",
       "lastRelease": {
-        "tag": "2.28.1",
-        "url": "https://github.com/tisfeng/Easydict/releases/tag/2.28.1",
-        "publishedAt": "2026-12-08T02:13:06Z"
+        "tag": "2.30.0",
+        "url": "https://github.com/tisfeng/Easydict/releases/tag/2.30.0",
+        "publishedAt": "2026-12-16T15:12:50Z"
       }
     },
     "tover0314-w/opentypeless": {
@@ -3139,7 +3139,7 @@
       }
     },
     "tw93/mole": {
-      "stars": 78322,
+      "stars": 78329,
       "license": "GPL-3.0",
       "language": "Shell",
       "archived": false,
@@ -3151,7 +3151,7 @@
       }
     },
     "tw93/pake": {
-      "stars": 64527,
+      "stars": 64530,
       "license": "GPL-3.0",
       "language": "Rust",
       "archived": false,
@@ -3163,7 +3163,7 @@
       }
     },
     "upscayl/upscayl": {
-      "stars": 54456,
+      "stars": 54461,
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
@@ -3187,7 +3187,7 @@
       }
     },
     "utmapp/utm": {
-      "stars": 37370,
+      "stars": 37371,
       "license": "Apache-2.0",
       "language": "Swift",
       "archived": false,
@@ -3199,7 +3199,7 @@
       }
     },
     "viarotel-org/escrcpy": {
-      "stars": 12702,
+      "stars": 12703,
       "license": "Apache-2.0",
       "language": "JavaScript",
       "archived": false,
@@ -3223,11 +3223,11 @@
       }
     },
     "videolan/vlc": {
-      "stars": 20858,
+      "stars": 20859,
       "license": "GPL-2.0",
       "language": "C",
       "archived": false,
-      "pushedAt": "2026-12-17T07:31:08Z",
+      "pushedAt": "2026-12-17T08:42:41Z",
       "lastRelease": null
     },
     "viennarss/vienna-rss": {
@@ -3267,7 +3267,7 @@
       }
     },
     "vscodium/vscodium": {
-      "stars": 34539,
+      "stars": 34541,
       "license": "MIT",
       "language": "Shell",
       "archived": false,
@@ -3291,7 +3291,7 @@
       }
     },
     "webadderallorg/recordly": {
-      "stars": 38501,
+      "stars": 38504,
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "archived": false,
@@ -3335,7 +3335,7 @@
       "lastRelease": null
     },
     "wezterm/wezterm": {
-      "stars": 29903,
+      "stars": 29904,
       "license": null,
       "language": "Rust",
       "archived": false,
@@ -3363,7 +3363,7 @@
       "license": "GPL-2.0",
       "language": "C++",
       "archived": false,
-      "pushedAt": "2026-12-16T22:42:51Z",
+      "pushedAt": "2026-12-17T08:43:42Z",
       "lastRelease": {
         "tag": "v1.3.1",
         "url": "https://github.com/widelands/widelands/releases/tag/v1.3.1",
@@ -3383,11 +3383,11 @@
       }
     },
     "wireshark/wireshark": {
-      "stars": 10628,
+      "stars": 10629,
       "license": "GPL-2.0",
       "language": "C",
       "archived": false,
-      "pushedAt": "2026-12-17T07:32:50Z",
+      "pushedAt": "2026-12-17T08:13:59Z",
       "lastRelease": null
     },
     "writronic/macursor": {
@@ -3427,11 +3427,11 @@
       }
     },
     "xbmc/xbmc": {
-      "stars": 21638,
+      "stars": 21639,
       "license": "GPL-2.0",
       "language": "C++",
       "archived": false,
-      "pushedAt": "2026-12-17T06:47:47Z",
+      "pushedAt": "2026-12-17T09:22:00Z",
       "lastRelease": {
         "tag": "21.3-Omega",
         "url": "https://github.com/xbmc/xbmc/releases/tag/21.3-Omega",
@@ -3451,7 +3451,7 @@
       }
     },
     "xevrion/hatchzip": {
-      "stars": 3809,
+      "stars": 3812,
       "license": "Apache-2.0",
       "language": "Rust",
       "archived": false,
@@ -3463,7 +3463,7 @@
       }
     },
     "xournalpp/xournalpp": {
-      "stars": 15833,
+      "stars": 15834,
       "license": "GPL-2.0",
       "language": "C++",
       "archived": false,
@@ -3503,7 +3503,7 @@
       "license": "MIT",
       "language": "Rust",
       "archived": false,
-      "pushedAt": "2026-12-17T06:41:29Z",
+      "pushedAt": "2026-12-17T09:03:32Z",
       "lastRelease": {
         "tag": "v0.22.1",
         "url": "https://github.com/yicheng47/runner/releases/tag/v0.22.1",
@@ -3559,7 +3559,7 @@
       }
     },
     "zackriya-solutions/meetily": {
-      "stars": 33542,
+      "stars": 33543,
       "license": "MIT",
       "language": "Rust",
       "archived": false,
@@ -3571,11 +3571,11 @@
       }
     },
     "zed-industries/zed": {
-      "stars": 97077,
+      "stars": 97083,
       "license": null,
       "language": "Rust",
       "archived": false,
-      "pushedAt": "2026-12-17T07:29:59Z",
+      "pushedAt": "2026-12-17T09:05:03Z",
       "lastRelease": {
         "tag": "v1.33.0",
         "url": "https://github.com/zed-industries/zed/releases/tag/v1.33.0",
@@ -3583,7 +3583,7 @@
       }
     },
     "zen-browser/desktop": {
-      "stars": 46395,
+      "stars": 46397,
       "license": "MPL-2.0",
       "language": "C++",
       "archived": false,
