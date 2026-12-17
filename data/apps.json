@@ -2921,5 +2921,511 @@
     ],
     "homepage": "https://sabaki.yichuanshen.de/",
     "cask": "sabaki"
+  },
+  {
+    "name": "shadPS4",
+    "repo": "shadps4-emu/shadPS4",
+    "category": "games",
+    "description": "用 C++ 编写的 PlayStation 4 模拟器，可在 macOS 上运行 PS4 游戏（需自备固件与游戏）",
+    "tags": [
+      "模拟器",
+      "PS4"
+    ]
+  },
+  {
+    "name": "yabai",
+    "repo": "asmvik/yabai",
+    "category": "productivity",
+    "description": "基于二叉空间分割的平铺窗口管理器，用快捷键自动排列与切换窗口",
+    "tags": [
+      "窗口管理",
+      "平铺"
+    ]
+  },
+  {
+    "name": "Amethyst",
+    "repo": "ianyh/Amethyst",
+    "category": "productivity",
+    "description": "自动平铺窗口管理器，按布局规则排列窗口，并提供图形化偏好设置",
+    "tags": [
+      "窗口管理",
+      "平铺"
+    ],
+    "cask": "amethyst"
+  },
+  {
+    "name": "CopyQ",
+    "repo": "hluk/CopyQ",
+    "category": "productivity",
+    "description": "带搜索、编辑和脚本功能的高级剪贴板管理器，保存历史记录随时粘贴",
+    "tags": [
+      "剪贴板"
+    ],
+    "cask": "copyq"
+  },
+  {
+    "name": "Cerebro",
+    "repo": "cerebroapp/cerebro",
+    "category": "productivity",
+    "description": "可扩展的桌面启动器，快速搜索应用、文件并执行命令",
+    "tags": [
+      "启动器",
+      "搜索"
+    ],
+    "cask": "cerebro"
+  },
+  {
+    "name": "Quicksilver",
+    "repo": "quicksilver/Quicksilver",
+    "category": "productivity",
+    "description": "经典 macOS 启动器与效率工具，用键盘快速启动应用、操作文件",
+    "tags": [
+      "启动器",
+      "快捷键"
+    ],
+    "cask": "quicksilver"
+  },
+  {
+    "name": "Pennywise",
+    "repo": "nilbuild/pennywise",
+    "category": "productivity",
+    "description": "把任意网页或视频固定在置顶小窗里，始终悬浮在其他窗口之上",
+    "tags": [
+      "画中画",
+      "置顶窗口"
+    ]
+  },
+  {
+    "name": "Timer",
+    "repo": "michaelvillar/timer-app",
+    "category": "productivity",
+    "description": "简洁的菜单栏倒计时工具，时间到了会弹出提醒",
+    "tags": [
+      "计时器",
+      "菜单栏"
+    ],
+    "cask": "michaelvillar-timer"
+  },
+  {
+    "name": "Clendar",
+    "repo": "vinhnx/Clendar",
+    "category": "productivity",
+    "description": "用 SwiftUI 编写的全天候日历客户端，支持菜单栏与桌面小组件",
+    "tags": [
+      "日历",
+      "日程"
+    ]
+  },
+  {
+    "name": "Thor",
+    "repo": "gbammc/Thor",
+    "category": "productivity",
+    "description": "按一个快捷键即可立刻切换到或唤起指定应用",
+    "tags": [
+      "快捷键",
+      "切换"
+    ],
+    "cask": "thor"
+  },
+  {
+    "name": "Lepton",
+    "repo": "hackjutsu/Lepton",
+    "category": "developer",
+    "description": "跨平台代码片段管理器，把常用命令与代码片段存入 Gist 一键调用",
+    "tags": [
+      "代码片段"
+    ],
+    "cask": "lepton"
+  },
+  {
+    "name": "DbGate",
+    "repo": "dbgate/dbgate",
+    "category": "developer",
+    "description": "支持 MySQL、PostgreSQL、SQL Server、MongoDB、SQLite 的数据库管理客户端",
+    "tags": [
+      "数据库",
+      "SQL"
+    ],
+    "cask": "dbgate"
+  },
+  {
+    "name": "OpenInTerminal",
+    "repo": "Ji4n1ng/OpenInTerminal",
+    "category": "developer",
+    "description": "Finder 工具栏与右键菜单扩展，一键在终端或编辑器中打开当前目录",
+    "tags": [
+      "Finder",
+      "终端"
+    ],
+    "cask": "openinterminal"
+  },
+  {
+    "name": "Gitify",
+    "repo": "gitify-app/gitify",
+    "category": "developer",
+    "description": "常驻菜单栏的 GitHub 通知工具，随时查看未读 issue 与 PR",
+    "tags": [
+      "GitHub",
+      "通知",
+      "菜单栏"
+    ],
+    "cask": "gitify"
+  },
+  {
+    "name": "Platypus",
+    "repo": "sveinbjornt/Platypus",
+    "category": "developer",
+    "description": "把命令行脚本打包成原生 macOS 应用的开发工具",
+    "tags": [
+      "打包",
+      "脚本"
+    ],
+    "cask": "platypus"
+  },
+  {
+    "name": "Asset Catalog Tinkerer",
+    "repo": "insidegui/AssetCatalogTinkerer",
+    "category": "developer",
+    "description": "打开 .car 资源目录，浏览并导出其中的图片与图标资源",
+    "tags": [
+      "资源提取",
+      "图标"
+    ],
+    "cask": "asset-catalog-tinkerer"
+  },
+  {
+    "name": "GitAhead",
+    "repo": "gitahead/gitahead",
+    "category": "developer",
+    "description": "图形化 Git 客户端，直观查看分支历史、提交记录与文件差异",
+    "tags": [
+      "Git",
+      "版本控制"
+    ],
+    "cask": "gitahead"
+  },
+  {
+    "name": "Postbird",
+    "repo": "Paxa/postbird",
+    "category": "developer",
+    "description": "轻量级 PostgreSQL 图形客户端，方便日常查询与数据编辑",
+    "tags": [
+      "数据库",
+      "PostgreSQL"
+    ],
+    "cask": "postbird"
+  },
+  {
+    "name": "HTTP Toolkit",
+    "repo": "httptoolkit/httptoolkit-desktop",
+    "category": "developer",
+    "description": "拦截、调试和模拟 HTTP(S) 请求的跨平台抓包工具，带图形界面",
+    "tags": [
+      "抓包",
+      "HTTP",
+      "调试"
+    ],
+    "cask": "http-toolkit"
+  },
+  {
+    "name": "SubEthaEdit",
+    "repo": "subethaedit/SubEthaEdit",
+    "category": "developer",
+    "description": "支持多人实时协作的纯文本编辑器，适合结对编程与同步写作",
+    "tags": [
+      "文本编辑",
+      "协作"
+    ],
+    "cask": "subethaedit"
+  },
+  {
+    "name": "Xournal++",
+    "repo": "xournalpp/xournalpp",
+    "category": "notes",
+    "description": "手写笔记与 PDF 批注工具，支持压感手写笔、图层与无限画布",
+    "tags": [
+      "手写笔记",
+      "PDF"
+    ],
+    "cask": "xournal++"
+  },
+  {
+    "name": "NoteGen",
+    "repo": "codexu/note-gen",
+    "category": "notes",
+    "description": "本地优先的 Markdown 笔记应用，用 AI 把零散信息整理成结构化文档",
+    "tags": [
+      "Markdown",
+      "AI 笔记"
+    ]
+  },
+  {
+    "name": "Standard Notes",
+    "repo": "standardnotes/app",
+    "category": "notes",
+    "description": "端到端加密的笔记应用，跨设备同步，注重长期数据安全与隐私",
+    "tags": [
+      "笔记",
+      "加密"
+    ],
+    "cask": "standard-notes"
+  },
+  {
+    "name": "QOwnNotes",
+    "repo": "pbek/QOwnNotes",
+    "category": "notes",
+    "description": "纯文本 Markdown 笔记与待办管理，支持 ownCloud 和 Nextcloud 同步",
+    "tags": [
+      "Markdown",
+      "待办"
+    ],
+    "cask": "qownnotes"
+  },
+  {
+    "name": "Vienna",
+    "repo": "ViennaRSS/vienna-rss",
+    "category": "notes",
+    "description": "经典 macOS RSS/Atom 阅读器，支持智能分组、自动刷新与样式自定义",
+    "tags": [
+      "RSS",
+      "阅读"
+    ],
+    "cask": "vienna"
+  },
+  {
+    "name": "Simplenote",
+    "repo": "Automattic/simplenote-macos",
+    "category": "notes",
+    "description": "极简跨平台笔记应用，支持标签、Markdown 与多端同步",
+    "tags": [
+      "笔记",
+      "极简"
+    ]
+  },
+  {
+    "name": "PeaZip",
+    "repo": "peazip/PeaZip",
+    "category": "utilities",
+    "description": "支持 200 多种格式的开源压缩归档工具，支持加密、分卷与校验",
+    "tags": [
+      "压缩",
+      "解压"
+    ]
+  },
+  {
+    "name": "OpenMTP",
+    "repo": "ganeshrvel/openmtp",
+    "category": "utilities",
+    "description": "在 Mac 与 Android 手机之间互传文件的图形化工具",
+    "tags": [
+      "Android",
+      "文件传输"
+    ],
+    "cask": "openmtp"
+  },
+  {
+    "name": "Numi",
+    "repo": "nikolaeu/numi",
+    "category": "utilities",
+    "description": "支持自然语言输入的桌面计算器，可做单位换算与变量计算",
+    "tags": [
+      "计算器",
+      "单位换算"
+    ],
+    "cask": "numi"
+  },
+  {
+    "name": "MTMR",
+    "repo": "Toxblh/MTMR",
+    "category": "utilities",
+    "description": "自定义 Touch Bar 的菜单栏应用，可放置状态、快捷操作与脚本",
+    "tags": [
+      "Touch Bar",
+      "自定义"
+    ],
+    "cask": "mtmr"
+  },
+  {
+    "name": "Syncthing macOS",
+    "repo": "syncthing/syncthing-macos",
+    "category": "utilities",
+    "description": "Syncthing 的原生 macOS 菜单栏客户端，多设备间点对点同步文件",
+    "tags": [
+      "文件同步",
+      "点对点"
+    ],
+    "cask": "syncthing-app"
+  },
+  {
+    "name": "MiddleClick",
+    "repo": "artginzburg/MiddleClick",
+    "category": "utilities",
+    "description": "用触控板三指轻点模拟鼠标中键，方便滚动点击与关闭标签页",
+    "tags": [
+      "触控板",
+      "鼠标"
+    ],
+    "cask": "middleclick"
+  },
+  {
+    "name": "Vorta",
+    "repo": "borgbase/vorta",
+    "category": "utilities",
+    "description": "BorgBackup 的图形化备份客户端，支持定时增量备份与恢复",
+    "tags": [
+      "备份",
+      "Borg"
+    ],
+    "cask": "vorta"
+  },
+  {
+    "name": "KeyEcho",
+    "repo": "ZacharyL2/KeyEcho",
+    "category": "utilities",
+    "description": "打字时播放机械键盘音效，可自定义键盘音色、音量与按键映射",
+    "tags": [
+      "键盘音效",
+      "趣味"
+    ],
+    "cask": "keyecho"
+  },
+  {
+    "name": "Prism",
+    "repo": "FortoGraphy/prism-download-manager",
+    "category": "utilities",
+    "description": "多线程下载管理器，支持断点续传，最高可拆分 32 个连接加速",
+    "tags": [
+      "下载",
+      "多线程"
+    ]
+  },
+  {
+    "name": "Phosphene",
+    "repo": "kageroumado/phosphene",
+    "category": "utilities",
+    "description": "用任意视频作为桌面与锁屏壁纸的原生应用，支持多显示器",
+    "tags": [
+      "壁纸",
+      "视频"
+    ],
+    "cask": "phosphene"
+  },
+  {
+    "name": "Aerial",
+    "repo": "AerialScreensaver/Aerial",
+    "category": "system",
+    "description": "把 Apple TV 航拍视频设为 macOS 动态屏保的经典开源项目",
+    "tags": [
+      "屏保",
+      "视频"
+    ],
+    "cask": "aerial"
+  },
+  {
+    "name": "MenuMeters",
+    "repo": "yujitach/MenuMeters",
+    "category": "system",
+    "description": "在菜单栏实时显示 CPU、内存、磁盘与网络占用的系统监控工具",
+    "tags": [
+      "系统监控",
+      "菜单栏"
+    ],
+    "cask": "menumeters"
+  },
+  {
+    "name": "Mac Sai",
+    "repo": "iliyami/MacSai",
+    "category": "system",
+    "description": "Swift 6 编写的免费系统清理工具，扫描垃圾、大文件并提供应用卸载",
+    "tags": [
+      "清理",
+      "磁盘"
+    ],
+    "cask": "mac-sai"
+  },
+  {
+    "name": "SensibleSideButtons",
+    "repo": "archagon/sensible-side-buttons",
+    "category": "system",
+    "description": "让第三方鼠标的侧键在 macOS 中支持前进和后退导航",
+    "tags": [
+      "鼠标",
+      "侧键"
+    ],
+    "cask": "sensiblesidebuttons"
+  },
+  {
+    "name": "Wireshark",
+    "repo": "wireshark/wireshark",
+    "category": "security",
+    "description": "广泛使用的网络协议分析器，支持实时抓包与深度解析网络流量",
+    "tags": [
+      "抓包",
+      "网络分析"
+    ],
+    "cask": "wireshark-app"
+  },
+  {
+    "name": "Rowel",
+    "repo": "fwdai/rowel",
+    "category": "security",
+    "description": "本地优先的密码与密钥管理器，加密保险库并支持通行密钥",
+    "tags": [
+      "密码管理",
+      "加密"
+    ],
+    "cask": "rowel"
+  },
+  {
+    "name": "Rocket.Chat",
+    "repo": "RocketChat/Rocket.Chat.Electron",
+    "category": "communication",
+    "description": "开源团队聊天客户端，可连接自建服务器，Slack 的开源替代品",
+    "tags": [
+      "团队聊天",
+      "自建"
+    ],
+    "cask": "rocket-chat"
+  },
+  {
+    "name": "Telephone",
+    "repo": "64characters/Telephone",
+    "category": "communication",
+    "description": "轻量级 SIP 网络电话软电话，支持多账号与通话记录",
+    "tags": [
+      "SIP",
+      "网络电话"
+    ]
+  },
+  {
+    "name": "Wire",
+    "repo": "wireapp/wire-desktop",
+    "category": "communication",
+    "description": "端到端加密的团队通讯客户端，支持消息、语音通话与文件分享",
+    "tags": [
+      "加密通讯",
+      "协作"
+    ]
+  },
+  {
+    "name": "BrowserOS",
+    "repo": "browseros-ai/BrowserOS",
+    "category": "browser",
+    "description": "基于 Chromium、为 AI Agent 打造的开源浏览器，内置代理侧边栏操作",
+    "tags": [
+      "AI 浏览器",
+      "Chromium"
+    ],
+    "cask": "browseros"
+  },
+  {
+    "name": "SculptForge",
+    "repo": "islandmed/SculptForge",
+    "category": "design",
+    "description": "开源数字雕刻应用，风格类似 ZBrush，支持细分曲面与 SubTool",
+    "tags": [
+      "3D",
+      "雕刻"
+    ]
   }
 ]

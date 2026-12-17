@@ -2,9 +2,9 @@
 
 > 收录真正开源、装在 macOS 上就能用的应用。所有数据维护在 [`data/apps.json`](data/apps.json)，本 README 与网页均由脚本生成。
 
-[![收录应用](https://img.shields.io/badge/收录-262%20个应用-2ea44f?style=flat-square)](data/apps.json)
+[![收录应用](https://img.shields.io/badge/收录-309%20个应用-2ea44f?style=flat-square)](data/apps.json)
 [![分类](https://img.shields.io/badge/分类-12-0969da?style=flat-square)](data/categories.json)
-[![Star 总数](https://img.shields.io/badge/Star%20总数-4.3M-d29922?style=flat-square)](#-统计)
+[![Star 总数](https://img.shields.io/badge/Star%20总数-4.6M-d29922?style=flat-square)](#-统计)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
 **在线浏览**：<https://macappbox.github.io/openapps/>　|　**提交应用**：[Issue 投稿](https://github.com/macappbox/openapps/issues/new?template=submit-app.yml) / [Pull Request](CONTRIBUTING.md)　|　**维护者**：[www.macappbox.com](https://www.macappbox.com)
@@ -20,18 +20,18 @@
 
 ## 目录
 
-- [⚡ 效率工具](#productivity) · 34
-- [🖥️ 系统与硬件](#system) · 27
-- [🛠️ 开发者工具](#developer) · 47
+- [⚡ 效率工具](#productivity) · 43
+- [🖥️ 系统与硬件](#system) · 31
+- [🛠️ 开发者工具](#developer) · 57
 - [🎬 影音播放与处理](#media) · 30
-- [📚 笔记与阅读](#notes) · 20
-- [💬 通讯与邮件](#communication) · 9
+- [📚 笔记与阅读](#notes) · 26
+- [💬 通讯与邮件](#communication) · 12
 - [🤖 AI 客户端](#ai) · 12
-- [🌐 浏览器](#browser) · 6
-- [🔒 安全与网络](#security) · 14
-- [🧰 实用小工具](#utilities) · 40
-- [🎨 设计与图像](#design) · 17
-- [🎮 游戏](#games) · 6
+- [🌐 浏览器](#browser) · 7
+- [🔒 安全与网络](#security) · 16
+- [🧰 实用小工具](#utilities) · 50
+- [🎨 设计与图像](#design) · 18
+- [🎮 游戏](#games) · 7
 
 <a id="productivity"></a>
 
@@ -43,16 +43,20 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [Rectangle](https://github.com/rxhanson/Rectangle) | 用快捷键和屏幕边缘吸附来移动、缩放窗口，Spectacle 的现代替代品 [官网](https://rectangleapp.com) | `brew install --cask rectangle` | Swift | MIT | 31k | 2026-12-16 |
 | [Ice](https://github.com/jordanbaird/Ice) | 强大的菜单栏管理器，可隐藏、折叠分组菜单栏图标 | `brew install --cask jordanbaird-ice` | Swift | GPL-3.0 | 30k | 2026-10-06 |
+| [yabai](https://github.com/asmvik/yabai) | 基于二叉空间分割的平铺窗口管理器，用快捷键自动排列与切换窗口 | — | C | MIT | 30k | 2026-12-03 |
 | [Super Productivity](https://github.com/super-productivity/super-productivity) | 待办、时间追踪和每日计划合在一起的专注工具 | `brew install --cask super-productivity` | TypeScript | MIT | 25k | 2026-12-16 |
 | [AeroSpace](https://github.com/nikitabobko/AeroSpace) | 面向开发者的平铺式窗口管理器，配置即代码，键盘优先 | — | Swift | MIT | 24k | 2026-12-16 |
 | [Maccy](https://github.com/p0deje/Maccy) | 轻量的剪贴板历史管理器，原生 Swift 实现，支持搜索 | `brew install --cask maccy` | Swift | MIT | 23k | 2026-12-06 |
 | [ActivityWatch](https://github.com/ActivityWatch/activitywatch) | 自动记录你在各个应用上花了多少时间 [官网](https://activitywatch.net) | `brew install --cask activitywatch` | Python | MPL-2.0 | 20k | 2026-12-16 |
 | [AltTab](https://github.com/lwouis/alt-tab-macos) | 把 Windows 上的 Alt+Tab 窗口切换体验带到 macOS，带缩略图预览 | `brew install --cask alt-tab` | Swift | GPL-3.0 | 17k | 2026-12-15 |
 | [Hammerspoon](https://github.com/Hammerspoon/hammerspoon) | 用 Lua 脚本自动化 macOS 的窗口、热键和一切 [官网](https://www.hammerspoon.org) | `brew install --cask hammerspoon` | Objective-C | MIT | 17k | 2026-11-22 |
+| [Amethyst](https://github.com/ianyh/Amethyst) | 自动平铺窗口管理器，按布局规则排列窗口，并提供图形化偏好设置 | `brew install --cask amethyst` | Swift | MIT | 16k | 2026-11-22 |
 | [Espanso](https://github.com/espanso/espanso) | 跨平台的文本扩展工具，输入缩写自动展开为完整文本或脚本结果 | `brew install --cask espanso` | Rust | GPL-3.0 | 15k | 2026-12-16 |
+| [CopyQ](https://github.com/hluk/CopyQ) | 带搜索、编辑和脚本功能的高级剪贴板管理器，保存历史记录随时粘贴 | `brew install --cask copyq` | C++ | GPL-3.0 | 13k | 2026-12-15 |
 | [SketchyBar](https://github.com/FelixKratz/SketchyBar) | 高度可定制的 macOS 状态栏替代品，用脚本绘制内容 [官网](https://felixkratz.github.io/SketchyBar/) | — | C | GPL-3.0 | 13k | 2026-12-15 |
 | [Loop](https://github.com/mrkai77/Loop) | 手势驱动的窗口管理工具，拖拽即可吸附布局 | `brew install --cask loop` | Swift | GPL-3.0 | 12k | 2026-12-16 |
 | [Vicinae](https://github.com/vicinaehq/vicinae) | 原生快速的桌面启动器与命令面板，支持扩展，Raycast 的开源替代 [官网](https://vicinae.com) | `brew install --cask vicinae` | C++ | GPL-3.0 | 11k | 2026-12-16 |
+| [Cerebro](https://github.com/cerebroapp/cerebro) | 可扩展的桌面启动器，快速搜索应用、文件并执行命令 | `brew install --cask cerebro` | JavaScript | MIT | 8.6k | 2026-12-08 |
 | [Dayflow](https://github.com/JerryZLiu/Dayflow) | 自动记录屏幕活动并生成时间线，帮你回顾一天的工作 | `brew install --cask dayflow` | Swift | MIT | 7.6k | 2026-12-13 |
 | [Applite](https://github.com/milanvarady/Applite) | 用图形界面管理 Homebrew Cask 应用，装、升级、卸载都在一个窗口里 [官网](https://applite.app/) | `brew install --cask applite` | Swift | MIT | 7.2k | 2026-09-12 |
 | [Stretchly](https://github.com/hovancik/stretchly) | 定时提醒你站起来休息、活动眼睛 | `brew install --cask stretchly` | JavaScript | BSD-2-Clause | 6.7k | 2026-12-15 |
@@ -63,13 +67,18 @@
 | [SelfControl](https://github.com/SelfControlApp/selfcontrol) | 在设定时间内屏蔽让自己分心的网站 | `brew install --cask selfcontrol` | Objective-C | GPL-3.0 | 4.4k | 2026-06-26 |
 | [Itsycal](https://github.com/sfsam/Itsycal) | 菜单栏里的小日历，点开就是日程 [官网](https://www.mowglii.com/itsycal/) | `brew install --cask itsycal` | Objective-C | MIT | 4.1k | 2026-12-02 |
 | [JankyBorders](https://github.com/FelixKratz/JankyBorders) | 轻量的窗口边框高亮工具，清晰显示当前焦点窗口 | — | C | GPL-3.0 | 3.9k | 2026-05-14 |
+| [Pennywise](https://github.com/nilbuild/pennywise) | 把任意网页或视频固定在置顶小窗里，始终悬浮在其他窗口之上 | — | JavaScript | MIT | 3.9k | 2025-12-22 |
 | [TomatoBar](https://github.com/ivoronin/TomatoBar) | 菜单栏里的番茄钟计时器 | `brew install --cask tomatobar` | Swift | MIT | 3.6k | 2026-05-29 |
 | [LaunchNext](https://github.com/RoversX/LaunchNext) | 在新系统上找回经典 Launchpad 启动台体验，高度可定制 | — | Swift | GPL-3.0 | 3.3k | 2026-12-16 |
 | [Sol](https://github.com/ospfranco/sol) | macOS 上的启动器与命令面板，快速搜索应用、文件与执行命令 [官网](https://solapp.io) | — | TypeScript | MIT | 3.3k | 2026-12-01 |
 | [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) | 开源启动器，兼容 Raycast 扩展，支持语音与文本工作流 | — | TypeScript | MIT | 3.2k | 2026-07-11 |
+| [Quicksilver](https://github.com/quicksilver/Quicksilver) | 经典 macOS 启动器与效率工具，用键盘快速启动应用、操作文件 | `brew install --cask quicksilver` | Objective-C | Apache-2.0 | 3.0k | 2026-12-16 |
+| [Timer](https://github.com/michaelvillar/timer-app) | 简洁的菜单栏倒计时工具，时间到了会弹出提醒 | `brew install --cask michaelvillar-timer` | Swift | MIT | 2.7k | 2026-05-04 |
 | [Flycut](https://github.com/TermiT/Flycut) | 面向开发者的剪贴板历史工具，搜索并粘贴历史内容 | `brew install --cask flycut` | Objective-C | MIT | 2.7k | 2026-08-07 |
 | [Keyboard Cowboy](https://github.com/zenangst/keyboardcowboy) | 键盘快捷键自动化工具，把重复操作绑定成快捷键 | `brew install --cask keyboard-cowboy` | Swift | MIT | 2.3k | 2026-12-16 |
+| [Thor](https://github.com/gbammc/Thor) | 按一个快捷键即可立刻切换到或唤起指定应用 | `brew install --cask thor` | Swift | MIT | 1.3k | 2026-11-24 |
 | [RClick](https://github.com/wflixu/RClick) | 为 Finder 右键菜单添加常用功能 | — | Swift | GPL-3.0 | 1.2k | 2026-12-06 |
+| [Clendar](https://github.com/vinhnx/Clendar) | 用 SwiftUI 编写的全天候日历客户端，支持菜单栏与桌面小组件 | — | Swift | MIT | 748 | 2026-12-02 |
 | [Peninsula](https://github.com/celve/Peninsula) ⏳ | 把刘海变成动态信息区，聚焦窗口切换、通知与文件拖放 | `brew install --cask peninsula` | Swift | GPL-3.0 | 457 | 2025-10-10 |
 | [CodexIsland](https://github.com/ericjypark/codex-island) | 把刘海变成 Claude Code / Codex 的实时活动岛 | — | Swift | MIT | 372 | 2026-12-14 |
 | [Clipbara](https://github.com/mobrava/Clipbara) | 类 Paste 的剪贴板管理器，支持看板与 Quick Look 预览 | — | Swift | GPL-3.0 | 282 | 2026-12-16 |
@@ -101,14 +110,18 @@
 | [Lunar](https://github.com/alin23/lunar) | 外接显示器跟着环境光自动调亮度 [官网](https://lunar.fyi) | `brew install --cask lunar` | Swift | MIT | 5.7k | 2026-10-25 |
 | [NTFSTool](https://github.com/ntfstool/ntfstool) | 在 macOS 上读写 NTFS 磁盘，不需要装内核扩展 [官网](https://ntfstool.com) | `brew install --cask ntfstool` | Swift | MIT | 4.3k | 2026-11-28 |
 | [Scroll Reverser](https://github.com/pilotmoon/Scroll-Reverser) | 按设备分别设置滚动方向，让鼠标滚轮与触控板互不干扰 | `brew install --cask scroll-reverser` | Objective-C | Apache-2.0 | 3.7k | 2026-11-04 |
+| [MenuMeters](https://github.com/yujitach/MenuMeters) | 在菜单栏实时显示 CPU、内存、磁盘与网络占用的系统监控工具 | `brew install --cask menumeters` | Objective-C | GPL-2.0 | 3.1k | 2026-10-28 |
 | [Crisp](https://github.com/didriksg/Crisp) | 菜单栏调外接显示器的 HiDPI 缩放、亮度和音量 [官网](https://crispmac.app/) | `brew install --cask crisp` | Swift | MIT | 2.7k | 2026-12-16 |
 | [SquirrelDisk](https://github.com/adileo/squirreldisk) | 磁盘占用分析工具，用旭日图和矩形树图展示空间去向 | — | Rust | AGPL-3.0 | 2.6k | 2026-10-18 |
 | [AppPorts](https://github.com/wzh4869/AppPorts) | 把应用迁移到外接存储并保持启动链接，释放本地磁盘 | — | Swift | Apache-2.0 | 2.4k | 2026-12-16 |
+| [Mac Sai](https://github.com/iliyami/MacSai) | Swift 6 编写的免费系统清理工具，扫描垃圾、大文件并提供应用卸载 | `brew install --cask mac-sai` | Swift | BSD-3-Clause | 2.3k | 2026-12-14 |
 | [Purge](https://github.com/jithin-sabu/purge-app) | 开源缓存清理工具，把文件移到废纸篓而不是直接删除 | `brew install --cask purge` | Swift | MIT | 2.2k | 2026-12-15 |
+| [SensibleSideButtons](https://github.com/archagon/sensible-side-buttons) | 让第三方鼠标的侧键在 macOS 中支持前进和后退导航 | `brew install --cask sensiblesidebuttons` | Objective-C | GPL-2.0 | 2.1k | 2026-09-19 |
 | [HapticKey](https://github.com/niw/HapticKey) ⏳ | 敲击 Touch Bar 时提供触觉反馈 | `brew install --cask haptickey` | Objective-C | MIT | 1.7k | 2025-06-17 |
 | [Turbo Boost Switcher](https://github.com/rugarciap/Turbo-Boost-Switcher) | 关掉 Turbo Boost 给机器降温省电 | `brew install --cask turbo-boost-switcher` | Objective-C | GPL-2.0 | 1.6k | 2026-11-15 |
 | [CapsLockNoDelay](https://github.com/gkpln3/CapsLockNoDelay) ⏳ | 消除切换大写锁定键时的延迟，打字更快 | `brew install --cask capslocknodelay` | Swift | MIT | 1.0k | 2025-06-18 |
 | [ClearDisk](https://github.com/bysiber/cleardisk) | 可视化并清理 Xcode、node_modules 等开发者缓存 | — | Swift | MIT | 774 | 2026-09-10 |
+| [Aerial](https://github.com/AerialScreensaver/Aerial) | 把 Apple TV 航拍视频设为 macOS 动态屏保的经典开源项目 | `brew install --cask aerial` | Swift | MIT | 706 | 2026-12-07 |
 | [ftop](https://github.com/Nongfsq/ftop) | 悬浮式系统监控窗口，布局随窗口大小自适应 | `brew install --cask ftop` | Swift | MIT | 465 | 2026-11-14 |
 | [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) | 用三指触控板手势实现鼠标中键点击与拖拽 | `brew install --cask middledrag` | Swift | MIT | 249 | 2026-04-22 |
 
@@ -141,21 +154,31 @@
 | [GitHub Desktop](https://github.com/desktop/desktop) | GitHub 官方桌面客户端，分支、提交、PR 都能点 [官网](https://github.com/apps/desktop) | `brew install --cask github` | TypeScript | MIT | 22k | 2026-12-16 |
 | [iTerm2](https://github.com/gnachman/iTerm2) | macOS 上功能最全面的终端模拟器，支持分屏、搜索、SSH 集成 [官网](https://iterm2.com) | `brew install --cask iterm2` | Swift | GPL-2.0 | 18k | 2026-12-16 |
 | [GitUp](https://github.com/git-up/GitUp) | 图形化 Git 客户端，专注把提交历史看清楚 | — | Objective-C | GPL-3.0 | 12k | 2026-12-07 |
+| [Lepton](https://github.com/hackjutsu/Lepton) | 跨平台代码片段管理器，把常用命令与代码片段存入 Gist 一键调用 | `brew install --cask lepton` | JavaScript | MIT | 10k | 2026-12-07 |
 | [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) | 在 Apple Silicon 上虚拟化运行 macOS 与 ARM Linux 的图形工具 | `brew install --cask virtualbuddy` | Swift | BSD-2-Clause | 9.2k | 2026-12-16 |
 | [Xcodes](https://github.com/XcodesOrg/XcodesApp) | 一键安装并在多个 Xcode 版本之间切换 | — | Swift | MIT | 8.7k | 2026-11-24 |
 | [MacVim](https://github.com/macvim-dev/macvim) | Vim 的 macOS 图形版，完整支持 Vim 生态与插件 [官网](https://macvim.org) | `brew install macvim` | Vim Script | Vim | 7.9k | 2026-12-10 |
 | [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) | 原生 macOS 的 MySQL / MariaDB 数据库客户端 | `brew install --cask sequel-ace` | Objective-C | MIT | 7.6k | 2026-12-14 |
+| [DbGate](https://github.com/dbgate/dbgate) | 支持 MySQL、PostgreSQL、SQL Server、MongoDB、SQLite 的数据库管理客户端 | `brew install --cask dbgate` | JavaScript | GPL-3.0 | 7.4k | 2026-12-16 |
+| [OpenInTerminal](https://github.com/Ji4n1ng/OpenInTerminal) | Finder 工具栏与右键菜单扩展，一键在终端或编辑器中打开当前目录 | `brew install --cask openinterminal` | Swift | MIT | 7.1k | 2026-12-05 |
 | [VimR](https://github.com/qvacua/vimr) | macOS 上的 Neovim 图形前端 | `brew install --cask vimr` | Swift | MIT | 7.0k | 2026-12-10 |
 | [TablePro](https://github.com/TableProApp/TablePro) | 原生 macOS 数据库客户端，MySQL、PostgreSQL、SQLite 都能连 [官网](https://tablepro.app) | `brew install --cask tablepro` | Swift | AGPL-3.0 | 6.6k | 2026-12-16 |
+| [Gitify](https://github.com/gitify-app/gitify) | 常驻菜单栏的 GitHub 通知工具，随时查看未读 issue 与 PR | `brew install --cask gitify` | TypeScript | MIT | 5.4k | 2026-12-17 |
 | [Port Killer](https://github.com/productdevbook/port-killer) | 跨平台的端口管理工具，快速查看并结束占用端口的进程 | `brew install --cask portkiller` | Swift | MIT | 5.2k | 2026-12-03 |
 | [MQTTX](https://github.com/emqx/MQTTX) | MQTT 5.0 桌面客户端，调试物联网消息很方便 | `brew install --cask mqttx` | TypeScript | Apache-2.0 | 5.1k | 2026-12-16 |
+| [Platypus](https://github.com/sveinbjornt/Platypus) | 把命令行脚本打包成原生 macOS 应用的开发工具 | `brew install --cask platypus` | Objective-C | BSD-3-Clause | 3.5k | 2026-05-13 |
 | [MiniSim](https://github.com/okwasniewski/MiniSim) | 菜单栏里快速启动 iOS 与 Android 模拟器 [官网](https://www.minisim.app/) | `brew install --cask minisim` | Swift | MIT | 3.2k | 2026-12-07 |
+| [Asset Catalog Tinkerer](https://github.com/insidegui/AssetCatalogTinkerer) | 打开 .car 资源目录，浏览并导出其中的图片与图标资源 | `brew install --cask asset-catalog-tinkerer` | Swift | BSD-2-Clause | 2.9k | 2026-04-27 |
 | [Muxy](https://github.com/muxy-app/muxy) | 管理 AI 编程会话的图形终端，支持分屏与 Git 集成 | — | Rust | Apache-2.0 | 2.4k | 2026-12-15 |
+| [GitAhead](https://github.com/gitahead/gitahead) | 图形化 Git 客户端，直观查看分支历史、提交记录与文件差异 | `brew install --cask gitahead` | C++ | MIT | 2.0k | 2026-10-12 |
+| [Postbird](https://github.com/Paxa/postbird) | 轻量级 PostgreSQL 图形客户端，方便日常查询与数据编辑 | `brew install --cask postbird` | TypeScript | MIT | 1.7k | 2026-12-12 |
 | [tty7](https://github.com/l0ng-ai/tty7) | GPU 渲染的常驻终端，会话在退出应用后依然存活 | — | Rust | Apache-2.0 | 1.6k | 2026-12-15 |
 | [Bdash](https://github.com/bdash-app/bdash) | 轻量 SQL 客户端，支持 MySQL、PostgreSQL 与 BigQuery | `brew install --cask bdash` | TypeScript | MIT | 1.5k | 2026-12-10 |
+| [SubEthaEdit](https://github.com/subethaedit/SubEthaEdit) | 支持多人实时协作的纯文本编辑器，适合结对编程与同步写作 | `brew install --cask subethaedit` | Objective-C | MIT | 1.4k | 2026-11-29 |
 | [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) | 用原生 Metal 的 Wayland 合成器在 macOS 上运行 Linux 图形应用 | — | Rust | GPL-3.0 | 1.1k | 2026-12-12 |
 | [Eleven](https://github.com/Zfinix/eleven) | 面向逆向工程的图形工具，可让 AI 智能体读取与修改二进制 | — | TypeScript | Apache-2.0 | 1.1k | 2026-12-13 |
 | [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) | 查看系统剪贴板各层内容的调试工具 | — | Swift | MIT | 871 | 2026-03-30 |
+| [HTTP Toolkit](https://github.com/httptoolkit/httptoolkit-desktop) | 拦截、调试和模拟 HTTP(S) 请求的跨平台抓包工具，带图形界面 | `brew install --cask http-toolkit` | TypeScript | AGPL-3.0 | 745 | 2026-12-16 |
 | [redis-pro](https://github.com/cmushroom/redis-pro) | SwiftUI 编写的 Redis 桌面管理工具，支持深色模式 | `brew install --cask redis-pro` | Swift | GPL-3.0 | 680 | 2026-03-03 |
 | [Runner](https://github.com/yicheng47/runner) | 让 Claude Code、Codex 等命令行智能体在同一任务上协作的工作台 | — | Rust | MIT | 625 | 2026-12-16 |
 | [SYM](https://github.com/zqqf16/SYM) | 图形化的 iOS 崩溃日志符号化工具 | — | Swift | MIT | 608 | 2026-08-28 |
@@ -223,14 +246,20 @@
 | [Readest](https://github.com/readest/readest) | 现代电子书阅读器，支持 EPUB、PDF、笔记与多端同步 [官网](https://readest.com) | `brew install --cask readest` | TypeScript | AGPL-3.0 | 27k | 2026-12-16 |
 | [calibre](https://github.com/kovidgoyal/calibre) | 电子书管理与格式转换工具，支持书库同步到设备 [官网](https://calibre-ebook.com) | `brew install --cask calibre` | Python | GPL-3.0 | 27k | 2026-12-15 |
 | [Zotero](https://github.com/zotero/zotero) | 文献管理与引文工具，学术写作必备 [官网](https://www.zotero.org) | `brew install --cask zotero` | JavaScript | AGPL-3.0 | 16k | 2026-12-16 |
+| [Xournal++](https://github.com/xournalpp/xournalpp) | 手写笔记与 PDF 批注工具，支持压感手写笔、图层与无限画布 | `brew install --cask xournal++` | C++ | GPL-2.0 | 16k | 2026-12-15 |
 | [Notesnook](https://github.com/streetwriters/notesnook) | 端到端加密的笔记应用，Evernote 的替代品 [官网](https://notesnook.com) | `brew install --cask notesnook` | TypeScript | GPL-3.0 | 15k | 2026-12-16 |
 | [Zettlr](https://github.com/Zettlr/Zettlr) | 面向学术写作的 Markdown 编辑器，支持引用与导出 [官网](https://www.zettlr.com/) | `brew install --cask zettlr` | TypeScript | GPL-3.0 | 14k | 2026-12-15 |
+| [NoteGen](https://github.com/codexu/note-gen) | 本地优先的 Markdown 笔记应用，用 AI 把零散信息整理成结构化文档 | — | TypeScript | GPL-3.0 | 13k | 2026-12-17 |
 | [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | 原生 macOS RSS 阅读器，支持 iCloud 同步 [官网](https://netnewswire.com) | `brew install --cask netnewswire` | Swift | MIT | 11k | 2026-12-16 |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | 轻量 Markdown 笔记，分栏预览、支持 LaTeX [官网](https://miaoyan.app/) | `brew install --cask miaoyan` | Swift | MIT | 8.9k | 2026-12-15 |
 | [FSNotes](https://github.com/glushchenko/fsnotes) | macOS 上的纯文本与 Markdown 笔记管理器 | `brew install --cask fsnotes` | Swift | MIT | 7.6k | 2026-12-06 |
+| [Standard Notes](https://github.com/standardnotes/app) | 端到端加密的笔记应用，跨设备同步，注重长期数据安全与隐私 | `brew install --cask standard-notes` | TypeScript | AGPL-3.0 | 6.8k | 2026-12-05 |
 | [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) | 原生轻量的 Markdown 编辑器，打开就能写 [官网](https://annexedit.com/) | `brew install --cask markedit` | Swift | MIT | 6.1k | 2026-12-16 |
+| [QOwnNotes](https://github.com/pbek/QOwnNotes) | 纯文本 Markdown 笔记与待办管理，支持 ownCloud 和 Nextcloud 同步 | `brew install --cask qownnotes` | C++ | GPL-2.0 | 6.0k | 2026-12-15 |
 | [quiet.md](https://github.com/s1dashu/quiet-md) | 轻快的原生 Markdown 笔记与富文本编辑器 [官网](https://quiet.md) | `brew install --cask quiet-md` | Rust | MIT | 4.2k | 2026-12-16 |
 | [Pagekin](https://github.com/EthanYoQ/Pagekin) | 免费的 AI 小说写作工具，适合长篇与网文创作 | — | TypeScript | GPL-3.0 | 3.4k | 2026-12-16 |
+| [Vienna](https://github.com/ViennaRSS/vienna-rss) | 经典 macOS RSS/Atom 阅读器，支持智能分组、自动刷新与样式自定义 | `brew install --cask vienna` | Objective-C | Apache-2.0 | 2.0k | 2026-12-14 |
+| [Simplenote](https://github.com/Automattic/simplenote-macos) | 极简跨平台笔记应用，支持标签、Markdown 与多端同步 | — | Swift | GPL-2.0 | 1.6k | 2026-12-16 |
 | [Papr](https://github.com/l0ng-ai/papr) | 原生 RSS 阅读器，排版可调、键盘优先 | — | Rust | MIT | 617 | 2026-09-23 |
 | [Saga Reader](https://github.com/sopaco/saga-reader) | AI 驱动的网页与 RSS 阅读器，自动提炼要点 | — | Rust | MIT | 513 | 2026-07-11 |
 | [Edmund](https://github.com/I7T5/Edmund) | 极简原生 Markdown 编辑器，实时预览，直接编辑现有文件 | — | Swift | Apache-2.0 | 283 | 2026-12-01 |
@@ -251,7 +280,10 @@
 | [Element](https://github.com/element-hq/element-web) | Matrix 去中心化通讯协议的官方客户端，桌面端与网页端共用同一仓库 [官网](https://element.io) | `brew install --cask element` | TypeScript | AGPL-3.0 | 14k | 2026-12-16 |
 | [Caprine](https://github.com/sindresorhus/caprine) | 注重隐私的第三方 Facebook Messenger 桌面客户端 [官网](https://caprine.app) | `brew install --cask caprine` | TypeScript | MIT | 7.4k | 2026-01-02 |
 | [Franz](https://github.com/meetfranz/franz) | 把多个聊天服务聚合到一个窗口里 | `brew install --cask franz` | JavaScript | Apache-2.0 | 4.7k | 2026-06-12 |
+| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat.Electron) | 开源团队聊天客户端，可连接自建服务器，Slack 的开源替代品 | `brew install --cask rocket-chat` | TypeScript | MIT | 1.7k | 2026-12-16 |
 | [ElectronMail](https://github.com/vladimiry/ElectronMail) | ProtonMail 的第三方桌面客户端 | `brew install --cask electronmail` | TypeScript | GPL-3.0 | 1.7k | 2026-12-16 |
+| [Telephone](https://github.com/64characters/Telephone) | 轻量级 SIP 网络电话软电话，支持多账号与通话记录 | — | Swift | GPL-3.0 | 1.2k | 2026-10-13 |
+| [Wire](https://github.com/wireapp/wire-desktop) | 端到端加密的团队通讯客户端，支持消息、语音通话与文件分享 | — | TypeScript | GPL-3.0 | 1.1k | 2026-12-16 |
 | [Thunderbird](https://github.com/thunderbird/thunderbird-desktop) | Mozilla 出品的开源邮件客户端，支持多账户、日历与扩展 [官网](https://www.thunderbird.net) | `brew install --cask thunderbird` | JavaScript | MPL-2.0 | 287 | 2026-12-16 |
 
 <a id="ai"></a>
@@ -285,6 +317,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [Zen Browser](https://github.com/zen-browser/desktop) | 基于 Firefox 的高可定制浏览器，主打侧边栏与分屏工作流 [官网](https://zen-browser.app) | `brew install --cask zen` | C++ | MPL-2.0 | 46k | 2026-12-16 |
 | [Brave](https://github.com/brave/brave-browser) | 内置广告与追踪拦截的浏览器 [官网](https://brave.com) | `brew install --cask brave-browser` | — | MPL-2.0 | 25k | 2026-12-16 |
+| [BrowserOS](https://github.com/browseros-ai/BrowserOS) | 基于 Chromium、为 AI Agent 打造的开源浏览器，内置代理侧边栏操作 | `brew install --cask browseros` | Rust | AGPL-3.0 | 15k | 2026-12-17 |
 | [qutebrowser](https://github.com/qutebrowser/qutebrowser) | 键盘驱动的极简浏览器，借鉴 Vim 操作方式 [官网](https://qutebrowser.org) | `brew install --cask qutebrowser` | Python | GPL-3.0 | 12k | 2026-12-14 |
 | [Min](https://github.com/minbrowser/min) | 极简快速的浏览器，专注阅读本身 [官网](https://minbrowser.org) | `brew install --cask min` | JavaScript | Apache-2.0 | 9.3k | 2026-12-13 |
 | [Finicky](https://github.com/johnste/finicky) | 按规则把不同链接分发给不同浏览器打开 | `brew install --cask finicky` | TypeScript | MIT | 5.4k | 2026-11-23 |
@@ -303,10 +336,12 @@
 | [Moonlight](https://github.com/moonlight-stream/moonlight-qt) | 串流播放 NVIDIA GameStream 主机画面的客户端 [官网](https://moonlight-stream.org) | `brew install --cask moonlight` | C++ | GPL-3.0 | 20k | 2026-12-16 |
 | [Cryptomator](https://github.com/cryptomator/cryptomator) | 给云盘里的文件做透明加密 [官网](https://cryptomator.org/) | `brew install --cask cryptomator` | Java | GPL-3.0 | 17k | 2026-12-16 |
 | [LuLu](https://github.com/objective-see/LuLu) | macOS 开源防火墙，拦截并管理应用的外发网络连接 [官网](https://objective-see.org/products/lulu.html) | — | Objective-C | GPL-3.0 | 14k | 2026-12-04 |
+| [Wireshark](https://github.com/wireshark/wireshark) | 广泛使用的网络协议分析器，支持实时抓包与深度解析网络流量 | `brew install --cask wireshark-app` | C | GPL-2.0 | 11k | 2026-12-17 |
 | [Frpc-Desktop](https://github.com/luckjiawei/frpc-desktop) | FRP 内网穿透的桌面客户端，可视化配置 | — | Rust | MIT | 7.0k | 2026-12-15 |
 | [Cyberduck](https://github.com/iterate-ch/cyberduck) | 支持 FTP、SFTP、S3、WebDAV 等协议的开源传输客户端 [官网](https://cyberduck.io) | `brew install --cask cyberduck` | Java | GPL-3.0 | 5.0k | 2026-12-16 |
 | [Tunnelblick](https://github.com/Tunnelblick/Tunnelblick) | OpenVPN 的 macOS 图形客户端 | `brew install --cask tunnelblick` | Objective-C | GPL-2.0 | 3.3k | 2026-12-16 |
 | [LinkLiar](https://github.com/halo/LinkLiar) ⏳ | 一键随机化 MAC 地址，保护隐私 [官网](https://halo.github.io/LinkLiar/) | `brew install --cask linkliar` | Swift | MIT | 1.5k | 2025-08-05 |
+| [Rowel](https://github.com/fwdai/rowel) | 本地优先的密码与密钥管理器，加密保险库并支持通行密钥 | `brew install --cask rowel` | Rust | GPL-3.0 | 1.1k | 2026-12-16 |
 | [BlockBlock](https://github.com/objective-see/BlockBlock) | 监控持久化安装位置，阻止恶意软件在后台常驻 [官网](https://objective-see.org/products/blockblock.html) | — | Objective-C | GPL-3.0 | 898 | 2026-09-14 |
 | [KnockKnock](https://github.com/objective-see/KnockKnock) | 扫描并列出开机自启动项、插件与持久化组件 [官网](https://objective-see.org/products/knockknock.html) | — | Objective-C | GPL-3.0 | 859 | 2026-09-15 |
 | [swiftGuard](https://github.com/Lennolium/swiftGuard) | 监控 USB、蓝牙等外设接入，防止未授权访问的托盘工具 | — | Python | GPL-3.0 | 594 | 2026-12-14 |
@@ -333,28 +368,38 @@
 | [OpenWhispr](https://github.com/OpenWhispr/openwhispr) | 语音转文字听写，本地模型和云端服务都能接 [官网](https://openwhispr.com) | `brew install --cask openwhispr` | JavaScript | MIT | 14k | 2026-12-16 |
 | [escrcpy](https://github.com/viarotel-org/escrcpy) | 图形化的 scrcpy，在 Mac 上显示并控制安卓设备 [官网](https://viarotel.eu.org/escrcpy/) | — | JavaScript | Apache-2.0 | 13k | 2026-12-07 |
 | [Sloth](https://github.com/sveinbjornt/Sloth) | 查看某个进程占用了哪些文件和网络连接 | `brew install --cask sloth` | Objective-C | BSD-3-Clause | 9.0k | 2026-12-04 |
+| [PeaZip](https://github.com/peazip/PeaZip) | 支持 200 多种格式的开源压缩归档工具，支持加密、分卷与校验 | — | Pascal | LGPL-3.0 | 8.3k | 2026-12-15 |
 | [dupeGuru](https://github.com/arsenetar/dupeguru) | 扫描并清理重复文件，按内容比对 [官网](https://dupeguru.voltaicideas.net/) | `brew install --cask dupeguru` | Python | GPL-3.0 | 8.0k | 2026-11-12 |
+| [OpenMTP](https://github.com/ganeshrvel/openmtp) | 在 Mac 与 Android 手机之间互传文件的图形化工具 | `brew install --cask openmtp` | JavaScript | MIT | 7.9k | 2026-09-23 |
 | [VoiceInk](https://github.com/Beingpax/VoiceInk) | 开源的语音听写工具，Superwhisper 的替代品 [官网](https://tryvoiceink.com) | `brew install --cask voiceink` | Swift | GPL-3.0 | 7.4k | 2026-12-16 |
 | [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) | 菜单栏小工具，防止 Mac 自动休眠 | `brew install --cask keepingyouawake` | Objective-C | MIT | 7.1k | 2026-08-15 |
+| [Numi](https://github.com/nikolaeu/numi) | 支持自然语言输入的桌面计算器，可做单位换算与变量计算 | `brew install --cask numi` | JavaScript | MIT | 6.5k | 2026-12-16 |
 | [NearDrop](https://github.com/grishka/NearDrop) | 在 Mac 上接收安卓设备的 Nearby Share / 快速分享文件 | — | Swift | Unlicense | 6.4k | 2026-09-19 |
+| [Prism](https://github.com/FortoGraphy/prism-download-manager) | 多线程下载管理器，支持断点续传，最高可拆分 32 个连接加速 | — | Rust | MIT | 5.2k | 2026-12-14 |
 | [Latest](https://github.com/mangerlahn/Latest) | 检查已安装应用是否有新版本并提示更新 | `brew install --cask latest` | Swift | GPL-3.0 | 4.9k | 2026-07-18 |
 | [Textream](https://github.com/f/textream) | macOS 与 iOS 提词器，跟着高亮念稿不卡壳 [官网](https://textream.net) | `brew install --cask textream` | Swift | MIT | 4.6k | 2026-11-30 |
 | [Syntax Highlight](https://github.com/sbarex/SourceCodeSyntaxHighlight) | Quick Look 扩展，预览源代码时高亮语法 | `brew install --cask syntax-highlight` | C++ | GPL-3.0 | 4.4k | 2026-09-16 |
+| [MTMR](https://github.com/Toxblh/MTMR) | 自定义 Touch Bar 的菜单栏应用，可放置状态、快捷操作与脚本 | `brew install --cask mtmr` | Swift | MIT | 4.4k | 2026-12-10 |
+| [Syncthing macOS](https://github.com/syncthing/syncthing-macos) | Syncthing 的原生 macOS 菜单栏客户端，多设备间点对点同步文件 | `brew install --cask syncthing-app` | Objective-C | MIT | 4.1k | 2026-12-10 |
 | [QLMarkdown](https://github.com/sbarex/QLMarkdown) | Quick Look 扩展，用空格键预览 Markdown 文件 | `brew install --cask qlmarkdown` | C++ | GPL-3.0 | 3.8k | 2026-10-04 |
 | [Input Source Pro](https://github.com/runjuu/InputSourcePro) | 按应用自动切换输入法，多语言用户的救星 [官网](https://inputsource.pro) | `brew install --cask input-source-pro` | Swift | GPL-3.0 | 3.8k | 2026-12-12 |
 | [HatchZip](https://github.com/xevrion/hatchzip) | 免费的压缩包解压工具，常见格式都能开 [官网](https://hatchzip.dev) | — | Rust | Apache-2.0 | 3.8k | 2026-12-16 |
 | [Snapzy](https://github.com/duongductrong/Snapzy) | 原生截图与录屏工具，自带标注和美化 [官网](https://snapzy.app) | `brew install --cask snapzy` | Swift | BSD-3-Clause | 3.8k | 2026-12-16 |
 | [QLVideo](https://github.com/Marginal/QuickLookVideo) | 让 Finder 的快速预览支持更多视频格式 | — | Swift | GPL-2.0 | 3.7k | 2026-12-12 |
 | [macUSB](https://github.com/Kruszoneq/macUSB) | 一键制作 macOS 启动安装盘 | `brew install --cask macusb` | Swift | MIT | 3.5k | 2026-12-15 |
+| [MiddleClick](https://github.com/artginzburg/MiddleClick) | 用触控板三指轻点模拟鼠标中键，方便滚动点击与关闭标签页 | `brew install --cask middleclick` | Swift | GPL-3.0 | 3.0k | 2026-11-14 |
 | [Screendrop](https://github.com/fayazara/Screendrop) | 原生截图与录屏工具，一键生成可分享的链接，自带服务可自建，Loom 的替代品 | `brew install --cask screendrop` | Swift | CC0-1.0 | 2.6k | 2026-12-15 |
 | [Pika](https://github.com/superhighfives/pika) | 原生取色器，菜单栏随取随用 [官网](https://superhighfives.com/pika) | `brew install --cask pika` | Swift | MIT | 2.6k | 2026-12-15 |
+| [Vorta](https://github.com/borgbase/vorta) | BorgBackup 的图形化备份客户端，支持定时增量备份与恢复 | `brew install --cask vorta` | Python | GPL-3.0 | 2.5k | 2026-11-29 |
 | [TRex](https://github.com/amebalabs/TRex) | 从图片和视频里把不能复制的文字 OCR 出来 | `brew install --cask trex` | Swift | MIT | 2.0k | 2026-12-12 |
 | [Table Habit](https://github.com/FriesI23/mhabit) | 习惯打卡应用，支持成长图表与离线同步 | — | Dart | Apache-2.0 | 1.8k | 2026-12-15 |
 | [MacPacker](https://github.com/MacPacker/MacPacker) | 不解压也能预览压缩包里的内容 [官网](https://macpacker.app/en) | `brew install --cask macpacker` | Swift | GPL-3.0 | 1.7k | 2026-12-16 |
 | [FluxMarkdown](https://github.com/xykong/flux-markdown) | Quick Look 扩展，支持 Mermaid、KaTeX、GFM 的 Markdown 预览 | — | Swift | GPL-3.0 | 1.4k | 2026-12-13 |
 | [muCommander](https://github.com/mucommander/mucommander) | 双窗格跨平台文件管理器，支持压缩包、FTP 与多种协议 [官网](https://www.mucommander.com) | `brew install --cask mucommander` | Java | GPL-3.0 | 1.3k | 2026-12-16 |
 | [DropPoint](https://github.com/GameGodS3/DropPoint) | 拖拽中转站，让跨窗口拖文件更顺手 | — | JavaScript | GPL-3.0 | 1.1k | 2026-08-04 |
+| [Phosphene](https://github.com/kageroumado/phosphene) | 用任意视频作为桌面与锁屏壁纸的原生应用，支持多显示器 | `brew install --cask phosphene` | Swift | MIT | 970 | 2026-12-07 |
 | [MoePeek](https://github.com/cosZone/MoePeek) | 轻量的划词翻译工具，支持 OCR、剪贴板与手动输入 | — | Swift | AGPL-3.0 | 897 | 2026-12-11 |
+| [KeyEcho](https://github.com/ZacharyL2/KeyEcho) | 打字时播放机械键盘音效，可自定义键盘音色、音量与按键映射 | `brew install --cask keyecho` | TypeScript | AGPL-3.0 | 889 | 2026-11-21 |
 | [Harbor](https://github.com/thsnkhn/harbor) | 原生下载管理器，支持直链、磁力与 BT 种子 | — | Swift | GPL-3.0 | 840 | 2026-12-11 |
 | [OpenTypeless](https://github.com/tover0314-w/opentypeless) | 开源 AI 语音输入，按下快捷键说话即可在任何应用里输入文字 | — | Rust | MIT | 737 | 2026-12-13 |
 | [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) | 开源的 MTP 设备管理工具，在 Mac 与安卓之间传文件 | — | Swift | GPL-2.0 | 494 | 2026-12-07 |
@@ -387,6 +432,7 @@
 | [Pencil2D](https://github.com/pencil2d/pencil) | 轻量的 2D 手绘动画工具 | `brew install --cask pencil` | C++ | GPL-2.0 | 2.0k | 2026-11-23 |
 | [Capso](https://github.com/lzhgus/Capso) | 开源截图与录屏工具，支持标注、OCR 与摄像头叠加 | `brew install --cask capso` | Swift | MIT | 1.6k | 2026-12-16 |
 | [FlowVision](https://github.com/netdcy/FlowVision) | 瀑布流式图片浏览器，浏览大量图片更沉浸 | `brew install --cask flowvision` | Swift | GPL-3.0 | 1.5k | 2026-11-04 |
+| [SculptForge](https://github.com/islandmed/SculptForge) | 开源数字雕刻应用，风格类似 ZBrush，支持细分曲面与 SubTool | — | C++ | GPL-3.0 | 878 | 2026-12-17 |
 
 <a id="games"></a>
 
@@ -396,6 +442,7 @@
 
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [shadPS4](https://github.com/shadps4-emu/shadPS4) | 用 C++ 编写的 PlayStation 4 模拟器，可在 macOS 上运行 PS4 游戏（需自备固件与游戏） | — | C++ | GPL-2.0 | 35k | 2026-12-16 |
 | [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | 过山车大亨 2 的开源重制版，支持联机 | `brew install --cask openrct2` | C++ | GPL-3.0 | 17k | 2026-12-16 |
 | [PlayCover](https://github.com/PlayCover/PlayCover) | 在 Apple Silicon Mac 上运行 iOS 应用与游戏，支持键鼠和手柄 [官网](https://playcover.io) | — | Swift | GPL-3.0 | 12k | 2026-10-22 |
 | [Battle for Wesnoth](https://github.com/wesnoth/wesnoth) | 回合制战棋策略游戏，单机与联机都有 [官网](https://www.wesnoth.org/) | — | C++ | GPL-2.0 | 7.0k | 2026-12-16 |
@@ -407,10 +454,10 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 收录应用 | 262 |
+| 收录应用 | 309 |
 | 分类 | 12 |
-| Star 总数 | 4,285,748 |
-| 原生语言（Swift / ObjC / C / C++）实现 | 156 |
+| Star 总数 | 4,570,767 |
+| 原生语言（Swift / ObjC / C / C++）实现 | 184 |
 | 超过一年未提交 | 8 |
 | 元数据同步时间 | 2026-12-16 |
 
