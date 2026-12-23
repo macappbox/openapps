@@ -3427,5 +3427,52 @@
       "3D",
       "雕刻"
     ]
+  },
+  {
+    "name": "GigaMail",
+    "repo": "adecubed/gigamail",
+    "category": "communication",
+    "description": "把 Gmail、Outlook 与任意 IMAP 邮箱汇入统一收件箱的开源桌面邮件客户端，可让 Claude、ChatGPT 等 AI 智能体搜索、起草邮件，发送前须经你确认",
+    "tags": [
+      "邮件",
+      "AI",
+      "MCP"
+    ],
+    "homepage": "https://gigamail.ai"
+  },
+  {
+    "name": "Kekoso",
+    "repo": "andrey-chmerev/kekoso",
+    "category": "ai",
+    "description": "Apple Silicon 上的本地听写、通话录音与音视频转录工具，支持说话人识别、按应用定制的 AI 改写与内置 MCP 服务",
+    "tags": [
+      "听写",
+      "语音转录",
+      "MCP"
+    ],
+    "homepage": "https://kekoso.app"
+  },
+  {
+    "name": "Deadline",
+    "repo": "shahriarpshuvo/menu-bar-deadline",
+    "category": "productivity",
+    "description": "菜单栏截止日期倒计时应用，支持多任务计时、提醒、语音播报与 iCloud 同步",
+    "tags": [
+      "菜单栏",
+      "倒计时",
+      "提醒"
+    ],
+    "homepage": "https://shahriarpshuvo.github.io/menu-bar-deadline/"
+  },
+  {
+    "name": "TricoreKit",
+    "repo": "winterlzd/tricore-gcc-macos-arm64",
+    "category": "developer",
+    "description": "面向 Apple Silicon 的英飞凌 AURIX（TriCore）开发工具链，含原生桌面应用与 aurix CLI，支持编译、离线预演、在线调试和 PFlash 烧录",
+    "tags": [
+      "嵌入式",
+      "交叉编译",
+      "工具链"
+    ]
   }
 ]

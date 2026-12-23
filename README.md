@@ -2,7 +2,7 @@
 
 > 收录真正开源、装在 macOS 上就能用的应用。所有数据维护在 [`data/apps.json`](data/apps.json)，本 README 与网页均由脚本生成。
 
-[![收录应用](https://img.shields.io/badge/收录-309%20个应用-2ea44f?style=flat-square)](data/apps.json)
+[![收录应用](https://img.shields.io/badge/收录-313%20个应用-2ea44f?style=flat-square)](data/apps.json)
 [![分类](https://img.shields.io/badge/分类-12-0969da?style=flat-square)](data/categories.json)
 [![Star 总数](https://img.shields.io/badge/Star%20总数-4.6M-d29922?style=flat-square)](#-统计)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
@@ -20,13 +20,13 @@
 
 ## 目录
 
-- [⚡ 效率工具](#productivity) · 43
+- [⚡ 效率工具](#productivity) · 44
 - [🖥️ 系统与硬件](#system) · 31
-- [🛠️ 开发者工具](#developer) · 57
+- [🛠️ 开发者工具](#developer) · 58
 - [🎬 影音播放与处理](#media) · 30
 - [📚 笔记与阅读](#notes) · 26
-- [💬 通讯与邮件](#communication) · 12
-- [🤖 AI 客户端](#ai) · 12
+- [💬 通讯与邮件](#communication) · 13
+- [🤖 AI 客户端](#ai) · 13
 - [🌐 浏览器](#browser) · 7
 - [🔒 安全与网络](#security) · 16
 - [🧰 实用小工具](#utilities) · 50
@@ -84,6 +84,7 @@
 | [Clipbara](https://github.com/mobrava/Clipbara) | 类 Paste 的剪贴板管理器，支持看板与 Quick Look 预览 | — | Swift | GPL-3.0 | 287 | 2026-12-23 |
 | [CapyBar](https://github.com/stepn1k/CapyBar) | 菜单栏图标管理工具，可隐藏刘海后的图标 | — | Swift | MIT | 230 | 2026-12-21 |
 | [Pesty](https://github.com/momenbasel/pesty) | 类 Paste 的开源剪贴板管理器，底部滑出式面板 | — | Swift | MIT | 218 | 2026-11-19 |
+| [Deadline](https://github.com/shahriarpshuvo/menu-bar-deadline) | 菜单栏截止日期倒计时应用，支持多任务计时、提醒、语音播报与 iCloud 同步 [官网](https://shahriarpshuvo.github.io/menu-bar-deadline/) | — | Swift | MIT | 0 | 2026-12-23 |
 
 <a id="system"></a>
 
@@ -190,6 +191,7 @@
 | [Medio](https://github.com/nuance-dev/medio) | 轻量的文本对比工具，实时高亮差异 | — | Swift | MIT | 237 | 2026-10-20 |
 | [Switzy](https://github.com/yefga/Switzy) | 切换 Git 身份并管理 SSH 密钥的工具 | — | Swift | MIT | 228 | 2026-09-27 |
 | [Device Hub Pro](https://github.com/gitemre/device-hub-pro) | 镜像、控制与测试安卓模拟器、手机和 iOS 模拟器 | — | Swift | MIT | 220 | 2026-12-06 |
+| [TricoreKit](https://github.com/winterlzd/tricore-gcc-macos-arm64) | 面向 Apple Silicon 的英飞凌 AURIX（TriCore）开发工具链，含原生桌面应用与 aurix CLI，支持编译、离线预演、在线调试和 PFlash 烧录 | — | Python | — | 0 | 2026-12-23 |
 
 <a id="media"></a>
 
@@ -285,6 +287,7 @@
 | [Telephone](https://github.com/64characters/Telephone) | 轻量级 SIP 网络电话软电话，支持多账号与通话记录 | — | Swift | GPL-3.0 | 1.2k | 2026-10-13 |
 | [Wire](https://github.com/wireapp/wire-desktop) | 端到端加密的团队通讯客户端，支持消息、语音通话与文件分享 | — | TypeScript | GPL-3.0 | 1.1k | 2026-12-21 |
 | [Thunderbird](https://github.com/thunderbird/thunderbird-desktop) | Mozilla 出品的开源邮件客户端，支持多账户、日历与扩展 [官网](https://www.thunderbird.net) | `brew install --cask thunderbird` | JavaScript | MPL-2.0 | 296 | 2026-12-23 |
+| [GigaMail](https://github.com/adecubed/gigamail) | 把 Gmail、Outlook 与任意 IMAP 邮箱汇入统一收件箱的开源桌面邮件客户端，可让 Claude、ChatGPT 等 AI 智能体搜索、起草邮件，发送前须经你确认 [官网](https://gigamail.ai) | — | Python | AGPL-3.0 | 45 | 2026-12-23 |
 
 <a id="ai"></a>
 
@@ -306,6 +309,7 @@
 | [mu](https://github.com/qybaihe/mu) | 开源编程智能体，提供命令行与桌面端，由小模型裁决决策 | — | TypeScript | MIT | 633 | 2026-12-23 |
 | [Usage4Claude](https://github.com/f-is-h/Usage4Claude) | 实时监控 Claude 各时间窗口与套餐的用量额度 | — | Swift | MIT | 428 | 2026-12-17 |
 | [Claudoscope](https://github.com/cordwainersmith/Claudoscope) | 浏览与分析 Claude Code 会话记录的工具 | `brew install --cask claudoscope` | Swift | MIT | 284 | 2026-12-17 |
+| [Kekoso](https://github.com/andrey-chmerev/kekoso) | Apple Silicon 上的本地听写、通话录音与音视频转录工具，支持说话人识别、按应用定制的 AI 改写与内置 MCP 服务 [官网](https://kekoso.app) | — | Swift | MIT | 2 | 2026-12-22 |
 
 <a id="browser"></a>
 
@@ -454,10 +458,10 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 收录应用 | 309 |
+| 收录应用 | 313 |
 | 分类 | 12 |
-| Star 总数 | 4,594,094 |
-| 原生语言（Swift / ObjC / C / C++）实现 | 184 |
+| Star 总数 | 4,594,141 |
+| 原生语言（Swift / ObjC / C / C++）实现 | 186 |
 | 超过一年未提交 | 9 |
 | 元数据同步时间 | 2026-12-23 |
 

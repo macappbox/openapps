@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:44:53.071Z",
+  "generatedAt": "2026-12-23T14:30:55.420Z",
   "note": "此文件由 scripts/sync-meta.mjs 自动生成，请勿手工修改",
   "repos": {
     "0xmassi/stik_app": {
@@ -3648,6 +3648,54 @@
         "tag": "v0.8.8",
         "url": "https://github.com/zqqf16/SYM/releases/tag/v0.8.8",
         "publishedAt": "2022-11-12T14:31:28Z"
+      }
+    },
+    "adecubed/gigamail": {
+      "stars": 45,
+      "license": "AGPL-3.0",
+      "language": "Python",
+      "archived": false,
+      "pushedAt": "2026-12-23T14:26:38Z",
+      "lastRelease": {
+        "tag": "v0.6.10",
+        "url": "https://github.com/adecubed/gigamail/releases/tag/v0.6.10",
+        "publishedAt": "2026-12-11T21:32:46Z"
+      }
+    },
+    "andrey-chmerev/kekoso": {
+      "stars": 2,
+      "license": "MIT",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-22T22:09:44Z",
+      "lastRelease": {
+        "tag": "v2.0.1",
+        "url": "https://github.com/andrey-chmerev/kekoso/releases/tag/v2.0.1",
+        "publishedAt": "2026-12-22T22:09:45Z"
+      }
+    },
+    "shahriarpshuvo/menu-bar-deadline": {
+      "stars": 0,
+      "license": "MIT",
+      "language": "Swift",
+      "archived": false,
+      "pushedAt": "2026-12-23T13:39:50Z",
+      "lastRelease": {
+        "tag": "v1.0.2",
+        "url": "https://github.com/shahriarpshuvo/menu-bar-deadline/releases/tag/v1.0.2",
+        "publishedAt": "2026-12-23T13:39:51Z"
+      }
+    },
+    "winterlzd/tricore-gcc-macos-arm64": {
+      "stars": 0,
+      "license": null,
+      "language": "Python",
+      "archived": false,
+      "pushedAt": "2026-12-23T12:50:07Z",
+      "lastRelease": {
+        "tag": "v1.2.1",
+        "url": "https://github.com/winterlzd/tricore-gcc-macos-arm64/releases/tag/v1.2.1",
+        "publishedAt": "2026-12-23T01:51:48Z"
       }
     }
   }
