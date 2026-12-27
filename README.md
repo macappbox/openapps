@@ -107,7 +107,7 @@
 | [Peninsula](https://github.com/celve/Peninsula) ⏳ | 把刘海变成动态信息区，聚焦窗口切换、通知与文件拖放 | `brew install --cask peninsula` | Swift | GPL-3.0 | 457 | 2025-10-10 |
 | [CodexIsland](https://github.com/ericjypark/codex-island) | 把刘海变成 Claude Code / Codex 的实时活动岛 | — | Swift | MIT | 373 | 2026-12-14 |
 | [Clipbara](https://github.com/mobrava/Clipbara) | 类 Paste 的剪贴板管理器，支持看板与 Quick Look 预览 | — | Swift | GPL-3.0 | 288 | 2026-12-26 |
-| [CapyBar](https://github.com/stepn1k/CapyBar) | 菜单栏图标管理工具，可隐藏刘海后的图标 | — | Swift | MIT | 239 | 2026-12-25 |
+| [CapyBar](https://github.com/stepn1k/CapyBar) | 菜单栏图标管理工具，可隐藏刘海后的图标 | — | Swift | MIT | 240 | 2026-12-25 |
 | [Pesty](https://github.com/momenbasel/pesty) | 类 Paste 的开源剪贴板管理器，底部滑出式面板 | — | Swift | MIT | 222 | 2026-12-25 |
 | [Deadline](https://github.com/shahriarpshuvo/menu-bar-deadline) | 菜单栏截止日期倒计时应用，支持多任务计时、提醒、语音播报与 iCloud 同步 [官网](https://shahriarpshuvo.github.io/menu-bar-deadline/) | — | Swift | MIT | 1 | 2026-12-23 |
 
@@ -120,7 +120,7 @@
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
 | ✨ [Mole](https://github.com/tw93/Mole) | 开源的 Mac 清理与优化工具，提供命令行与原生应用两种形态 [官网](https://mole.fit) | `brew install mole` | Shell | GPL-3.0 | 79k | 2026-12-27 |
-| ✨ [Stats](https://github.com/exelban/stats) | 菜单栏里的 macOS 系统监控：CPU、内存、磁盘、网络、温度、风扇 | `brew install --cask stats` | Swift | MIT | 44k | 2026-12-26 |
+| ✨ [Stats](https://github.com/exelban/stats) | 菜单栏里的 macOS 系统监控：CPU、内存、磁盘、网络、温度、风扇 | `brew install --cask stats` | Swift | MIT | 44k | 2026-12-27 |
 | [MonitorControl](https://github.com/MonitorControl/MonitorControl) | 用键盘快捷键或 Apple 键盘调节外接显示器的亮度与音量 | `brew install --cask monitorcontrol` | Swift | MIT | 35k | 2026-12-20 |
 | [Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements) | 强大的键盘改键工具，支持复杂规则和分层配置 | `brew install --cask karabiner-elements` | C++ | Unlicense | 23k | 2026-12-25 |
 | [Background Music](https://github.com/kyleneideck/BackgroundMusic) | 自动暂停音乐、单独调节每个应用的音量并录制系统音频 | `brew install --cask background-music` | C++ | GPL-2.0 | 19k | 2026-06-10 |
@@ -205,7 +205,7 @@
 | [Eleven](https://github.com/Zfinix/eleven) | 面向逆向工程的图形工具，可让 AI 智能体读取与修改二进制 | — | TypeScript | Apache-2.0 | 1.1k | 2026-12-26 |
 | [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) | 查看系统剪贴板各层内容的调试工具 | — | Swift | MIT | 871 | 2026-03-30 |
 | [HTTP Toolkit](https://github.com/httptoolkit/httptoolkit-desktop) | 拦截、调试和模拟 HTTP(S) 请求的跨平台抓包工具，带图形界面 | `brew install --cask http-toolkit` | TypeScript | AGPL-3.0 | 746 | 2026-12-23 |
-| [Runner](https://github.com/yicheng47/runner) | 让 Claude Code、Codex 等命令行智能体在同一任务上协作的工作台 | — | Rust | MIT | 685 | 2026-12-27 |
+| [Runner](https://github.com/yicheng47/runner) | 让 Claude Code、Codex 等命令行智能体在同一任务上协作的工作台 | — | Rust | MIT | 686 | 2026-12-27 |
 | [redis-pro](https://github.com/cmushroom/redis-pro) | SwiftUI 编写的 Redis 桌面管理工具，支持深色模式 | `brew install --cask redis-pro` | Swift | GPL-3.0 | 680 | 2026-03-03 |
 | [SYM](https://github.com/zqqf16/SYM) | 图形化的 iOS 崩溃日志符号化工具 | — | Swift | MIT | 607 | 2026-08-28 |
 | [Calyx](https://github.com/yuuichieguchi/Calyx) | 并行运行与看管多个编程智能体的原生终端 | `brew install --cask calyx` | Swift | MIT | 376 | 2026-12-24 |
@@ -266,7 +266,7 @@
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
 | ✨ [MarkText](https://github.com/marktext/marktext) | 简洁优雅的实时预览 Markdown 编辑器 [官网](https://marktext.app) | `brew install --cask mark-text` | TypeScript | MIT | 65k | 2026-12-16 |
-| [Joplin](https://github.com/laurent22/joplin) | 端到端加密的笔记与待办应用，支持自建同步服务 [官网](https://joplinapp.org) | `brew install --cask joplin` | TypeScript | AGPL-3.0 | 58k | 2026-12-26 |
+| [Joplin](https://github.com/laurent22/joplin) | 端到端加密的笔记与待办应用，支持自建同步服务 [官网](https://joplinapp.org) | `brew install --cask joplin` | TypeScript | AGPL-3.0 | 58k | 2026-12-27 |
 | ✨ [Logseq](https://github.com/logseq/logseq) | 面向知识管理的双链大纲笔记工具，支持本地 Markdown 文件 [官网](https://logseq.com) | `brew install --cask logseq` | Clojure | AGPL-3.0 | 46k | 2026-12-27 |
 | [Folo](https://github.com/RSSNext/Folo) | 新一代信息浏览器，聚合 RSS 订阅并提供 AI 摘要 [官网](https://folo.is) | `brew install --cask folo` | TypeScript | AGPL-3.0 | 40k | 2026-12-26 |
 | [Koodo Reader](https://github.com/koodo-reader/koodo-reader) | 电子书管理与阅读器，多格式、可同步 [官网](https://koodoreader.com) | `brew install --cask koodo-reader` | JavaScript | AGPL-3.0 | 29k | 2026-12-23 |
@@ -361,7 +361,7 @@
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [RustDesk](https://github.com/rustdesk/rustdesk) | 可自建服务器的远程桌面工具，TeamViewer 的开源替代 [官网](https://rustdesk.com) | `brew install --cask rustdesk` | Rust | AGPL-3.0 | 138k | 2026-12-27 |
-| [Sniffnet](https://github.com/GyulyVGC/sniffnet) | 图形化的网络流量监控工具，界面直观好看 [官网](https://sniffnet.net) | `brew install sniffnet` | Rust | Apache-2.0 | 44k | 2026-12-19 |
+| [Sniffnet](https://github.com/GyulyVGC/sniffnet) | 图形化的网络流量监控工具，界面直观好看 [官网](https://sniffnet.net) | `brew install sniffnet` | Rust | Apache-2.0 | 44k | 2026-12-27 |
 | [Moonlight](https://github.com/moonlight-stream/moonlight-qt) | 串流播放 NVIDIA GameStream 主机画面的客户端 [官网](https://moonlight-stream.org) | `brew install --cask moonlight` | C++ | GPL-3.0 | 21k | 2026-12-27 |
 | ✨ [Cryptomator](https://github.com/cryptomator/cryptomator) | 给云盘里的文件做透明加密 [官网](https://cryptomator.org/) | `brew install --cask cryptomator` | Java | GPL-3.0 | 17k | 2026-12-23 |
 | [LuLu](https://github.com/objective-see/LuLu) | macOS 开源防火墙，拦截并管理应用的外发网络连接 [官网](https://objective-see.org/products/lulu.html) | — | Objective-C | GPL-3.0 | 14k | 2026-12-04 |
@@ -461,7 +461,7 @@
 | [Pencil2D](https://github.com/pencil2d/pencil) | 轻量的 2D 手绘动画工具 | `brew install --cask pencil` | C++ | GPL-2.0 | 2.0k | 2026-12-21 |
 | [Capso](https://github.com/lzhgus/Capso) | 开源截图与录屏工具，支持标注、OCR 与摄像头叠加 | `brew install --cask capso` | Swift | MIT | 1.6k | 2026-12-27 |
 | [FlowVision](https://github.com/netdcy/FlowVision) | 瀑布流式图片浏览器，浏览大量图片更沉浸 | `brew install --cask flowvision` | Swift | GPL-3.0 | 1.5k | 2026-12-18 |
-| [SculptForge](https://github.com/islandmed/SculptForge) | 开源数字雕刻应用，风格类似 ZBrush，支持细分曲面与 SubTool | — | C++ | GPL-3.0 | 933 | 2026-12-27 |
+| [SculptForge](https://github.com/islandmed/SculptForge) | 开源数字雕刻应用，风格类似 ZBrush，支持细分曲面与 SubTool | — | C++ | GPL-3.0 | 934 | 2026-12-27 |
 
 <a id="games"></a>
 
@@ -487,7 +487,7 @@
 | 分类 | 12 |
 | 编辑精选 | 18 |
 | 可通过 Homebrew 安装 | 220 |
-| Star 总数 | 4,607,437 |
+| Star 总数 | 4,607,657 |
 | 原生语言（Swift / ObjC / C / C++）实现 | 186 |
 | 超过一年未提交 | 9 |
 | 元数据同步时间 | 2026-12-27 |
