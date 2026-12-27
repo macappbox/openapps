@@ -2,7 +2,7 @@
 
 > 收录真正开源、装在 macOS 上就能用的应用。所有数据维护在 [`data/apps.json`](data/apps.json)，本 README 与网页均由脚本生成。
 
-[![收录应用](https://img.shields.io/badge/收录-313%20个应用-2ea44f?style=flat-square)](data/apps.json)
+[![收录应用](https://img.shields.io/badge/收录-316%20个应用-2ea44f?style=flat-square)](data/apps.json)
 [![分类](https://img.shields.io/badge/分类-12-0969da?style=flat-square)](data/categories.json)
 [![Star 总数](https://img.shields.io/badge/Star%20总数-4.6M-d29922?style=flat-square)](#-统计)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
@@ -49,13 +49,13 @@
 - [🖥️ 系统与硬件](#system) · 31
 - [🛠️ 开发者工具](#developer) · 58
 - [🎬 影音播放与处理](#media) · 30
-- [📚 笔记与阅读](#notes) · 26
+- [📚 笔记与阅读](#notes) · 27
 - [💬 通讯与邮件](#communication) · 13
 - [🤖 AI 客户端](#ai) · 13
 - [🌐 浏览器](#browser) · 7
 - [🔒 安全与网络](#security) · 16
-- [🧰 实用小工具](#utilities) · 50
-- [🎨 设计与图像](#design) · 18
+- [🧰 实用小工具](#utilities) · 51
+- [🎨 设计与图像](#design) · 19
 - [🎮 游戏](#games) · 7
 
 <a id="productivity"></a>
@@ -291,6 +291,7 @@
 | [Saga Reader](https://github.com/sopaco/saga-reader) | AI 驱动的网页与 RSS 阅读器，自动提炼要点 | — | Rust | MIT | 514 | 2026-07-11 |
 | [Edmund](https://github.com/I7T5/Edmund) | 极简原生 Markdown 编辑器，实时预览，直接编辑现有文件 | — | Swift | Apache-2.0 | 285 | 2026-12-01 |
 | [Stik](https://github.com/0xMassi/stik_app) | 快捷键速记的 Markdown 笔记应用，支持 AI 语义搜索 | — | TypeScript | MIT | 282 | 2026-12-01 |
+| [Torto](https://github.com/TortoTech/torto) | 本地优先的开源电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、CBZ 等格式，提供专注模式、高亮批注与 WebDAV 同步，可选接入 AI 翻译与排版 [官网](https://tortotech.github.io/) | — | Rust | AGPL-3.0-only | 196 | 2026-12-27 |
 
 <a id="communication"></a>
 
@@ -435,6 +436,7 @@
 | [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) | 菜单栏里的 Google Drive 同步工具 | — | Swift | MIT | 449 | 2026-12-09 |
 | [DNS Easy Switcher](https://github.com/glinford/dns-easy-switcher) ⏳ | 菜单栏里快速切换 DNS 服务商或自定义解析 | — | Swift | MIT | 368 | 2025-11-18 |
 | [MaCursor](https://github.com/writronic/MaCursor) | 为 macOS 换自定义鼠标指针主题 | — | Swift | GPL-3.0 | 289 | 2026-11-28 |
+| [知意输入法](https://github.com/dd1000001000/zhiyi_ime_mac) | 开源、离线、懂上文的中英文输入法，按光标前文字推荐候选，支持全拼、双拼、五笔、注音、粤拼与繁体，可导入形码码表，需 macOS 14+ 与 Apple 芯片 [官网](https://dd1000001000.github.io/zhiyi_ime/) | — | C++ | GPL-3.0 | 9 | 2026-12-27 |
 
 <a id="design"></a>
 
@@ -462,6 +464,7 @@
 | [Capso](https://github.com/lzhgus/Capso) | 开源截图与录屏工具，支持标注、OCR 与摄像头叠加 | `brew install --cask capso` | Swift | MIT | 1.6k | 2026-12-27 |
 | [FlowVision](https://github.com/netdcy/FlowVision) | 瀑布流式图片浏览器，浏览大量图片更沉浸 | `brew install --cask flowvision` | Swift | GPL-3.0 | 1.5k | 2026-12-18 |
 | [SculptForge](https://github.com/islandmed/SculptForge) | 开源数字雕刻应用，风格类似 ZBrush，支持细分曲面与 SubTool | — | C++ | GPL-3.0 | 934 | 2026-12-27 |
+| [Sift](https://github.com/dashaansinghvi/sift) | 免费的 Mac 选片应用，按拍摄瞬间把连拍照片与视频分组，一个键丢掉整组、一个键只留最佳帧，本地处理、无需账号、不修改原片 [官网](https://dashaansinghvi.github.io/sift/) | — | Swift | MIT | 0 | 2026-12-27 |
 
 <a id="games"></a>
 
@@ -483,12 +486,12 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 收录应用 | 313 |
+| 收录应用 | 316 |
 | 分类 | 12 |
 | 编辑精选 | 18 |
 | 可通过 Homebrew 安装 | 220 |
-| Star 总数 | 4,607,657 |
-| 原生语言（Swift / ObjC / C / C++）实现 | 186 |
+| Star 总数 | 4,607,862 |
+| 原生语言（Swift / ObjC / C / C++）实现 | 188 |
 | 超过一年未提交 | 9 |
 | 元数据同步时间 | 2026-12-27 |
 

@@ -3492,5 +3492,44 @@
       "交叉编译",
       "工具链"
     ]
+  },
+  {
+    "name": "Torto",
+    "repo": "TortoTech/torto",
+    "category": "notes",
+    "description": "本地优先的开源电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、CBZ 等格式，提供专注模式、高亮批注与 WebDAV 同步，可选接入 AI 翻译与排版",
+    "license": "AGPL-3.0-only",
+    "tags": [
+      "电子书",
+      "阅读器",
+      "跨平台",
+      "PDF"
+    ],
+    "homepage": "https://tortotech.github.io/"
+  },
+  {
+    "name": "Sift",
+    "repo": "dashaansinghvi/sift",
+    "category": "design",
+    "description": "免费的 Mac 选片应用，按拍摄瞬间把连拍照片与视频分组，一个键丢掉整组、一个键只留最佳帧，本地处理、无需账号、不修改原片",
+    "tags": [
+      "照片",
+      "视频",
+      "选片"
+    ],
+    "homepage": "https://dashaansinghvi.github.io/sift/"
+  },
+  {
+    "name": "知意输入法",
+    "repo": "dd1000001000/zhiyi_ime_mac",
+    "category": "utilities",
+    "description": "开源、离线、懂上文的中英文输入法，按光标前文字推荐候选，支持全拼、双拼、五笔、注音、粤拼与繁体，可导入形码码表，需 macOS 14+ 与 Apple 芯片",
+    "tags": [
+      "输入法",
+      "中文",
+      "离线",
+      "拼音"
+    ],
+    "homepage": "https://dd1000001000.github.io/zhiyi_ime/"
   }
 ]
