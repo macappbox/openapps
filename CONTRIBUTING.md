@@ -44,6 +44,7 @@ npm run build      # 重新生成 README.md 与 site/index.html
 | `homepage` | 选填 | 官网或下载页，必须是 https |
 | `cask` | 选填 | Homebrew cask 名称，用于生成 `brew install --cask xxx` |
 | `formula` | 选填 | Homebrew formula 名称，用于生成 `brew install xxx` |
+| `featured` | 选填 | 设为 `true` 表示「编辑精选」，会出现在网页首页精选区和 README 精选表中，仅维护者挑选 |
 
 > `cask` 与 `formula` 最多填一个，名称必须是 Homebrew 里真实存在的 token（可在 <https://formulae.brew.sh> 查询）。没有 Homebrew 包就都不填。
 

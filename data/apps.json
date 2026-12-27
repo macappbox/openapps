@@ -10,7 +10,8 @@
       "快捷键"
     ],
     "homepage": "https://rectangleapp.com",
-    "cask": "rectangle"
+    "cask": "rectangle",
+    "featured": true
   },
   {
     "name": "AltTab",
@@ -41,7 +42,8 @@
     "tags": [
       "菜单栏"
     ],
-    "cask": "jordanbaird-ice"
+    "cask": "jordanbaird-ice",
+    "featured": true
   },
   {
     "name": "Maccy",
@@ -95,7 +97,8 @@
       "系统监控",
       "菜单栏"
     ],
-    "cask": "stats"
+    "cask": "stats",
+    "featured": true
   },
   {
     "name": "eul",
@@ -140,7 +143,8 @@
       "清理",
       "卸载"
     ],
-    "formula": "mole"
+    "formula": "mole",
+    "featured": true
   },
   {
     "name": "OpenCore Legacy Patcher",
@@ -163,7 +167,8 @@
       "终端"
     ],
     "homepage": "https://iterm2.com",
-    "cask": "iterm2"
+    "cask": "iterm2",
+    "featured": true
   },
   {
     "name": "Ghostty",
@@ -175,7 +180,8 @@
       "Zig"
     ],
     "homepage": "https://ghostty.org",
-    "cask": "ghostty"
+    "cask": "ghostty",
+    "featured": true
   },
   {
     "name": "WezTerm",
@@ -280,7 +286,8 @@
       "视频"
     ],
     "homepage": "https://iina.io",
-    "cask": "iina"
+    "cask": "iina",
+    "featured": true
   },
   {
     "name": "VLC",
@@ -347,7 +354,8 @@
       "直播"
     ],
     "homepage": "https://obsproject.com",
-    "cask": "obs"
+    "cask": "obs",
+    "featured": true
   },
   {
     "name": "Audacity",
@@ -381,7 +389,8 @@
       "编辑器"
     ],
     "homepage": "https://marktext.app",
-    "cask": "mark-text"
+    "cask": "mark-text",
+    "featured": true
   },
   {
     "name": "Joplin",
@@ -406,7 +415,8 @@
       "双链"
     ],
     "homepage": "https://logseq.com",
-    "cask": "logseq"
+    "cask": "logseq",
+    "featured": true
   },
   {
     "name": "Zotero",
@@ -502,7 +512,8 @@
       "多模型"
     ],
     "homepage": "https://cherry-ai.com",
-    "cask": "cherry-studio"
+    "cask": "cherry-studio",
+    "featured": true
   },
   {
     "name": "Jan",
@@ -527,7 +538,8 @@
       "命令行"
     ],
     "homepage": "https://ollama.com",
-    "formula": "ollama"
+    "formula": "ollama",
+    "featured": true
   },
   {
     "name": "AnythingLLM",
@@ -563,7 +575,8 @@
       "可定制"
     ],
     "homepage": "https://zen-browser.app",
-    "cask": "zen"
+    "cask": "zen",
+    "featured": true
   },
   {
     "name": "RustDesk",
@@ -643,7 +656,8 @@
       "局域网"
     ],
     "homepage": "https://localsend.org",
-    "cask": "localsend"
+    "cask": "localsend",
+    "featured": true
   },
   {
     "name": "muCommander",
@@ -748,7 +762,8 @@
       "白板"
     ],
     "homepage": "https://www.diagrams.net",
-    "cask": "drawio"
+    "cask": "drawio",
+    "featured": true
   },
   {
     "name": "Upscayl",
@@ -922,7 +937,8 @@
       "iOS 游戏",
       "模拟"
     ],
-    "homepage": "https://playcover.io"
+    "homepage": "https://playcover.io",
+    "featured": true
   },
   {
     "name": "Loop",
@@ -2632,7 +2648,8 @@
       "Telegram"
     ],
     "homepage": "https://desktop.telegram.org/",
-    "cask": "telegram"
+    "cask": "telegram",
+    "featured": true
   },
   {
     "name": "Franz",
@@ -2851,7 +2868,8 @@
       "云存储"
     ],
     "homepage": "https://cryptomator.org/",
-    "cask": "cryptomator"
+    "cask": "cryptomator",
+    "featured": true
   },
   {
     "name": "Tunnelblick",

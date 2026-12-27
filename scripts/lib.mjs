@@ -82,8 +82,10 @@ export function validateData({ categories, apps }) {
 
     if (app.cask && app.formula) fail(i, 'cask 与 formula 只能填一个');
 
+    if (app.featured !== undefined && typeof app.featured !== 'boolean') fail(i, 'featured 必须是布尔值');
+
     const unknown = Object.keys(app).filter(
-      (k) => !['name', 'repo', 'category', 'description', 'license', 'tags', 'homepage', 'cask', 'formula'].includes(k),
+      (k) => !['name', 'repo', 'category', 'description', 'license', 'tags', 'homepage', 'cask', 'formula', 'featured'].includes(k),
     );
     if (unknown.length) fail(i, `存在未知字段：${unknown.join(', ')}`);
 
