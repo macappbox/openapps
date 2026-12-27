@@ -233,6 +233,10 @@ function buildSite() {
     </a>`)
     .join('\n      ');
 
+  const sidebarCats = grouped
+    .map((g) => `<a class="side-link" href="#browse" data-side-cat="${g.id}"><span class="side-ico" aria-hidden="true">${g.icon}</span><span class="side-name">${escHtml(g.name)}</span><span class="side-count">${g.apps.length}</span></a>`)
+    .join('\n        ');
+
   const featuredHtml = featured
     .map((app, i) => {
       const g = catById[app.category];
@@ -337,24 +341,22 @@ function buildSite() {
   a { color: var(--brand); text-decoration: none; }
   a:hover { text-decoration: underline; }
   button { font-family: inherit; }
-  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-  /* 顶部导航 */
+  /* 顶部栏 */
   .nav {
-    position: sticky; top: 0; z-index: 20; height: 56px;
+    position: sticky; top: 0; z-index: 30; height: 56px;
     background: color-mix(in srgb, var(--bg) 84%, transparent);
     -webkit-backdrop-filter: saturate(1.4) blur(12px); backdrop-filter: saturate(1.4) blur(12px);
     border-bottom: 1px solid var(--border);
   }
-  .nav-inner { display: flex; align-items: center; gap: 18px; height: 56px; }
+  .nav-inner { display: flex; align-items: center; gap: 10px; height: 56px; }
   .brand { display: flex; align-items: center; gap: 8px; font-weight: 750; font-size: 16px; color: var(--text); letter-spacing: -.01em; }
   .brand:hover { text-decoration: none; }
   .brand-mark { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; background: var(--brand); color: #fff; font-size: 14px; }
-  .nav-links { display: flex; align-items: center; gap: 2px; margin-left: 6px; }
-  .nav-links a { color: var(--text-2); font-size: 13.5px; padding: 6px 10px; border-radius: 8px; }
-  .nav-links a:hover { color: var(--text); background: var(--surface-2); text-decoration: none; }
   .nav-right { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+  .icon-btn.menu-btn { display: none; }
   .icon-btn {
     height: 34px; min-width: 34px; padding: 0 10px; border-radius: 9px; border: 1px solid var(--border);
     background: var(--surface); color: var(--text-2); font-size: 13px; cursor: pointer;
@@ -362,13 +364,34 @@ function buildSite() {
   }
   .icon-btn:hover { border-color: var(--border-strong); color: var(--text); text-decoration: none; }
 
+  /* 左侧导航 + 主内容骨架 */
+  .shell { max-width: 1440px; margin: 0 auto; padding: 0 20px; display: grid; grid-template-columns: 224px minmax(0, 1fr); gap: 28px; align-items: start; }
+  .sidebar { position: sticky; top: 56px; height: calc(100vh - 56px); overflow-y: auto; padding: 24px 2px 28px 0; scrollbar-width: thin; }
+  .side-mobile-head { display: none; }
+  .side-group + .side-group { margin-top: 22px; }
+  .side-label { padding: 0 10px; margin: 0 0 6px; font-size: 10.5px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--brand); opacity: .9; }
+  .side-link {
+    display: flex; align-items: center; gap: 8px; padding: 7px 10px; margin: 1px 0;
+    border-left: 2px solid transparent; border-radius: 0 8px 8px 0;
+    color: var(--muted); font-size: 13px; line-height: 1.4;
+    transition: background .12s, color .12s, border-color .12s;
+  }
+  .side-link:hover { color: var(--text); border-left-color: var(--border-strong); background: color-mix(in srgb, var(--surface-2) 75%, transparent); text-decoration: none; }
+  .side-link.active { color: var(--brand); border-left-color: var(--brand); background: color-mix(in srgb, var(--brand) 8%, transparent); font-weight: 650; }
+  .side-ico { flex: none; width: 18px; text-align: center; font-size: 13.5px; line-height: 1; }
+  .side-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .side-count { margin-left: auto; font-size: 10.5px; opacity: .72; font-variant-numeric: tabular-nums; }
+  .content { min-width: 0; }
+  .scrim { display: none; }
+
   /* Hero */
   .hero {
-    position: relative; overflow: hidden; padding: 64px 0 44px; text-align: center;
+    position: relative; overflow: hidden; padding: 48px 0 38px; text-align: center;
     background:
       radial-gradient(60% 90% at 50% -10%, color-mix(in srgb, var(--brand) 16%, transparent), transparent 70%),
       radial-gradient(40% 60% at 88% 10%, color-mix(in srgb, #9333ea 10%, transparent), transparent 70%);
   }
+  .hero-in { max-width: 820px; margin: 0 auto; padding: 0 8px; }
   .hero-eyebrow {
     display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600;
     color: var(--brand); background: var(--brand-soft); border: 1px solid color-mix(in srgb, var(--brand) 22%, transparent);
@@ -456,7 +479,7 @@ function buildSite() {
     position: sticky; top: 56px; z-index: 10; background: color-mix(in srgb, var(--bg) 90%, transparent);
     -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
     border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
-    padding: 12px 0; margin: 0 -20px 18px; padding-left: 20px; padding-right: 20px;
+    padding: 12px 0; margin: 0 0 18px;
   }
   .toolbar-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .toolbar-row + .toolbar-row { margin-top: 10px; }
@@ -468,7 +491,7 @@ function buildSite() {
     background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 10px;
     padding: 8px 10px; font-size: 13.5px; font-family: inherit; cursor: pointer;
   }
-  select:focus-visible, .btn:focus-visible, .icon-btn:focus-visible, .chip:focus-visible, .brew:focus-visible, .cat-tile:focus-visible {
+  select:focus-visible, .btn:focus-visible, .icon-btn:focus-visible, .chip:focus-visible, .brew:focus-visible, .cat-tile:focus-visible, .side-link:focus-visible {
     outline: 2px solid var(--brand); outline-offset: 2px;
   }
   .toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-2); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 5px 11px; cursor: pointer; user-select: none; }
@@ -547,14 +570,35 @@ function buildSite() {
   .toast { position: fixed; bottom: 26px; left: 50%; transform: translate(-50%, 8px); background: var(--text); color: var(--bg); padding: 8px 16px; border-radius: 10px; font-size: 13px; opacity: 0; transition: opacity .2s, transform .2s; pointer-events: none; z-index: 50; }
   .toast.show { opacity: .95; transform: translate(-50%, 0); }
 
+  @media (max-width: 1023px) {
+    .shell { display: block; }
+    .icon-btn.menu-btn { display: inline-flex; }
+    body.nav-open { overflow: hidden; }
+    .sidebar {
+      position: fixed; top: 0; left: 0; bottom: 0; z-index: 45;
+      width: 280px; max-width: 84vw; height: 100vh;
+      background: var(--surface); border-right: 1px solid var(--border);
+      padding: 12px 14px 28px; box-shadow: var(--shadow-md);
+      transform: translateX(-102%); visibility: hidden; transition: transform .22s ease, visibility .22s;
+    }
+    .sidebar.open { transform: translateX(0); visibility: visible; }
+    .side-mobile-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 2px 4px 12px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+      font-size: 14px; font-weight: 700;
+    }
+    .side-close { width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2); cursor: pointer; font-size: 13px; line-height: 1; }
+    .side-label { padding: 0 8px; }
+    .side-link { padding: 8px 8px; font-size: 13.5px; }
+    .scrim { display: block; position: fixed; inset: 0; z-index: 40; background: rgba(8, 12, 20, .5); opacity: 0; pointer-events: none; transition: opacity .2s; }
+    .scrim.show { opacity: 1; pointer-events: auto; }
+  }
   @media (max-width: 860px) {
-    .nav-links a.hide-sm { display: none; }
-    .hero { padding: 44px 0 34px; }
+    .hero { padding: 38px 0 30px; }
     .contribute { grid-template-columns: 1fr; padding: 22px; }
     .toolbar { position: static; margin-bottom: 14px; }
   }
   @media (max-width: 520px) {
-    .nav-links { display: none; }
     .grid, .picks { grid-template-columns: 1fr; }
     .count { margin-left: 0; width: 100%; }
   }
@@ -567,13 +611,8 @@ function buildSite() {
 <body>
 <header class="nav">
   <div class="wrap nav-inner">
+    <button class="icon-btn menu-btn" id="menu" type="button" aria-label="打开分类导航" aria-controls="sidebar" aria-expanded="false">☰</button>
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">🍎</span>OpenApps</a>
-    <nav class="nav-links" aria-label="页面导航">
-      <a href="#picks">编辑精选</a>
-      <a href="#categories">按分类浏览</a>
-      <a href="#browse">全部应用</a>
-      <a href="#contribute" class="hide-sm">参与贡献</a>
-    </nav>
     <div class="nav-right">
       <button class="icon-btn" id="theme" type="button" aria-label="切换浅色/深色主题">🌙</button>
       <a class="icon-btn" href="https://github.com/macappbox/openapps" target="_blank" rel="noopener" aria-label="GitHub 仓库">GitHub</a>
@@ -582,8 +621,30 @@ function buildSite() {
 </header>
 
 <a id="top"></a>
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="站点导航">
+    <div class="side-mobile-head"><span>浏览分类</span><button class="side-close" id="side-close" type="button" aria-label="关闭导航">✕</button></div>
+    <nav>
+      <div class="side-group">
+        <div class="side-label">发现</div>
+        <a class="side-link" href="#picks"><span class="side-ico" aria-hidden="true">✨</span><span class="side-name">编辑精选</span><span class="side-count">${featured.length}</span></a>
+        <a class="side-link active" href="#browse" data-side-cat="all"><span class="side-ico" aria-hidden="true">🗂️</span><span class="side-name">全部应用</span><span class="side-count">${apps.length}</span></a>
+      </div>
+      <div class="side-group">
+        <div class="side-label">按分类</div>
+        ${sidebarCats}
+      </div>
+      <div class="side-group">
+        <div class="side-label">关于</div>
+        <a class="side-link" href="#contribute"><span class="side-ico" aria-hidden="true">🤝</span><span class="side-name">参与贡献</span></a>
+        <a class="side-link" href="https://github.com/macappbox/openapps" target="_blank" rel="noopener"><span class="side-ico" aria-hidden="true">⭐</span><span class="side-name">GitHub 仓库</span><span class="side-count">↗</span></a>
+      </div>
+    </nav>
+  </aside>
+
+  <div class="content">
 <section class="hero">
-  <div class="wrap">
+  <div class="hero-in">
     <span class="hero-eyebrow">仅收录开源应用 · 每日自动同步</span>
     <h1>发现好用的<br><em>开源 Mac 应用</em></h1>
     <p class="hero-lede">只收真正开源、装上就能用的 macOS 应用：窗口管理、终端、影音、AI、笔记与系统工具，按分类浏览，一键复制 Homebrew 安装命令。</p>
@@ -601,7 +662,6 @@ function buildSite() {
   </div>
 </section>
 
-<main class="wrap">
   <section class="block" id="picks">
     <div class="sec-head">
       <div>
@@ -678,7 +738,9 @@ function buildSite() {
       <li><span class="step-n">3</span><span>剩下交给自动化：PR 自动校验，每日同步 Star、许可证与最近提交。</span></li>
     </ol>
   </section>
-</main>
+  </div>
+</div>
+<div class="scrim" id="scrim"></div>
 
 <footer>
   <div class="wrap">
@@ -760,6 +822,39 @@ function buildSite() {
     state.active = sp.get('active') === '1';
   } catch (e) {}
 
+  function updateSide() {
+    document.querySelectorAll('[data-side-cat]').forEach(function (el) {
+      var on = el.getAttribute('data-side-cat') === state.cat;
+      el.classList.toggle('active', on);
+      if (on) el.setAttribute('aria-current', 'true'); else el.removeAttribute('aria-current');
+    });
+  }
+
+  /* ---------- 左侧导航（移动端抽屉） ---------- */
+  var sidebar = $('sidebar'), scrim = $('scrim'), menuBtn = $('menu');
+  function openNav(open) {
+    if (!sidebar) return;
+    sidebar.classList.toggle('open', open);
+    scrim.classList.toggle('show', open);
+    document.body.classList.toggle('nav-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+  }
+  menuBtn.addEventListener('click', function () { openNav(!sidebar.classList.contains('open')); });
+  $('side-close').addEventListener('click', function () { openNav(false); });
+  scrim.addEventListener('click', function () { openNav(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && sidebar.classList.contains('open')) openNav(false);
+  });
+  document.querySelectorAll('.sidebar a').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      if (el.hasAttribute('data-side-cat')) {
+        e.preventDefault();
+        setCat(el.getAttribute('data-side-cat'), { scroll: true });
+      }
+      openNav(false);
+    });
+  });
+
   /* ---------- 分类 chips ---------- */
   function renderChips() {
     var html = '<button class="chip' + (state.cat === 'all' ? ' active' : '') + '" type="button" data-cat="all" aria-pressed="' + (state.cat === 'all') + '">全部<span class="n">' + DATA.total + '</span></button>';
@@ -837,6 +932,7 @@ function buildSite() {
   function setCat(cat, opts) {
     state.cat = cat;
     renderChips();
+    updateSide();
     render();
     syncUrl();
     if (opts && opts.scroll) {
@@ -887,7 +983,7 @@ function buildSite() {
     state.q = ''; state.cat = 'all'; state.brew = false; state.native = false; state.active = false;
     $('q').value = ''; $('q-hero').value = '';
     $('brew-only').checked = false; $('native-only').checked = false; $('active-only').checked = false;
-    renderChips(); render(); syncUrl();
+    renderChips(); updateSide(); render(); syncUrl();
   });
   $('chips').addEventListener('click', function (e) {
     var btn = e.target.closest('.chip');
@@ -926,6 +1022,7 @@ function buildSite() {
   }
 
   renderChips();
+  updateSide();
   render();
 })();
 </script>
