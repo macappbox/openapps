@@ -255,7 +255,7 @@
 | [Petrichor](https://github.com/kushalpandya/Petrichor) | 离线音乐播放器，支持多种格式、歌词与播放列表 | `brew install --cask petrichor` | Swift | MIT | 1.8k | 2026-12-22 |
 | [gPodder](https://github.com/gpodder/gpodder) | 开源播客客户端，订阅、下载、同步 [官网](https://gpodder.github.io/) | `brew install --cask gpodder` | Python | GPL-3.0 | 1.5k | 2026-12-27 |
 | [Cog](https://github.com/losnoco/Cog) | 轻巧的无损音频播放器 [官网](https://cogx.org/) | — | C | GPL-2.0 | 1.1k | 2026-12-24 |
-| [Lyrimuse](https://github.com/Yudaotor/lyrimuse) | 逐字同步歌词应用，支持 Apple Music、Spotify、QQ 音乐、网易云 | — | Swift | GPL-3.0 | 619 | 2026-12-27 |
+| [Lyrimuse](https://github.com/Yudaotor/lyrimuse) | 逐字同步歌词应用，支持 Apple Music、Spotify、QQ 音乐、网易云 | — | Swift | GPL-3.0 | 620 | 2026-12-27 |
 
 <a id="notes"></a>
 
@@ -291,7 +291,7 @@
 | [Saga Reader](https://github.com/sopaco/saga-reader) | AI 驱动的网页与 RSS 阅读器，自动提炼要点 | — | Rust | MIT | 514 | 2026-07-11 |
 | [Edmund](https://github.com/I7T5/Edmund) | 极简原生 Markdown 编辑器，实时预览，直接编辑现有文件 | — | Swift | Apache-2.0 | 285 | 2026-12-01 |
 | [Stik](https://github.com/0xMassi/stik_app) | 快捷键速记的 Markdown 笔记应用，支持 AI 语义搜索 | — | TypeScript | MIT | 282 | 2026-12-01 |
-| [Torto](https://github.com/TortoTech/torto) | 本地优先的开源电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、CBZ 等格式，提供专注模式、高亮批注与 WebDAV 同步，可选接入 AI 翻译与排版 [官网](https://tortotech.github.io/) | — | Rust | AGPL-3.0-only | 196 | 2026-12-27 |
+| [Torto](https://github.com/TortoTech/torto) | 本地优先的开源电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、CBZ 等格式，提供专注模式、高亮批注与 WebDAV 同步，可选接入 AI 翻译与排版 [官网](https://tortotech.github.io/) | — | Rust | AGPL-3.0-only | 197 | 2026-12-27 |
 
 <a id="communication"></a>
 
@@ -490,7 +490,7 @@
 | 分类 | 12 |
 | 编辑精选 | 18 |
 | 可通过 Homebrew 安装 | 220 |
-| Star 总数 | 4,607,862 |
+| Star 总数 | 4,607,921 |
 | 原生语言（Swift / ObjC / C / C++）实现 | 188 |
 | 超过一年未提交 | 9 |
 | 元数据同步时间 | 2026-12-27 |
