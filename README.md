@@ -2,7 +2,7 @@
 
 > 收录真正开源、装在 macOS 上就能用的应用。所有数据维护在 [`data/apps.json`](data/apps.json)，本 README 与网页均由脚本生成。
 
-[![收录应用](https://img.shields.io/badge/收录-316%20个应用-2ea44f?style=flat-square)](data/apps.json)
+[![收录应用](https://img.shields.io/badge/收录-318%20个应用-2ea44f?style=flat-square)](data/apps.json)
 [![分类](https://img.shields.io/badge/分类-12-0969da?style=flat-square)](data/categories.json)
 [![Star 总数](https://img.shields.io/badge/Star%20总数-4.6M-d29922?style=flat-square)](#-统计)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
@@ -45,8 +45,8 @@
 
 ## 目录
 
-- [⚡ 效率工具](#productivity) · 44
-- [🖥️ 系统与硬件](#system) · 31
+- [⚡ 效率工具](#productivity) · 45
+- [🖥️ 系统与硬件](#system) · 32
 - [🛠️ 开发者工具](#developer) · 58
 - [🎬 影音播放与处理](#media) · 30
 - [📚 笔记与阅读](#notes) · 27
@@ -109,6 +109,7 @@
 | [Clipbara](https://github.com/mobrava/Clipbara) | 类 Paste 的剪贴板管理器，支持看板与 Quick Look 预览 | — | Swift | GPL-3.0 | 288 | 2026-12-26 |
 | [CapyBar](https://github.com/stepn1k/CapyBar) | 菜单栏图标管理工具，可隐藏刘海后的图标 | — | Swift | MIT | 243 | 2026-12-28 |
 | [Pesty](https://github.com/momenbasel/pesty) | 类 Paste 的开源剪贴板管理器，底部滑出式面板 | — | Swift | MIT | 225 | 2026-12-25 |
+| [Lectern](https://github.com/Julian-Schwabecher/lectern) | 面向学生的菜单栏课堂录音与本地转录应用，按课程自动归档讲座内容，支持重点标记、幻灯片对应、全文搜索与分章节回放，数据只留在本机 [官网](https://julian-schwabecher.github.io/lectern/) | — | Swift | MIT | 3 | 2026-12-29 |
 | [Deadline](https://github.com/shahriarpshuvo/menu-bar-deadline) | 菜单栏截止日期倒计时应用，支持多任务计时、提醒、语音播报与 iCloud 同步 [官网](https://shahriarpshuvo.github.io/menu-bar-deadline/) | — | Swift | MIT | 1 | 2026-12-23 |
 
 <a id="system"></a>
@@ -148,6 +149,7 @@
 | [CapsLockNoDelay](https://github.com/gkpln3/CapsLockNoDelay) ⏳ | 消除切换大写锁定键时的延迟，打字更快 | `brew install --cask capslocknodelay` | Swift | MIT | 1.0k | 2025-06-18 |
 | [ClearDisk](https://github.com/bysiber/cleardisk) | 可视化并清理 Xcode、node_modules 等开发者缓存 | — | Swift | MIT | 775 | 2026-09-10 |
 | [Aerial](https://github.com/AerialScreensaver/Aerial) | 把 Apple TV 航拍视频设为 macOS 动态屏保的经典开源项目 | `brew install --cask aerial` | Swift | MIT | 724 | 2026-12-23 |
+| [Fresher](https://github.com/AlexSergey/fresher) | 面向开发者的开源 macOS 磁盘清理工具，用通俗说明标出每个文件的占用与风险等级，覆盖 Xcode、Homebrew、npm、Cargo 等缓存，不联网、删除前逐项确认且可撤销 [官网](https://getfresher.app) | `brew install --cask alexsergey/tap/fresher` | Rust | MIT / Apache-2.0 | 552 | 2026-12-28 |
 | [ftop](https://github.com/Nongfsq/ftop) | 悬浮式系统监控窗口，布局随窗口大小自适应 | `brew install --cask ftop` | Swift | MIT | 471 | 2026-12-26 |
 | [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) | 用三指触控板手势实现鼠标中键点击与拖拽 | `brew install --cask middledrag` | Swift | MIT | 250 | 2026-04-22 |
 
@@ -486,14 +488,14 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 收录应用 | 316 |
+| 收录应用 | 318 |
 | 分类 | 12 |
 | 编辑精选 | 18 |
-| 可通过 Homebrew 安装 | 220 |
-| Star 总数 | 4,611,886 |
-| 原生语言（Swift / ObjC / C / C++）实现 | 188 |
+| 可通过 Homebrew 安装 | 221 |
+| Star 总数 | 4,612,441 |
+| 原生语言（Swift / ObjC / C / C++）实现 | 189 |
 | 超过一年未提交 | 9 |
-| 元数据同步时间 | 2026-12-28 |
+| 元数据同步时间 | 2026-12-29 |
 
 ## 🤝 贡献
 
@@ -520,4 +522,4 @@ npm run build      # 生成 README.md 与 site/index.html
 ---
 
 <!-- 下面是自动生成内容的结尾，请勿手工修改以下标记之外的部分 -->
-<sub>维护者 [www.macappbox.com](https://www.macappbox.com) · 数据同步于 2026-12-28 · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>
+<sub>维护者 [www.macappbox.com](https://www.macappbox.com) · 数据同步于 2026-12-29 · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>

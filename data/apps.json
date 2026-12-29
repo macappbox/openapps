@@ -3531,5 +3531,32 @@
       "拼音"
     ],
     "homepage": "https://dd1000001000.github.io/zhiyi_ime/"
+  },
+  {
+    "name": "Lectern",
+    "repo": "Julian-Schwabecher/lectern",
+    "category": "productivity",
+    "description": "面向学生的菜单栏课堂录音与本地转录应用，按课程自动归档讲座内容，支持重点标记、幻灯片对应、全文搜索与分章节回放，数据只留在本机",
+    "tags": [
+      "录音",
+      "转录",
+      "课堂",
+      "学生"
+    ],
+    "homepage": "https://julian-schwabecher.github.io/lectern/"
+  },
+  {
+    "name": "Fresher",
+    "repo": "AlexSergey/fresher",
+    "category": "system",
+    "description": "面向开发者的开源 macOS 磁盘清理工具，用通俗说明标出每个文件的占用与风险等级，覆盖 Xcode、Homebrew、npm、Cargo 等缓存，不联网、删除前逐项确认且可撤销",
+    "license": "MIT / Apache-2.0",
+    "tags": [
+      "清理",
+      "磁盘",
+      "开发者"
+    ],
+    "cask": "alexsergey/tap/fresher",
+    "homepage": "https://getfresher.app"
   }
 ]
