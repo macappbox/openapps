@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:40:18.492Z",
+  "generatedAt": "2026-12-30T02:19:06.165Z",
   "note": "此文件由 scripts/sync-meta.mjs 自动生成，请勿手工修改",
   "repos": {
     "0xmassi/stik_app": {
@@ -3756,6 +3756,18 @@
         "tag": "v0.8.8",
         "url": "https://github.com/zqqf16/SYM/releases/tag/v0.8.8",
         "publishedAt": "2022-11-12T14:31:28Z"
+      }
+    },
+    "deeix-ai/winc": {
+      "stars": 8677,
+      "license": "GPL-3.0",
+      "language": "Rust",
+      "archived": false,
+      "pushedAt": "2026-12-30T01:57:00Z",
+      "lastRelease": {
+        "tag": "v0.4.0",
+        "url": "https://github.com/DEEIX-AI/Winc/releases/tag/v0.4.0",
+        "publishedAt": "2026-12-27T16:51:45Z"
       }
     }
   }

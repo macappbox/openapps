@@ -3558,5 +3558,19 @@
     ],
     "cask": "alexsergey/tap/fresher",
     "homepage": "https://getfresher.app"
+  },
+  {
+    "name": "Winc",
+    "repo": "DEEIX-AI/Winc",
+    "category": "developer",
+    "description": "用 Rust 与自研 CPUI 界面库打造的轻量桌面代码编辑器，约 0.1 秒启动、可流畅打开 GB 级大文件，内置 LSP、Git、终端、Markdown/PDF 预览与 SSH 远程",
+    "tags": [
+      "编辑器",
+      "代码",
+      "Rust",
+      "轻量"
+    ],
+    "cask": "winc",
+    "homepage": "https://winc.si/"
   }
 ]

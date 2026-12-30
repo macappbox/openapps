@@ -2,7 +2,7 @@
 
 > 收录真正开源、装在 macOS 上就能用的应用。所有数据维护在 [`data/apps.json`](data/apps.json)，本 README 与网页均由脚本生成。
 
-[![收录应用](https://img.shields.io/badge/收录-318%20个应用-2ea44f?style=flat-square)](data/apps.json)
+[![收录应用](https://img.shields.io/badge/收录-319%20个应用-2ea44f?style=flat-square)](data/apps.json)
 [![分类](https://img.shields.io/badge/分类-12-0969da?style=flat-square)](data/categories.json)
 [![Star 总数](https://img.shields.io/badge/Star%20总数-4.6M-d29922?style=flat-square)](#-统计)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
@@ -47,7 +47,7 @@
 
 - [⚡ 效率工具](#productivity) · 45
 - [🖥️ 系统与硬件](#system) · 32
-- [🛠️ 开发者工具](#developer) · 58
+- [🛠️ 开发者工具](#developer) · 59
 - [🎬 影音播放与处理](#media) · 30
 - [📚 笔记与阅读](#notes) · 27
 - [💬 通讯与邮件](#communication) · 13
@@ -185,6 +185,7 @@
 | [Lepton](https://github.com/hackjutsu/Lepton) | 跨平台代码片段管理器，把常用命令与代码片段存入 Gist 一键调用 | `brew install --cask lepton` | JavaScript | MIT | 10k | 2026-12-18 |
 | [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) | 在 Apple Silicon 上虚拟化运行 macOS 与 ARM Linux 的图形工具 | `brew install --cask virtualbuddy` | Swift | BSD-2-Clause | 9.2k | 2026-12-23 |
 | [Xcodes](https://github.com/XcodesOrg/XcodesApp) | 一键安装并在多个 Xcode 版本之间切换 | — | Swift | MIT | 8.7k | 2026-11-24 |
+| [Winc](https://github.com/DEEIX-AI/Winc) | 用 Rust 与自研 CPUI 界面库打造的轻量桌面代码编辑器，约 0.1 秒启动、可流畅打开 GB 级大文件，内置 LSP、Git、终端、Markdown/PDF 预览与 SSH 远程 [官网](https://winc.si/) | `brew install --cask winc` | Rust | GPL-3.0 | 8.7k | 2026-12-30 |
 | [MacVim](https://github.com/macvim-dev/macvim) | Vim 的 macOS 图形版，完整支持 Vim 生态与插件 [官网](https://macvim.org) | `brew install macvim` | Vim Script | Vim | 7.9k | 2026-12-25 |
 | [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) | 原生 macOS 的 MySQL / MariaDB 数据库客户端 | `brew install --cask sequel-ace` | Objective-C | MIT | 7.6k | 2026-12-28 |
 | [DbGate](https://github.com/dbgate/dbgate) | 支持 MySQL、PostgreSQL、SQL Server、MongoDB、SQLite 的数据库管理客户端 | `brew install --cask dbgate` | JavaScript | GPL-3.0 | 7.4k | 2026-12-20 |
@@ -488,14 +489,14 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 收录应用 | 318 |
+| 收录应用 | 319 |
 | 分类 | 12 |
 | 编辑精选 | 18 |
-| 可通过 Homebrew 安装 | 221 |
-| Star 总数 | 4,616,505 |
+| 可通过 Homebrew 安装 | 222 |
+| Star 总数 | 4,625,182 |
 | 原生语言（Swift / ObjC / C / C++）实现 | 189 |
 | 超过一年未提交 | 9 |
-| 元数据同步时间 | 2026-12-29 |
+| 元数据同步时间 | 2026-12-30 |
 
 ## 🤝 贡献
 
@@ -522,4 +523,4 @@ npm run build      # 生成 README.md 与 site/index.html
 ---
 
 <!-- 下面是自动生成内容的结尾，请勿手工修改以下标记之外的部分 -->
-<sub>维护者 [www.macappbox.com](https://www.macappbox.com) · 数据同步于 2026-12-29 · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>
+<sub>维护者 [www.macappbox.com](https://www.macappbox.com) · 数据同步于 2026-12-30 · 由 [scripts/build.mjs](scripts/build.mjs) 生成</sub>
