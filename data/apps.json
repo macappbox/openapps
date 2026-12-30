@@ -3,6 +3,7 @@
     "name": "Rectangle",
     "repo": "rxhanson/Rectangle",
     "category": "productivity",
+    "subcategory": "window",
     "description": "用快捷键和屏幕边缘吸附来移动、缩放窗口，Spectacle 的现代替代品",
     "license": "MIT",
     "tags": [
@@ -17,6 +18,7 @@
     "name": "AltTab",
     "repo": "lwouis/alt-tab-macos",
     "category": "productivity",
+    "subcategory": "window",
     "description": "把 Windows 上的 Alt+Tab 窗口切换体验带到 macOS，带缩略图预览",
     "tags": [
       "窗口切换",
@@ -28,6 +30,7 @@
     "name": "AeroSpace",
     "repo": "nikitabobko/AeroSpace",
     "category": "productivity",
+    "subcategory": "window",
     "description": "面向开发者的平铺式窗口管理器，配置即代码，键盘优先",
     "tags": [
       "平铺窗口",
@@ -38,6 +41,7 @@
     "name": "Ice",
     "repo": "jordanbaird/Ice",
     "category": "productivity",
+    "subcategory": "menubar",
     "description": "强大的菜单栏管理器，可隐藏、折叠分组菜单栏图标",
     "tags": [
       "菜单栏"
@@ -49,6 +53,7 @@
     "name": "Maccy",
     "repo": "p0deje/Maccy",
     "category": "productivity",
+    "subcategory": "clipboard",
     "description": "轻量的剪贴板历史管理器，原生 Swift 实现，支持搜索",
     "tags": [
       "剪贴板"
@@ -59,6 +64,7 @@
     "name": "Espanso",
     "repo": "espanso/espanso",
     "category": "productivity",
+    "subcategory": "automation",
     "description": "跨平台的文本扩展工具，输入缩写自动展开为完整文本或脚本结果",
     "tags": [
       "文本扩展",
@@ -70,6 +76,7 @@
     "name": "SwiftBar",
     "repo": "swiftbar/SwiftBar",
     "category": "productivity",
+    "subcategory": "menubar",
     "description": "用任意脚本（Shell、Python、JS 等）自定义 macOS 菜单栏内容",
     "tags": [
       "菜单栏",
@@ -81,6 +88,7 @@
     "name": "Sol",
     "repo": "ospfranco/sol",
     "category": "productivity",
+    "subcategory": "launcher",
     "description": "macOS 上的启动器与命令面板，快速搜索应用、文件与执行命令",
     "tags": [
       "启动器",
@@ -92,6 +100,7 @@
     "name": "Stats",
     "repo": "exelban/stats",
     "category": "system",
+    "subcategory": "monitor",
     "description": "菜单栏里的 macOS 系统监控：CPU、内存、磁盘、网络、温度、风扇",
     "tags": [
       "系统监控",
@@ -104,6 +113,7 @@
     "name": "eul",
     "repo": "gao-sun/eul",
     "category": "system",
+    "subcategory": "monitor",
     "description": "界面清爽的菜单栏系统监控工具，SwiftUI 编写",
     "tags": [
       "系统监控",
@@ -115,6 +125,7 @@
     "name": "MonitorControl",
     "repo": "MonitorControl/MonitorControl",
     "category": "system",
+    "subcategory": "display",
     "description": "用键盘快捷键或 Apple 键盘调节外接显示器的亮度与音量",
     "tags": [
       "显示器",
@@ -126,6 +137,7 @@
     "name": "LinearMouse",
     "repo": "linearmouse/linearmouse",
     "category": "system",
+    "subcategory": "pointing",
     "description": "精细调节鼠标与触控板的指针速度、加速曲线和滚动方向",
     "tags": [
       "鼠标",
@@ -137,6 +149,7 @@
     "name": "Mole",
     "repo": "tw93/Mole",
     "category": "system",
+    "subcategory": "cleanup",
     "description": "开源的 Mac 清理与优化工具，提供命令行与原生应用两种形态",
     "homepage": "https://mole.fit",
     "tags": [
@@ -150,6 +163,7 @@
     "name": "OpenCore Legacy Patcher",
     "repo": "dortania/OpenCore-Legacy-Patcher",
     "category": "system",
+    "subcategory": "upgrade",
     "description": "让官方已放弃的老款 Mac 升级到新版 macOS",
     "license": "BSD-4-Clause",
     "tags": [
@@ -162,6 +176,7 @@
     "name": "iTerm2",
     "repo": "gnachman/iTerm2",
     "category": "developer",
+    "subcategory": "terminal",
     "description": "macOS 上功能最全面的终端模拟器，支持分屏、搜索、SSH 集成",
     "tags": [
       "终端"
@@ -174,6 +189,7 @@
     "name": "Ghostty",
     "repo": "ghostty-org/ghostty",
     "category": "developer",
+    "subcategory": "terminal",
     "description": "由 Zig 编写的快速、原生、跨平台终端模拟器，原生支持 macOS",
     "tags": [
       "终端",
@@ -187,6 +203,7 @@
     "name": "WezTerm",
     "repo": "wezterm/wezterm",
     "category": "developer",
+    "subcategory": "terminal",
     "description": "Rust 编写的跨平台终端与多路复用器，配置能力极强",
     "license": "MIT",
     "tags": [
@@ -199,6 +216,7 @@
     "name": "Alacritty",
     "repo": "alacritty/alacritty",
     "category": "developer",
+    "subcategory": "terminal",
     "description": "基于 OpenGL 的高性能跨平台终端模拟器",
     "tags": [
       "终端",
@@ -210,6 +228,7 @@
     "name": "kitty",
     "repo": "kovidgoyal/kitty",
     "category": "developer",
+    "subcategory": "terminal",
     "description": "基于 GPU 加速的终端模拟器，支持图片显示、连字与分屏布局",
     "tags": [
       "终端",
@@ -222,6 +241,7 @@
     "name": "Yazi",
     "repo": "sxyazi/yazi",
     "category": "developer",
+    "subcategory": "workflow",
     "description": "Rust 编写的极速终端文件管理器，异步 I/O、预览能力丰富",
     "tags": [
       "文件管理",
@@ -233,6 +253,7 @@
     "name": "CodeEdit",
     "repo": "CodeEditApp/CodeEdit",
     "category": "developer",
+    "subcategory": "editor",
     "description": "原生 macOS 代码编辑器，目标是替代臃肿的 Electron 编辑器",
     "tags": [
       "编辑器",
@@ -244,6 +265,7 @@
     "name": "Zed",
     "repo": "zed-industries/zed",
     "category": "developer",
+    "subcategory": "editor",
     "description": "Rust 编写的高性能多人协作代码编辑器，内置 AI 辅助",
     "license": "GPL-3.0 / Apache-2.0",
     "tags": [
@@ -257,6 +279,7 @@
     "name": "Pake",
     "repo": "tw93/Pake",
     "category": "developer",
+    "subcategory": "packaging",
     "description": "一条命令把任意网页打包成轻量的桌面应用，体积远小于 Electron",
     "tags": [
       "网页转应用",
@@ -268,6 +291,7 @@
     "name": "Sequel Ace",
     "repo": "Sequel-Ace/Sequel-Ace",
     "category": "developer",
+    "subcategory": "database",
     "description": "原生 macOS 的 MySQL / MariaDB 数据库客户端",
     "license": "MIT",
     "tags": [
@@ -280,6 +304,7 @@
     "name": "IINA",
     "repo": "iina/iina",
     "category": "media",
+    "subcategory": "video",
     "description": "为 macOS 打造的现代视频播放器，基于 mpv，界面原生",
     "tags": [
       "播放器",
@@ -293,6 +318,7 @@
     "name": "VLC",
     "repo": "videolan/vlc",
     "category": "media",
+    "subcategory": "video",
     "description": "老牌开源跨平台多媒体播放器，几乎支持所有格式",
     "tags": [
       "播放器",
@@ -305,6 +331,7 @@
     "name": "HandBrake",
     "repo": "HandBrake/HandBrake",
     "category": "media",
+    "subcategory": "transcode",
     "description": "图形化的视频转码工具，适合批量压缩与格式转换",
     "license": "GPL-2.0",
     "tags": [
@@ -318,6 +345,7 @@
     "name": "LosslessCut",
     "repo": "mifi/lossless-cut",
     "category": "media",
+    "subcategory": "editing",
     "description": "不重新编码即可无损剪切、合并音视频文件",
     "tags": [
       "剪辑",
@@ -329,6 +357,7 @@
     "name": "Spotube",
     "repo": "team-spotube/spotube",
     "category": "media",
+    "subcategory": "music",
     "description": "开源的 Spotify 客户端，无需账号即可播放，跨平台",
     "tags": [
       "音乐"
@@ -338,6 +367,7 @@
     "name": "Kazumi",
     "repo": "Predidit/Kazumi",
     "category": "media",
+    "subcategory": "video",
     "description": "基于自定义规则的番剧采集与在线观看应用，支持弹幕",
     "tags": [
       "动漫",
@@ -348,6 +378,7 @@
     "name": "OBS Studio",
     "repo": "obsproject/obs-studio",
     "category": "media",
+    "subcategory": "recording",
     "description": "录屏与直播推流的事实标准，支持多场景与丰富插件",
     "tags": [
       "录屏",
@@ -361,6 +392,7 @@
     "name": "Audacity",
     "repo": "audacity/audacity",
     "category": "media",
+    "subcategory": "editing",
     "description": "多轨音频编辑与录音软件，适合播客与简单剪辑",
     "license": "GPL-3.0",
     "tags": [
@@ -374,6 +406,7 @@
     "name": "QuickRecorder",
     "repo": "lihaoyun6/QuickRecorder",
     "category": "media",
+    "subcategory": "recording",
     "description": "轻量的 macOS 录屏工具，支持窗口录制、音频采集与高帧率",
     "tags": [
       "录屏"
@@ -383,6 +416,7 @@
     "name": "MarkText",
     "repo": "marktext/marktext",
     "category": "notes",
+    "subcategory": "markdown",
     "description": "简洁优雅的实时预览 Markdown 编辑器",
     "tags": [
       "Markdown",
@@ -396,6 +430,7 @@
     "name": "Joplin",
     "repo": "laurent22/joplin",
     "category": "notes",
+    "subcategory": "notes",
     "description": "端到端加密的笔记与待办应用，支持自建同步服务",
     "license": "AGPL-3.0",
     "tags": [
@@ -409,6 +444,7 @@
     "name": "Logseq",
     "repo": "logseq/logseq",
     "category": "notes",
+    "subcategory": "notes",
     "description": "面向知识管理的双链大纲笔记工具，支持本地 Markdown 文件",
     "tags": [
       "知识库",
@@ -422,6 +458,7 @@
     "name": "Zotero",
     "repo": "zotero/zotero",
     "category": "notes",
+    "subcategory": "academic",
     "description": "文献管理与引文工具，学术写作必备",
     "license": "AGPL-3.0",
     "tags": [
@@ -435,6 +472,7 @@
     "name": "calibre",
     "repo": "kovidgoyal/calibre",
     "category": "notes",
+    "subcategory": "ebook",
     "description": "电子书管理与格式转换工具，支持书库同步到设备",
     "tags": [
       "电子书",
@@ -447,6 +485,7 @@
     "name": "NetNewsWire",
     "repo": "Ranchero-Software/NetNewsWire",
     "category": "notes",
+    "subcategory": "rss",
     "description": "原生 macOS RSS 阅读器，支持 iCloud 同步",
     "tags": [
       "RSS",
@@ -459,6 +498,7 @@
     "name": "Thunderbird",
     "repo": "thunderbird/thunderbird-desktop",
     "category": "communication",
+    "subcategory": "email",
     "description": "Mozilla 出品的开源邮件客户端，支持多账户、日历与扩展",
     "license": "MPL-2.0",
     "tags": [
@@ -471,6 +511,7 @@
     "name": "Signal Desktop",
     "repo": "signalapp/Signal-Desktop",
     "category": "communication",
+    "subcategory": "im",
     "description": "端到端加密通讯应用 Signal 的桌面客户端",
     "tags": [
       "即时通讯",
@@ -483,6 +524,7 @@
     "name": "Element",
     "repo": "element-hq/element-web",
     "category": "communication",
+    "subcategory": "im",
     "description": "Matrix 去中心化通讯协议的官方客户端，桌面端与网页端共用同一仓库",
     "tags": [
       "Matrix",
@@ -495,6 +537,7 @@
     "name": "Mailspring",
     "repo": "Foundry376/Mailspring",
     "category": "communication",
+    "subcategory": "email",
     "description": "界面现代的开源邮件客户端，支持统一收件箱与邮件追踪",
     "tags": [
       "邮件"
@@ -506,6 +549,7 @@
     "name": "Cherry Studio",
     "repo": "CherryHQ/cherry-studio",
     "category": "ai",
+    "subcategory": "chat",
     "description": "支持多家大模型服务的桌面 AI 客户端，可自建知识库与智能体",
     "tags": [
       "AI 聊天",
@@ -519,6 +563,7 @@
     "name": "Jan",
     "repo": "janhq/jan",
     "category": "ai",
+    "subcategory": "chat",
     "description": "本地优先的 AI 助手，可离线运行开源大模型",
     "license": "Apache-2.0",
     "tags": [
@@ -532,6 +577,7 @@
     "name": "Ollama",
     "repo": "ollama/ollama",
     "category": "ai",
+    "subcategory": "local-model",
     "description": "一条命令在本地运行 Llama、Qwen、Gemma 等开源大模型",
     "tags": [
       "本地模型",
@@ -545,6 +591,7 @@
     "name": "AnythingLLM",
     "repo": "Mintplex-Labs/anything-llm",
     "category": "ai",
+    "subcategory": "chat",
     "description": "把私有文档接入大模型的本地知识库应用，支持多种向量库与模型",
     "tags": [
       "知识库",
@@ -557,6 +604,7 @@
     "name": "qutebrowser",
     "repo": "qutebrowser/qutebrowser",
     "category": "browser",
+    "subcategory": "general",
     "description": "键盘驱动的极简浏览器，借鉴 Vim 操作方式",
     "tags": [
       "键盘优先",
@@ -569,6 +617,7 @@
     "name": "Zen Browser",
     "repo": "zen-browser/desktop",
     "category": "browser",
+    "subcategory": "general",
     "description": "基于 Firefox 的高可定制浏览器，主打侧边栏与分屏工作流",
     "tags": [
       "Firefox",
@@ -582,6 +631,7 @@
     "name": "RustDesk",
     "repo": "rustdesk/rustdesk",
     "category": "security",
+    "subcategory": "remote",
     "description": "可自建服务器的远程桌面工具，TeamViewer 的开源替代",
     "tags": [
       "远程桌面",
@@ -594,6 +644,7 @@
     "name": "Sniffnet",
     "repo": "GyulyVGC/sniffnet",
     "category": "security",
+    "subcategory": "firewall",
     "description": "图形化的网络流量监控工具，界面直观好看",
     "tags": [
       "网络监控"
@@ -605,6 +656,7 @@
     "name": "LuLu",
     "repo": "objective-see/LuLu",
     "category": "security",
+    "subcategory": "firewall",
     "description": "macOS 开源防火墙，拦截并管理应用的外发网络连接",
     "tags": [
       "防火墙",
@@ -616,6 +668,7 @@
     "name": "BlockBlock",
     "repo": "objective-see/BlockBlock",
     "category": "security",
+    "subcategory": "malware",
     "description": "监控持久化安装位置，阻止恶意软件在后台常驻",
     "tags": [
       "安全",
@@ -627,6 +680,7 @@
     "name": "KnockKnock",
     "repo": "objective-see/KnockKnock",
     "category": "security",
+    "subcategory": "malware",
     "description": "扫描并列出开机自启动项、插件与持久化组件",
     "tags": [
       "安全",
@@ -638,6 +692,7 @@
     "name": "Cyberduck",
     "repo": "iterate-ch/cyberduck",
     "category": "security",
+    "subcategory": "file-transfer",
     "description": "支持 FTP、SFTP、S3、WebDAV 等协议的开源传输客户端",
     "tags": [
       "FTP",
@@ -650,6 +705,7 @@
     "name": "LocalSend",
     "repo": "localsend/localsend",
     "category": "utilities",
+    "subcategory": "transfer",
     "description": "局域网内跨设备互传文件与文本，不走云端、不联网",
     "tags": [
       "文件传输",
@@ -663,6 +719,7 @@
     "name": "muCommander",
     "repo": "mucommander/mucommander",
     "category": "utilities",
+    "subcategory": "file-manager",
     "description": "双窗格跨平台文件管理器，支持压缩包、FTP 与多种协议",
     "license": "GPL-3.0",
     "tags": [
@@ -675,6 +732,7 @@
     "name": "Kap",
     "repo": "wulkano/kap",
     "category": "utilities",
+    "subcategory": "screenshot",
     "description": "开源的屏幕录制工具，擅长导出 GIF 与多种视频格式",
     "tags": [
       "录屏",
@@ -686,6 +744,7 @@
     "name": "ImageOptim",
     "repo": "ImageOptim/ImageOptim",
     "category": "design",
+    "subcategory": "compress",
     "description": "无损压缩 PNG、JPEG、GIF 图片，并可清理元数据",
     "tags": [
       "图片压缩"
@@ -697,6 +756,7 @@
     "name": "Blender",
     "repo": "blender/blender",
     "category": "design",
+    "subcategory": "modeling",
     "description": "开源的三维建模、动画与渲染套件，macOS 上有原生版本",
     "license": "GPL-3.0",
     "tags": [
@@ -710,6 +770,7 @@
     "name": "Krita",
     "repo": "KDE/krita",
     "category": "design",
+    "subcategory": "painting",
     "description": "面向插画与概念设计的开源数字绘画软件",
     "tags": [
       "绘画",
@@ -722,6 +783,7 @@
     "name": "Scroll Reverser",
     "repo": "pilotmoon/Scroll-Reverser",
     "category": "system",
+    "subcategory": "pointing",
     "description": "按设备分别设置滚动方向，让鼠标滚轮与触控板互不干扰",
     "tags": [
       "鼠标",
@@ -733,6 +795,7 @@
     "name": "CC-Switch",
     "repo": "farion1231/cc-switch",
     "category": "developer",
+    "subcategory": "ai-coding",
     "description": "管理和切换 Claude Code、Codex、OpenCode 等 AI 编程助手的配置与账号",
     "tags": [
       "AI 编程",
@@ -744,6 +807,7 @@
     "name": "Tabby",
     "repo": "Eugeny/tabby",
     "category": "developer",
+    "subcategory": "terminal",
     "description": "跨平台终端，内置 SSH 连接、标签分屏与高度自定义",
     "tags": [
       "终端",
@@ -756,6 +820,7 @@
     "name": "draw.io Desktop",
     "repo": "jgraph/drawio-desktop",
     "category": "design",
+    "subcategory": "diagram",
     "description": "流程图、架构图与白板工具的桌面版，文件可离线保存",
     "tags": [
       "流程图",
@@ -769,6 +834,7 @@
     "name": "Upscayl",
     "repo": "upscayl/upscayl",
     "category": "design",
+    "subcategory": "image-tools",
     "description": "用 AI 模型离线放大图片，修复模糊与噪点",
     "tags": [
       "AI 放大",
@@ -781,6 +847,7 @@
     "name": "Folo",
     "repo": "RSSNext/Folo",
     "category": "notes",
+    "subcategory": "rss",
     "description": "新一代信息浏览器，聚合 RSS 订阅并提供 AI 摘要",
     "tags": [
       "RSS",
@@ -793,6 +860,7 @@
     "name": "Another Redis Desktop Manager",
     "repo": "qishibo/AnotherRedisDesktopManager",
     "category": "developer",
+    "subcategory": "database",
     "description": "更快更稳的 Redis 图形客户端，支持集群与多种数据结构",
     "tags": [
       "Redis",
@@ -804,6 +872,7 @@
     "name": "Flameshot",
     "repo": "flameshot-org/flameshot",
     "category": "design",
+    "subcategory": "capture",
     "description": "功能强大的截图工具，支持标注、模糊与自定义快捷键",
     "tags": [
       "截图",
@@ -816,6 +885,7 @@
     "name": "PicGo",
     "repo": "Molunerfinn/PicGo",
     "category": "design",
+    "subcategory": "image-host",
     "description": "图床上传工具，拖拽或粘贴即可上传图片并复制链接",
     "tags": [
       "图床",
@@ -828,6 +898,7 @@
     "name": "Readest",
     "repo": "readest/readest",
     "category": "notes",
+    "subcategory": "ebook",
     "description": "现代电子书阅读器，支持 EPUB、PDF、笔记与多端同步",
     "tags": [
       "电子书",
@@ -840,6 +911,7 @@
     "name": "Buzz",
     "repo": "chidiwilliams/buzz",
     "category": "utilities",
+    "subcategory": "voice",
     "description": "离线语音转文字与翻译工具，基于 Whisper 模型",
     "tags": [
       "语音转文字",
@@ -852,6 +924,7 @@
     "name": "Wave",
     "repo": "wavetermdev/waveterm",
     "category": "developer",
+    "subcategory": "terminal",
     "description": "开源终端，内置文件预览、网页浏览与 AI 助手",
     "tags": [
       "终端",
@@ -864,6 +937,7 @@
     "name": "Moonlight",
     "repo": "moonlight-stream/moonlight-qt",
     "category": "security",
+    "subcategory": "remote",
     "description": "串流播放 NVIDIA GameStream 主机画面的客户端",
     "tags": [
       "串流",
@@ -876,6 +950,7 @@
     "name": "Background Music",
     "repo": "kyleneideck/BackgroundMusic",
     "category": "system",
+    "subcategory": "audio",
     "description": "自动暂停音乐、单独调节每个应用的音量并录制系统音频",
     "tags": [
       "音频",
@@ -887,6 +962,7 @@
     "name": "Easydict",
     "repo": "tisfeng/Easydict",
     "category": "utilities",
+    "subcategory": "translate",
     "description": "简洁的词典与翻译工具，支持划词、截图 OCR 与多家翻译源",
     "tags": [
       "翻译",
@@ -899,6 +975,7 @@
     "name": "KeyCastr",
     "repo": "keycastr/keycastr",
     "category": "utilities",
+    "subcategory": "keys",
     "description": "屏幕按键显示工具，录屏或演示时展示键盘操作",
     "tags": [
       "演示",
@@ -910,6 +987,7 @@
     "name": "SketchyBar",
     "repo": "FelixKratz/SketchyBar",
     "category": "productivity",
+    "subcategory": "menubar",
     "description": "高度可定制的 macOS 状态栏替代品，用脚本绘制内容",
     "tags": [
       "状态栏",
@@ -921,6 +999,7 @@
     "name": "escrcpy",
     "repo": "viarotel-org/escrcpy",
     "category": "utilities",
+    "subcategory": "android",
     "description": "图形化的 scrcpy，在 Mac 上显示并控制安卓设备",
     "tags": [
       "安卓",
@@ -932,6 +1011,7 @@
     "name": "PlayCover",
     "repo": "PlayCover/PlayCover",
     "category": "games",
+    "subcategory": "emulator",
     "description": "在 Apple Silicon Mac 上运行 iOS 应用与游戏，支持键鼠和手柄",
     "tags": [
       "iOS 游戏",
@@ -944,6 +1024,7 @@
     "name": "Loop",
     "repo": "mrkai77/Loop",
     "category": "productivity",
+    "subcategory": "window",
     "description": "手势驱动的窗口管理工具，拖拽即可吸附布局",
     "tags": [
       "窗口管理",
@@ -955,6 +1036,7 @@
     "name": "FineTune",
     "repo": "ronitsingh10/FineTune",
     "category": "system",
+    "subcategory": "audio",
     "description": "菜单栏里的分应用音量控制，支持多设备输出与均衡器",
     "tags": [
       "音频",
@@ -966,6 +1048,7 @@
     "name": "VirtualBuddy",
     "repo": "insidegui/VirtualBuddy",
     "category": "developer",
+    "subcategory": "virt",
     "description": "在 Apple Silicon 上虚拟化运行 macOS 与 ARM Linux 的图形工具",
     "tags": [
       "虚拟机",
@@ -977,6 +1060,7 @@
     "name": "OpenScreen",
     "repo": "getopenscreen/openscreen",
     "category": "media",
+    "subcategory": "recording",
     "description": "制作产品演示视频的录屏工具，GPU 加速、无水印",
     "tags": [
       "录屏",
@@ -989,6 +1073,7 @@
     "name": "WWDC",
     "repo": "insidegui/WWDC",
     "category": "media",
+    "subcategory": "video",
     "description": "非官方的 WWDC 应用，可观看与下载历年开发者大会视频",
     "tags": [
       "WWDC",
@@ -1000,6 +1085,7 @@
     "name": "PureMac",
     "repo": "momenbasel/PureMac",
     "category": "system",
+    "subcategory": "cleanup",
     "description": "无遥测的开源 Mac 清理工具，清理系统与用户缓存",
     "tags": [
       "清理",
@@ -1011,6 +1097,7 @@
     "name": "MacVim",
     "repo": "macvim-dev/macvim",
     "category": "developer",
+    "subcategory": "editor",
     "description": "Vim 的 macOS 图形版，完整支持 Vim 生态与插件",
     "tags": [
       "编辑器",
@@ -1023,6 +1110,7 @@
     "name": "Dayflow",
     "repo": "JerryZLiu/Dayflow",
     "category": "productivity",
+    "subcategory": "timetrack",
     "description": "自动记录屏幕活动并生成时间线，帮你回顾一天的工作",
     "tags": [
       "时间追踪",
@@ -1034,6 +1122,7 @@
     "name": "TurboFieldfare",
     "repo": "drumih/turbo-fieldfare",
     "category": "ai",
+    "subcategory": "chat",
     "description": "在 Mac 上本地运行 Gemma 大模型的原生聊天应用，数据不出本机",
     "tags": [
       "本地模型",
@@ -1044,6 +1133,7 @@
     "name": "Caprine",
     "repo": "sindresorhus/caprine",
     "category": "communication",
+    "subcategory": "im",
     "description": "注重隐私的第三方 Facebook Messenger 桌面客户端",
     "tags": [
       "即时通讯",
@@ -1056,6 +1146,7 @@
     "name": "KeepingYouAwake",
     "repo": "newmarcel/KeepingYouAwake",
     "category": "utilities",
+    "subcategory": "sys-tools",
     "description": "菜单栏小工具，防止 Mac 自动休眠",
     "tags": [
       "防休眠",
@@ -1067,6 +1158,7 @@
     "name": "Frpc-Desktop",
     "repo": "luckjiawei/frpc-desktop",
     "category": "security",
+    "subcategory": "remote",
     "description": "FRP 内网穿透的桌面客户端，可视化配置",
     "tags": [
       "内网穿透",
@@ -1077,6 +1169,7 @@
     "name": "NearDrop",
     "repo": "grishka/NearDrop",
     "category": "utilities",
+    "subcategory": "transfer",
     "description": "在 Mac 上接收安卓设备的 Nearby Share / 快速分享文件",
     "tags": [
       "文件传输",
@@ -1087,6 +1180,7 @@
     "name": "OnlySwitch",
     "repo": "jacklandrin/OnlySwitch",
     "category": "productivity",
+    "subcategory": "menubar",
     "description": "全能菜单栏开关合集：隐藏刘海、深色模式、AirPods 等一键切换",
     "tags": [
       "菜单栏",
@@ -1098,6 +1192,7 @@
     "name": "Atoll",
     "repo": "Ebullioscopic/Atoll",
     "category": "productivity",
+    "subcategory": "menubar",
     "description": "把 MacBook 刘海变成灵动岛，显示媒体控制与实时活动",
     "tags": [
       "灵动岛",
@@ -1109,6 +1204,7 @@
     "name": "LyricsX",
     "repo": "ddddxxx/LyricsX",
     "category": "media",
+    "subcategory": "lyrics",
     "description": "为 Apple Music、Spotify 匹配并显示滚动歌词的菜单栏应用",
     "tags": [
       "歌词",
@@ -1120,6 +1216,7 @@
     "name": "CompressO",
     "repo": "codeforreal1/compressO",
     "category": "media",
+    "subcategory": "transcode",
     "description": "把视频、图片、音频压缩到更小体积的开源工具",
     "tags": [
       "压缩",
@@ -1130,6 +1227,7 @@
     "name": "Latest",
     "repo": "mangerlahn/Latest",
     "category": "utilities",
+    "subcategory": "sys-tools",
     "description": "检查已安装应用是否有新版本并提示更新",
     "tags": [
       "更新",
@@ -1141,6 +1239,7 @@
     "name": "Lap",
     "repo": "julyx10/lap",
     "category": "design",
+    "subcategory": "photo",
     "description": "离线优先的照片管理器，适合整理本地大型图库",
     "tags": [
       "照片",
@@ -1152,6 +1251,7 @@
     "name": "macshot",
     "repo": "sw33tLie/macshot",
     "category": "design",
+    "subcategory": "capture",
     "description": "原生截图与录屏工具，支持标注、长截图、OCR 与 GIF",
     "tags": [
       "截图",
@@ -1163,6 +1263,7 @@
     "name": "Syntax Highlight",
     "repo": "sbarex/SourceCodeSyntaxHighlight",
     "category": "utilities",
+    "subcategory": "quicklook",
     "description": "Quick Look 扩展，预览源代码时高亮语法",
     "tags": [
       "Quick Look",
@@ -1174,6 +1275,7 @@
     "name": "TinyPNG4Mac",
     "repo": "kyleduo/TinyPNG4Mac",
     "category": "design",
+    "subcategory": "compress",
     "description": "TinyPNG 的原生 Mac 客户端，批量压缩图片",
     "tags": [
       "图片压缩"
@@ -1184,6 +1286,7 @@
     "name": "JankyBorders",
     "repo": "FelixKratz/JankyBorders",
     "category": "productivity",
+    "subcategory": "window",
     "description": "轻量的窗口边框高亮工具，清晰显示当前焦点窗口",
     "tags": [
       "窗口",
@@ -1194,6 +1297,7 @@
     "name": "QLMarkdown",
     "repo": "sbarex/QLMarkdown",
     "category": "utilities",
+    "subcategory": "quicklook",
     "description": "Quick Look 扩展，用空格键预览 Markdown 文件",
     "tags": [
       "Quick Look",
@@ -1205,6 +1309,7 @@
     "name": "uPic",
     "repo": "gee1k/uPic",
     "category": "design",
+    "subcategory": "image-host",
     "description": "原生图床客户端，把图片上传到自己的对象存储或图床",
     "tags": [
       "图床",
@@ -1215,6 +1320,7 @@
     "name": "TomatoBar",
     "repo": "ivoronin/TomatoBar",
     "category": "productivity",
+    "subcategory": "focus",
     "description": "菜单栏里的番茄钟计时器",
     "tags": [
       "番茄钟",
@@ -1226,6 +1332,7 @@
     "name": "macUSB",
     "repo": "Kruszoneq/macUSB",
     "category": "utilities",
+    "subcategory": "boot",
     "description": "一键制作 macOS 启动安装盘",
     "tags": [
       "启动盘",
@@ -1237,6 +1344,7 @@
     "name": "LaunchNext",
     "repo": "RoversX/LaunchNext",
     "category": "productivity",
+    "subcategory": "launcher",
     "description": "在新系统上找回经典 Launchpad 启动台体验，高度可定制",
     "tags": [
       "启动台",
@@ -1247,6 +1355,7 @@
     "name": "SuperCmd",
     "repo": "SuperCmdLabs/SuperCmd",
     "category": "productivity",
+    "subcategory": "launcher",
     "description": "开源启动器，兼容 Raycast 扩展，支持语音与文本工作流",
     "tags": [
       "启动器",
@@ -1257,6 +1366,7 @@
     "name": "Pagekin",
     "repo": "EthanYoQ/Pagekin",
     "category": "notes",
+    "subcategory": "academic",
     "description": "免费的 AI 小说写作工具，适合长篇与网文创作",
     "tags": [
       "写作",
@@ -1267,6 +1377,7 @@
     "name": "SpotMenu",
     "repo": "kmikiy/SpotMenu",
     "category": "media",
+    "subcategory": "lyrics",
     "description": "在菜单栏控制 Spotify 与 Apple Music 播放",
     "tags": [
       "音乐",
@@ -1278,6 +1389,7 @@
     "name": "Kaset",
     "repo": "sozercan/kaset",
     "category": "media",
+    "subcategory": "music",
     "description": "原生的 YouTube Music 客户端",
     "tags": [
       "音乐",
@@ -1288,6 +1400,7 @@
     "name": "Flycut",
     "repo": "TermiT/Flycut",
     "category": "productivity",
+    "subcategory": "clipboard",
     "description": "面向开发者的剪贴板历史工具，搜索并粘贴历史内容",
     "tags": [
       "剪贴板"
@@ -1298,6 +1411,7 @@
     "name": "SquirrelDisk",
     "repo": "adileo/squirreldisk",
     "category": "system",
+    "subcategory": "storage",
     "description": "磁盘占用分析工具，用旭日图和矩形树图展示空间去向",
     "tags": [
       "磁盘",
@@ -1308,6 +1422,7 @@
     "name": "Muxy",
     "repo": "muxy-app/muxy",
     "category": "developer",
+    "subcategory": "ai-coding",
     "description": "管理 AI 编程会话的图形终端，支持分屏与 Git 集成",
     "tags": [
       "终端",
@@ -1318,6 +1433,7 @@
     "name": "AppPorts",
     "repo": "wzh4869/AppPorts",
     "category": "system",
+    "subcategory": "storage",
     "description": "把应用迁移到外接存储并保持启动链接，释放本地磁盘",
     "tags": [
       "磁盘",
@@ -1328,6 +1444,7 @@
     "name": "Ora",
     "repo": "the-ora/browser",
     "category": "browser",
+    "subcategory": "general",
     "description": "开源浏览器，带工作区、标签管理与垂直侧边栏",
     "tags": [
       "浏览器",
@@ -1338,6 +1455,7 @@
     "name": "Equinox",
     "repo": "rlxone/Equinox",
     "category": "design",
+    "subcategory": "wallpaper",
     "description": "制作 macOS 动态壁纸，让壁纸随时间变化",
     "tags": [
       "壁纸",
@@ -1349,6 +1467,7 @@
     "name": "Purge",
     "repo": "jithin-sabu/purge-app",
     "category": "system",
+    "subcategory": "cleanup",
     "description": "开源缓存清理工具，把文件移到废纸篓而不是直接删除",
     "tags": [
       "清理",
@@ -1360,6 +1479,7 @@
     "name": "Petrichor",
     "repo": "kushalpandya/Petrichor",
     "category": "media",
+    "subcategory": "music",
     "description": "离线音乐播放器，支持多种格式、歌词与播放列表",
     "tags": [
       "音乐",
@@ -1371,6 +1491,7 @@
     "name": "Table Habit",
     "repo": "FriesI23/mhabit",
     "category": "utilities",
+    "subcategory": "life",
     "description": "习惯打卡应用，支持成长图表与离线同步",
     "tags": [
       "习惯",
@@ -1381,6 +1502,7 @@
     "name": "ElectronMail",
     "repo": "vladimiry/ElectronMail",
     "category": "communication",
+    "subcategory": "email",
     "description": "ProtonMail 的第三方桌面客户端",
     "tags": [
       "邮件",
@@ -1392,6 +1514,7 @@
     "name": "HapticKey",
     "repo": "niw/HapticKey",
     "category": "system",
+    "subcategory": "keyboard",
     "description": "敲击 Touch Bar 时提供触觉反馈",
     "tags": [
       "Touch Bar",
@@ -1403,6 +1526,7 @@
     "name": "Capso",
     "repo": "lzhgus/Capso",
     "category": "design",
+    "subcategory": "capture",
     "description": "开源截图与录屏工具，支持标注、OCR 与摄像头叠加",
     "tags": [
       "截图",
@@ -1414,6 +1538,7 @@
     "name": "tty7",
     "repo": "l0ng-ai/tty7",
     "category": "developer",
+    "subcategory": "terminal",
     "description": "GPU 渲染的常驻终端，会话在退出应用后依然存活",
     "tags": [
       "终端",
@@ -1424,6 +1549,7 @@
     "name": "Bdash",
     "repo": "bdash-app/bdash",
     "category": "developer",
+    "subcategory": "database",
     "description": "轻量 SQL 客户端，支持 MySQL、PostgreSQL 与 BigQuery",
     "tags": [
       "SQL",
@@ -1435,6 +1561,7 @@
     "name": "FlowVision",
     "repo": "netdcy/FlowVision",
     "category": "design",
+    "subcategory": "image-tools",
     "description": "瀑布流式图片浏览器，浏览大量图片更沉浸",
     "tags": [
       "图片",
@@ -1446,6 +1573,7 @@
     "name": "FluxMarkdown",
     "repo": "xykong/flux-markdown",
     "category": "utilities",
+    "subcategory": "quicklook",
     "description": "Quick Look 扩展，支持 Mermaid、KaTeX、GFM 的 Markdown 预览",
     "tags": [
       "Quick Look",
@@ -1456,6 +1584,7 @@
     "name": "Whisky",
     "repo": "frankea/Whisky",
     "category": "games",
+    "subcategory": "emulator",
     "description": "在 macOS 上运行 Windows 应用与游戏的 Wine 图形前端",
     "tags": [
       "Windows 游戏",
@@ -1467,6 +1596,7 @@
     "name": "RClick",
     "repo": "wflixu/RClick",
     "category": "productivity",
+    "subcategory": "automation",
     "description": "为 Finder 右键菜单添加常用功能",
     "tags": [
       "Finder",
@@ -1477,6 +1607,7 @@
     "name": "Cocoa-Way",
     "repo": "J-x-Z/cocoa-way",
     "category": "developer",
+    "subcategory": "virt",
     "description": "用原生 Metal 的 Wayland 合成器在 macOS 上运行 Linux 图形应用",
     "tags": [
       "Linux",
@@ -1487,6 +1618,7 @@
     "name": "Eleven",
     "repo": "Zfinix/eleven",
     "category": "developer",
+    "subcategory": "reverse",
     "description": "面向逆向工程的图形工具，可让 AI 智能体读取与修改二进制",
     "tags": [
       "逆向",
@@ -1497,6 +1629,7 @@
     "name": "CapsLockNoDelay",
     "repo": "gkpln3/CapsLockNoDelay",
     "category": "system",
+    "subcategory": "keyboard",
     "description": "消除切换大写锁定键时的延迟，打字更快",
     "tags": [
       "键盘",
@@ -1508,6 +1641,7 @@
     "name": "MoePeek",
     "repo": "cosZone/MoePeek",
     "category": "utilities",
+    "subcategory": "translate",
     "description": "轻量的划词翻译工具，支持 OCR、剪贴板与手动输入",
     "tags": [
       "翻译",
@@ -1518,6 +1652,7 @@
     "name": "Pasteboard Viewer",
     "repo": "sindresorhus/Pasteboard-Viewer",
     "category": "developer",
+    "subcategory": "debugging",
     "description": "查看系统剪贴板各层内容的调试工具",
     "tags": [
       "剪贴板",
@@ -1528,6 +1663,7 @@
     "name": "Harbor",
     "repo": "thsnkhn/harbor",
     "category": "utilities",
+    "subcategory": "download",
     "description": "原生下载管理器，支持直链、磁力与 BT 种子",
     "tags": [
       "下载",
@@ -1538,6 +1674,7 @@
     "name": "ClearDisk",
     "repo": "bysiber/cleardisk",
     "category": "system",
+    "subcategory": "cleanup",
     "description": "可视化并清理 Xcode、node_modules 等开发者缓存",
     "tags": [
       "清理",
@@ -1548,6 +1685,7 @@
     "name": "OpenTypeless",
     "repo": "tover0314-w/opentypeless",
     "category": "utilities",
+    "subcategory": "voice",
     "description": "开源 AI 语音输入，按下快捷键说话即可在任何应用里输入文字",
     "tags": [
       "语音输入",
@@ -1558,6 +1696,7 @@
     "name": "Pulse",
     "repo": "qunqin24/Pulse",
     "category": "ai",
+    "subcategory": "quota",
     "description": "实时查看 Claude Code、Codex、Cursor 等 AI 编程工具的剩余额度",
     "tags": [
       "AI 编程",
@@ -1568,6 +1707,7 @@
     "name": "redis-pro",
     "repo": "cmushroom/redis-pro",
     "category": "developer",
+    "subcategory": "database",
     "description": "SwiftUI 编写的 Redis 桌面管理工具，支持深色模式",
     "tags": [
       "Redis",
@@ -1579,6 +1719,7 @@
     "name": "mu",
     "repo": "qybaihe/mu",
     "category": "ai",
+    "subcategory": "ai-assist",
     "description": "开源编程智能体，提供命令行与桌面端，由小模型裁决决策",
     "tags": [
       "AI 编程",
@@ -1589,6 +1730,7 @@
     "name": "Papr",
     "repo": "l0ng-ai/papr",
     "category": "notes",
+    "subcategory": "rss",
     "description": "原生 RSS 阅读器，排版可调、键盘优先",
     "tags": [
       "RSS",
@@ -1599,6 +1741,7 @@
     "name": "Runner",
     "repo": "yicheng47/runner",
     "category": "developer",
+    "subcategory": "ai-coding",
     "description": "让 Claude Code、Codex 等命令行智能体在同一任务上协作的工作台",
     "tags": [
       "AI 编程",
@@ -1609,6 +1752,7 @@
     "name": "SYM",
     "repo": "zqqf16/SYM",
     "category": "developer",
+    "subcategory": "debugging",
     "description": "图形化的 iOS 崩溃日志符号化工具",
     "tags": [
       "崩溃日志",
@@ -1619,6 +1763,7 @@
     "name": "swiftGuard",
     "repo": "Lennolium/swiftGuard",
     "category": "security",
+    "subcategory": "malware",
     "description": "监控 USB、蓝牙等外设接入，防止未授权访问的托盘工具",
     "tags": [
       "安全",
@@ -1629,6 +1774,7 @@
     "name": "Lyrimuse",
     "repo": "Yudaotor/lyrimuse",
     "category": "media",
+    "subcategory": "lyrics",
     "description": "逐字同步歌词应用，支持 Apple Music、Spotify、QQ 音乐、网易云",
     "tags": [
       "歌词",
@@ -1639,6 +1785,7 @@
     "name": "Saga Reader",
     "repo": "sopaco/saga-reader",
     "category": "notes",
+    "subcategory": "rss",
     "description": "AI 驱动的网页与 RSS 阅读器，自动提炼要点",
     "tags": [
       "RSS",
@@ -1649,6 +1796,7 @@
     "name": "SwiftMTP",
     "repo": "Neighbor-Z/SwiftMTP",
     "category": "utilities",
+    "subcategory": "transfer",
     "description": "开源的 MTP 设备管理工具，在 Mac 与安卓之间传文件",
     "tags": [
       "安卓",
@@ -1659,6 +1807,7 @@
     "name": "ftop",
     "repo": "Nongfsq/ftop",
     "category": "system",
+    "subcategory": "monitor",
     "description": "悬浮式系统监控窗口，布局随窗口大小自适应",
     "tags": [
       "系统监控",
@@ -1670,6 +1819,7 @@
     "name": "Peninsula",
     "repo": "celve/Peninsula",
     "category": "productivity",
+    "subcategory": "menubar",
     "description": "把刘海变成动态信息区，聚焦窗口切换、通知与文件拖放",
     "tags": [
       "灵动岛",
@@ -1681,6 +1831,7 @@
     "name": "GoogleDriveSync",
     "repo": "saihgupr/GoogleDriveSync",
     "category": "utilities",
+    "subcategory": "sync",
     "description": "菜单栏里的 Google Drive 同步工具",
     "tags": [
       "同步",
@@ -1691,6 +1842,7 @@
     "name": "Deadbolt",
     "repo": "alichtman/deadbolt",
     "category": "security",
+    "subcategory": "encryption",
     "description": "开源文件加密工具",
     "tags": [
       "加密",
@@ -1702,6 +1854,7 @@
     "name": "Usage4Claude",
     "repo": "f-is-h/Usage4Claude",
     "category": "ai",
+    "subcategory": "quota",
     "description": "实时监控 Claude 各时间窗口与套餐的用量额度",
     "tags": [
       "Claude",
@@ -1712,6 +1865,7 @@
     "name": "Mocker",
     "repo": "us/mocker",
     "category": "developer",
+    "subcategory": "virt",
     "description": "基于 Apple 容器化框架的容器管理工具",
     "tags": [
       "容器",
@@ -1722,6 +1876,7 @@
     "name": "Calyx",
     "repo": "yuuichieguchi/Calyx",
     "category": "developer",
+    "subcategory": "ai-coding",
     "description": "并行运行与看管多个编程智能体的原生终端",
     "tags": [
       "终端",
@@ -1733,6 +1888,7 @@
     "name": "CodexIsland",
     "repo": "ericjypark/codex-island",
     "category": "productivity",
+    "subcategory": "menubar",
     "description": "把刘海变成 Claude Code / Codex 的实时活动岛",
     "tags": [
       "灵动岛",
@@ -1743,6 +1899,7 @@
     "name": "TouchBridge",
     "repo": "HMAKT99/UnTouchID",
     "category": "security",
+    "subcategory": "auth",
     "description": "用手机指纹代替 Touch ID 完成认证",
     "tags": [
       "认证",
@@ -1753,6 +1910,7 @@
     "name": "DNS Easy Switcher",
     "repo": "glinford/dns-easy-switcher",
     "category": "utilities",
+    "subcategory": "sys-tools",
     "description": "菜单栏里快速切换 DNS 服务商或自定义解析",
     "tags": [
       "DNS",
@@ -1763,6 +1921,7 @@
     "name": "Changes",
     "repo": "maoyama/Changes",
     "category": "developer",
+    "subcategory": "git",
     "description": "图形化 Git 客户端，用清晰界面与 AI 辅助替代命令行",
     "tags": [
       "Git",
@@ -1774,6 +1933,7 @@
     "name": "Configs",
     "repo": "iHongRen/configEditor",
     "category": "developer",
+    "subcategory": "workflow",
     "description": "配置文件管理工具，快速查看、编辑与管理各类配置",
     "tags": [
       "配置",
@@ -1784,6 +1944,7 @@
     "name": "Claudoscope",
     "repo": "cordwainersmith/Claudoscope",
     "category": "ai",
+    "subcategory": "ai-assist",
     "description": "浏览与分析 Claude Code 会话记录的工具",
     "tags": [
       "Claude",
@@ -1795,6 +1956,7 @@
     "name": "Edmund",
     "repo": "I7T5/Edmund",
     "category": "notes",
+    "subcategory": "markdown",
     "description": "极简原生 Markdown 编辑器，实时预览，直接编辑现有文件",
     "tags": [
       "Markdown",
@@ -1805,6 +1967,7 @@
     "name": "Stik",
     "repo": "0xMassi/stik_app",
     "category": "notes",
+    "subcategory": "notes",
     "description": "快捷键速记的 Markdown 笔记应用，支持 AI 语义搜索",
     "tags": [
       "笔记",
@@ -1815,6 +1978,7 @@
     "name": "Clipbara",
     "repo": "mobrava/Clipbara",
     "category": "productivity",
+    "subcategory": "clipboard",
     "description": "类 Paste 的剪贴板管理器，支持看板与 Quick Look 预览",
     "tags": [
       "剪贴板"
@@ -1824,6 +1988,7 @@
     "name": "SSH Keys Manager",
     "repo": "Stmol/ssh-keys-manager-macos-app",
     "category": "developer",
+    "subcategory": "git",
     "description": "管理本机 SSH 密钥与 Git 身份的原生应用",
     "tags": [
       "SSH",
@@ -1834,6 +1999,7 @@
     "name": "MaCursor",
     "repo": "writronic/MaCursor",
     "category": "utilities",
+    "subcategory": "desktop",
     "description": "为 macOS 换自定义鼠标指针主题",
     "tags": [
       "指针",
@@ -1844,6 +2010,7 @@
     "name": "MiddleDrag",
     "repo": "NullPointerDepressiveDisorder/MiddleDrag",
     "category": "system",
+    "subcategory": "pointing",
     "description": "用三指触控板手势实现鼠标中键点击与拖拽",
     "tags": [
       "触控板",
@@ -1855,6 +2022,7 @@
     "name": "Medio",
     "repo": "nuance-dev/medio",
     "category": "developer",
+    "subcategory": "workflow",
     "description": "轻量的文本对比工具，实时高亮差异",
     "tags": [
       "对比",
@@ -1865,6 +2033,7 @@
     "name": "Switzy",
     "repo": "yefga/Switzy",
     "category": "developer",
+    "subcategory": "git",
     "description": "切换 Git 身份并管理 SSH 密钥的工具",
     "tags": [
       "Git",
@@ -1875,6 +2044,7 @@
     "name": "CapyBar",
     "repo": "stepn1k/CapyBar",
     "category": "productivity",
+    "subcategory": "menubar",
     "description": "菜单栏图标管理工具，可隐藏刘海后的图标",
     "tags": [
       "菜单栏"
@@ -1884,6 +2054,7 @@
     "name": "Pesty",
     "repo": "momenbasel/pesty",
     "category": "productivity",
+    "subcategory": "clipboard",
     "description": "类 Paste 的开源剪贴板管理器，底部滑出式面板",
     "tags": [
       "剪贴板"
@@ -1893,6 +2064,7 @@
     "name": "Device Hub Pro",
     "repo": "gitemre/device-hub-pro",
     "category": "developer",
+    "subcategory": "mobile",
     "description": "镜像、控制与测试安卓模拟器、手机和 iOS 模拟器",
     "tags": [
       "投屏",
@@ -1903,6 +2075,7 @@
     "name": "Port Killer",
     "repo": "productdevbook/port-killer",
     "category": "developer",
+    "subcategory": "debugging",
     "description": "跨平台的端口管理工具，快速查看并结束占用端口的进程",
     "tags": [
       "端口",
@@ -1914,6 +2087,7 @@
     "name": "Keyboard Cowboy",
     "repo": "zenangst/keyboardcowboy",
     "category": "productivity",
+    "subcategory": "automation",
     "description": "键盘快捷键自动化工具，把重复操作绑定成快捷键",
     "license": "MIT",
     "tags": [
@@ -1926,6 +2100,7 @@
     "name": "bitchat",
     "repo": "permissionlesstech/bitchat",
     "category": "communication",
+    "subcategory": "im",
     "description": "蓝牙 Mesh 点对点聊天，不走网络、不要账号，IRC 风格",
     "license": "Unlicense",
     "tags": [
@@ -1937,6 +2112,7 @@
     "name": "Recordly",
     "repo": "webadderallorg/Recordly",
     "category": "media",
+    "subcategory": "recording",
     "description": "录屏后自动加缩放和光标特效，不剪辑也能出演示视频",
     "tags": [
       "录屏",
@@ -1949,6 +2125,7 @@
     "name": "BongoCat",
     "repo": "ayangweb/BongoCat",
     "category": "utilities",
+    "subcategory": "fun",
     "description": "跨平台桌面宠物，你敲键盘点鼠标时它会跟着一起动",
     "tags": [
       "桌面宠物",
@@ -1959,6 +2136,7 @@
     "name": "Palmier Pro",
     "repo": "palmier-io/palmier-pro",
     "category": "media",
+    "subcategory": "editing",
     "description": "为 AI 生成素材打造的 macOS 视频剪辑器",
     "tags": [
       "视频剪辑",
@@ -1971,6 +2149,7 @@
     "name": "Thaw",
     "repo": "thaw-app/Thaw",
     "category": "system",
+    "subcategory": "appearance",
     "description": "开源菜单栏图标管理器，把不常用的图标收起来",
     "tags": [
       "菜单栏",
@@ -1983,6 +2162,7 @@
     "name": "Spotifast",
     "repo": "crmne/spotifast",
     "category": "media",
+    "subcategory": "music",
     "description": "Rust 写的原生 Spotify 客户端，启动快、占用低",
     "tags": [
       "音乐",
@@ -1994,6 +2174,7 @@
     "name": "Vicinae",
     "repo": "vicinaehq/vicinae",
     "category": "productivity",
+    "subcategory": "launcher",
     "description": "原生快速的桌面启动器与命令面板，支持扩展，Raycast 的开源替代",
     "tags": [
       "启动器",
@@ -2006,6 +2187,7 @@
     "name": "FluidVoice",
     "repo": "altic-dev/FluidVoice",
     "category": "utilities",
+    "subcategory": "voice",
     "description": "本地离线的语音听写应用，可自定义词汇表",
     "tags": [
       "听写",
@@ -2018,6 +2200,7 @@
     "name": "OpenWhispr",
     "repo": "OpenWhispr/openwhispr",
     "category": "utilities",
+    "subcategory": "voice",
     "description": "语音转文字听写，本地模型和云端服务都能接",
     "tags": [
       "听写",
@@ -2030,6 +2213,7 @@
     "name": "VoiceInk",
     "repo": "Beingpax/VoiceInk",
     "category": "utilities",
+    "subcategory": "voice",
     "description": "开源的语音听写工具，Superwhisper 的替代品",
     "license": "GPL-3.0",
     "tags": [
@@ -2043,6 +2227,7 @@
     "name": "Snapzy",
     "repo": "duongductrong/Snapzy",
     "category": "utilities",
+    "subcategory": "screenshot",
     "description": "原生截图与录屏工具，自带标注和美化",
     "tags": [
       "截图",
@@ -2055,6 +2240,7 @@
     "name": "Quotio",
     "repo": "nguyenphutrong/quotio",
     "category": "ai",
+    "subcategory": "quota",
     "description": "在菜单栏统一查看和管理多个 AI 账号的用量配额",
     "tags": [
       "AI 账号",
@@ -2066,6 +2252,7 @@
     "name": "Textream",
     "repo": "f/textream",
     "category": "utilities",
+    "subcategory": "life",
     "description": "macOS 与 iOS 提词器，跟着高亮念稿不卡壳",
     "tags": [
       "提词器",
@@ -2078,6 +2265,7 @@
     "name": "MangoDisk",
     "repo": "harry0703/MangoDisk",
     "category": "system",
+    "subcategory": "cleanup",
     "description": "以安全为先的磁盘清理与空间分析工具，先看清再删",
     "tags": [
       "磁盘清理",
@@ -2090,6 +2278,7 @@
     "name": "SmartSub",
     "repo": "buxuku/SmartSub",
     "category": "media",
+    "subcategory": "subtitle",
     "description": "视频转字幕、翻译、AI 配音与字幕烧录的一站式桌面工具",
     "tags": [
       "字幕",
@@ -2101,6 +2290,7 @@
     "name": "Claude Usage Tracker",
     "repo": "hamed-elfayome/Claude-Usage-Tracker",
     "category": "ai",
+    "subcategory": "quota",
     "description": "菜单栏实时显示 Claude 的用量与限额，快超额时提醒",
     "tags": [
       "Claude",
@@ -2112,6 +2302,7 @@
     "name": "quiet.md",
     "repo": "s1dashu/quiet-md",
     "category": "notes",
+    "subcategory": "markdown",
     "description": "轻快的原生 Markdown 笔记与富文本编辑器",
     "tags": [
       "Markdown",
@@ -2124,6 +2315,7 @@
     "name": "HatchZip",
     "repo": "xevrion/hatchzip",
     "category": "utilities",
+    "subcategory": "file-manager",
     "description": "免费的压缩包解压工具，常见格式都能开",
     "tags": [
       "解压",
@@ -2135,6 +2327,7 @@
     "name": "Screendrop",
     "repo": "fayazara/Screendrop",
     "category": "utilities",
+    "subcategory": "screenshot",
     "description": "原生截图与录屏工具，一键生成可分享的链接，自带服务可自建，Loom 的替代品",
     "tags": [
       "截图",
@@ -2146,6 +2339,7 @@
     "name": "ytm-rs",
     "repo": "grapedjuice/ytm-rs",
     "category": "media",
+    "subcategory": "music",
     "description": "原生 YouTube Music 桌面客户端，带全局媒体键支持",
     "tags": [
       "音乐",
@@ -2157,6 +2351,7 @@
     "name": "WhatCable",
     "repo": "darrylmorley/whatcable",
     "category": "system",
+    "subcategory": "hardware",
     "description": "菜单栏用大白话告诉你每个 USB-C 口接了什么、能跑多快",
     "license": "MIT",
     "tags": [
@@ -2170,6 +2365,7 @@
     "name": "cmux",
     "repo": "manaflow-ai/cmux",
     "category": "developer",
+    "subcategory": "terminal",
     "description": "基于 Ghostty 的 macOS 终端，支持垂直标签和任务通知",
     "license": "GPL-3.0",
     "tags": [
@@ -2183,6 +2379,7 @@
     "name": "Applite",
     "repo": "milanvarady/Applite",
     "category": "productivity",
+    "subcategory": "app-manager",
     "description": "用图形界面管理 Homebrew Cask 应用，装、升级、卸载都在一个窗口里",
     "tags": [
       "Homebrew",
@@ -2195,6 +2392,7 @@
     "name": "Itsycal",
     "repo": "sfsam/Itsycal",
     "category": "productivity",
+    "subcategory": "calendar",
     "description": "菜单栏里的小日历，点开就是日程",
     "tags": [
       "日历",
@@ -2207,6 +2405,7 @@
     "name": "MeetingBar",
     "repo": "leits/MeetingBar",
     "category": "productivity",
+    "subcategory": "calendar",
     "description": "菜单栏直接进会议，自动抓日历里的会议链接",
     "tags": [
       "日历",
@@ -2218,6 +2417,7 @@
     "name": "Super Productivity",
     "repo": "super-productivity/super-productivity",
     "category": "productivity",
+    "subcategory": "timetrack",
     "description": "待办、时间追踪和每日计划合在一起的专注工具",
     "tags": [
       "待办",
@@ -2229,6 +2429,7 @@
     "name": "ActivityWatch",
     "repo": "ActivityWatch/activitywatch",
     "category": "productivity",
+    "subcategory": "timetrack",
     "description": "自动记录你在各个应用上花了多少时间",
     "tags": [
       "时间追踪",
@@ -2241,6 +2442,7 @@
     "name": "Hammerspoon",
     "repo": "Hammerspoon/hammerspoon",
     "category": "productivity",
+    "subcategory": "automation",
     "description": "用 Lua 脚本自动化 macOS 的窗口、热键和一切",
     "tags": [
       "自动化",
@@ -2253,6 +2455,7 @@
     "name": "SelfControl",
     "repo": "SelfControlApp/selfcontrol",
     "category": "productivity",
+    "subcategory": "focus",
     "description": "在设定时间内屏蔽让自己分心的网站",
     "tags": [
       "专注",
@@ -2264,6 +2467,7 @@
     "name": "Stretchly",
     "repo": "hovancik/stretchly",
     "category": "productivity",
+    "subcategory": "focus",
     "description": "定时提醒你站起来休息、活动眼睛",
     "tags": [
       "休息提醒",
@@ -2275,6 +2479,7 @@
     "name": "eqMac",
     "repo": "bitgapp/eqMac",
     "category": "system",
+    "subcategory": "audio",
     "description": "系统级音频均衡器，菜单栏里调音量和音效",
     "tags": [
       "音频",
@@ -2286,6 +2491,7 @@
     "name": "Lunar",
     "repo": "alin23/lunar",
     "category": "system",
+    "subcategory": "display",
     "description": "外接显示器跟着环境光自动调亮度",
     "tags": [
       "显示器",
@@ -2298,6 +2504,7 @@
     "name": "NTFSTool",
     "repo": "ntfstool/ntfstool",
     "category": "system",
+    "subcategory": "storage",
     "description": "在 macOS 上读写 NTFS 磁盘，不需要装内核扩展",
     "tags": [
       "NTFS",
@@ -2310,6 +2517,7 @@
     "name": "Turbo Boost Switcher",
     "repo": "rugarciap/Turbo-Boost-Switcher",
     "category": "system",
+    "subcategory": "monitor",
     "description": "关掉 Turbo Boost 给机器降温省电",
     "tags": [
       "温度",
@@ -2321,6 +2529,7 @@
     "name": "Crisp",
     "repo": "didriksg/Crisp",
     "category": "system",
+    "subcategory": "display",
     "description": "菜单栏调外接显示器的 HiDPI 缩放、亮度和音量",
     "tags": [
       "显示器",
@@ -2333,6 +2542,7 @@
     "name": "Karabiner-Elements",
     "repo": "pqrs-org/Karabiner-Elements",
     "category": "system",
+    "subcategory": "keyboard",
     "description": "强大的键盘改键工具，支持复杂规则和分层配置",
     "tags": [
       "键盘",
@@ -2344,6 +2554,7 @@
     "name": "GitUp",
     "repo": "git-up/GitUp",
     "category": "developer",
+    "subcategory": "git",
     "description": "图形化 Git 客户端，专注把提交历史看清楚",
     "tags": [
       "Git",
@@ -2354,6 +2565,7 @@
     "name": "GitHub Desktop",
     "repo": "desktop/desktop",
     "category": "developer",
+    "subcategory": "git",
     "description": "GitHub 官方桌面客户端，分支、提交、PR 都能点",
     "tags": [
       "Git",
@@ -2366,6 +2578,7 @@
     "name": "Insomnia",
     "repo": "Kong/insomnia",
     "category": "developer",
+    "subcategory": "api",
     "description": "REST、GraphQL 与 gRPC 的接口调试客户端",
     "tags": [
       "API",
@@ -2377,6 +2590,7 @@
     "name": "DBeaver",
     "repo": "dbeaver/dbeaver",
     "category": "developer",
+    "subcategory": "database",
     "description": "通用数据库客户端，主流数据库几乎都支持",
     "tags": [
       "数据库",
@@ -2388,6 +2602,7 @@
     "name": "TablePro",
     "repo": "TableProApp/TablePro",
     "category": "developer",
+    "subcategory": "database",
     "description": "原生 macOS 数据库客户端，MySQL、PostgreSQL、SQLite 都能连",
     "tags": [
       "数据库",
@@ -2400,6 +2615,7 @@
     "name": "MQTTX",
     "repo": "emqx/MQTTX",
     "category": "developer",
+    "subcategory": "api",
     "description": "MQTT 5.0 桌面客户端，调试物联网消息很方便",
     "tags": [
       "MQTT",
@@ -2411,6 +2627,7 @@
     "name": "Xcodes",
     "repo": "XcodesOrg/XcodesApp",
     "category": "developer",
+    "subcategory": "mobile",
     "description": "一键安装并在多个 Xcode 版本之间切换",
     "tags": [
       "Xcode",
@@ -2421,6 +2638,7 @@
     "name": "MiniSim",
     "repo": "okwasniewski/MiniSim",
     "category": "developer",
+    "subcategory": "mobile",
     "description": "菜单栏里快速启动 iOS 与 Android 模拟器",
     "tags": [
       "模拟器",
@@ -2433,6 +2651,7 @@
     "name": "VimR",
     "repo": "qvacua/vimr",
     "category": "developer",
+    "subcategory": "editor",
     "description": "macOS 上的 Neovim 图形前端",
     "tags": [
       "Neovim",
@@ -2444,6 +2663,7 @@
     "name": "ImHex",
     "repo": "WerWolv/ImHex",
     "category": "developer",
+    "subcategory": "reverse",
     "description": "面向逆向工程的十六进制编辑器",
     "tags": [
       "十六进制",
@@ -2456,6 +2676,7 @@
     "name": "VSCodium",
     "repo": "VSCodium/vscodium",
     "category": "developer",
+    "subcategory": "editor",
     "description": "去掉微软品牌与遥测的 VS Code 构建",
     "tags": [
       "编辑器",
@@ -2468,6 +2689,7 @@
     "name": "UTM",
     "repo": "utmapp/UTM",
     "category": "developer",
+    "subcategory": "virt",
     "description": "在 Mac 上跑 Windows、Linux 虚拟机的图形界面",
     "tags": [
       "虚拟机",
@@ -2480,6 +2702,7 @@
     "name": "Gifski",
     "repo": "sindresorhus/Gifski",
     "category": "media",
+    "subcategory": "transcode",
     "description": "把视频转成高质量 GIF，画质损失小",
     "tags": [
       "GIF",
@@ -2490,6 +2713,7 @@
     "name": "WebTorrent Desktop",
     "repo": "webtorrent/webtorrent-desktop",
     "category": "media",
+    "subcategory": "streaming",
     "description": "边下边播的种子流媒体客户端",
     "tags": [
       "BT",
@@ -2501,6 +2725,7 @@
     "name": "Kodi",
     "repo": "xbmc/xbmc",
     "category": "media",
+    "subcategory": "video",
     "description": "老牌家庭影院与媒体中心",
     "tags": [
       "影音中心",
@@ -2513,6 +2738,7 @@
     "name": "Clementine",
     "repo": "clementine-player/Clementine",
     "category": "media",
+    "subcategory": "music",
     "description": "音乐播放器与曲库管理工具",
     "tags": [
       "音乐",
@@ -2525,6 +2751,7 @@
     "name": "Cog",
     "repo": "losnoco/Cog",
     "category": "media",
+    "subcategory": "music",
     "description": "轻巧的无损音频播放器",
     "tags": [
       "音乐",
@@ -2536,6 +2763,7 @@
     "name": "YesPlayMusic",
     "repo": "qier222/YesPlayMusic",
     "category": "media",
+    "subcategory": "music",
     "description": "第三方网易云音乐桌面客户端，界面清爽",
     "tags": [
       "音乐",
@@ -2548,6 +2776,7 @@
     "name": "fre:ac",
     "repo": "enzo1982/freac",
     "category": "media",
+    "subcategory": "transcode",
     "description": "音频格式转换与 CD 抓轨工具",
     "tags": [
       "音频转换",
@@ -2559,6 +2788,7 @@
     "name": "gPodder",
     "repo": "gpodder/gpodder",
     "category": "media",
+    "subcategory": "podcast",
     "description": "开源播客客户端，订阅、下载、同步",
     "tags": [
       "播客",
@@ -2571,6 +2801,7 @@
     "name": "Notesnook",
     "repo": "streetwriters/notesnook",
     "category": "notes",
+    "subcategory": "notes",
     "description": "端到端加密的笔记应用，Evernote 的替代品",
     "tags": [
       "笔记",
@@ -2583,6 +2814,7 @@
     "name": "FSNotes",
     "repo": "glushchenko/fsnotes",
     "category": "notes",
+    "subcategory": "notes",
     "description": "macOS 上的纯文本与 Markdown 笔记管理器",
     "tags": [
       "笔记",
@@ -2594,6 +2826,7 @@
     "name": "MarkEdit",
     "repo": "MarkEdit-app/MarkEdit",
     "category": "notes",
+    "subcategory": "markdown",
     "description": "原生轻量的 Markdown 编辑器，打开就能写",
     "tags": [
       "Markdown",
@@ -2606,6 +2839,7 @@
     "name": "Zettlr",
     "repo": "Zettlr/Zettlr",
     "category": "notes",
+    "subcategory": "academic",
     "description": "面向学术写作的 Markdown 编辑器，支持引用与导出",
     "tags": [
       "Markdown",
@@ -2618,6 +2852,7 @@
     "name": "MiaoYan",
     "repo": "tw93/MiaoYan",
     "category": "notes",
+    "subcategory": "markdown",
     "description": "轻量 Markdown 笔记，分栏预览、支持 LaTeX",
     "tags": [
       "笔记",
@@ -2630,6 +2865,7 @@
     "name": "Koodo Reader",
     "repo": "koodo-reader/koodo-reader",
     "category": "notes",
+    "subcategory": "ebook",
     "description": "电子书管理与阅读器，多格式、可同步",
     "tags": [
       "电子书",
@@ -2642,6 +2878,7 @@
     "name": "Telegram Desktop",
     "repo": "telegramdesktop/tdesktop",
     "category": "communication",
+    "subcategory": "im",
     "description": "Telegram 官方桌面客户端",
     "tags": [
       "即时通讯",
@@ -2655,6 +2892,7 @@
     "name": "Franz",
     "repo": "meetfranz/franz",
     "category": "communication",
+    "subcategory": "aggregator",
     "description": "把多个聊天服务聚合到一个窗口里",
     "tags": [
       "聚合聊天",
@@ -2666,6 +2904,7 @@
     "name": "meetily",
     "repo": "Zackriya-Solutions/meetily",
     "category": "ai",
+    "subcategory": "transcription",
     "description": "本地优先的 AI 会议记录，录音转写后自动生成摘要",
     "tags": [
       "会议记录",
@@ -2678,6 +2917,7 @@
     "name": "balenaEtcher",
     "repo": "balena-io/etcher",
     "category": "utilities",
+    "subcategory": "boot",
     "description": "把系统镜像安全刷进 SD 卡和 U 盘",
     "tags": [
       "镜像",
@@ -2690,6 +2930,7 @@
     "name": "Gopeed",
     "repo": "GopeedLab/gopeed",
     "category": "utilities",
+    "subcategory": "download",
     "description": "支持 HTTP、BT、磁力链的多协议下载器",
     "tags": [
       "下载",
@@ -2702,6 +2943,7 @@
     "name": "dupeGuru",
     "repo": "arsenetar/dupeguru",
     "category": "utilities",
+    "subcategory": "file-manager",
     "description": "扫描并清理重复文件，按内容比对",
     "tags": [
       "查重",
@@ -2714,6 +2956,7 @@
     "name": "Sloth",
     "repo": "sveinbjornt/Sloth",
     "category": "utilities",
+    "subcategory": "sys-tools",
     "description": "查看某个进程占用了哪些文件和网络连接",
     "tags": [
       "进程",
@@ -2725,6 +2968,7 @@
     "name": "TRex",
     "repo": "amebalabs/TRex",
     "category": "utilities",
+    "subcategory": "translate",
     "description": "从图片和视频里把不能复制的文字 OCR 出来",
     "tags": [
       "OCR",
@@ -2736,6 +2980,7 @@
     "name": "Input Source Pro",
     "repo": "runjuu/InputSourcePro",
     "category": "utilities",
+    "subcategory": "input-method",
     "description": "按应用自动切换输入法，多语言用户的救星",
     "tags": [
       "输入法",
@@ -2748,6 +2993,7 @@
     "name": "Pika",
     "repo": "superhighfives/pika",
     "category": "utilities",
+    "subcategory": "life",
     "description": "原生取色器，菜单栏随取随用",
     "tags": [
       "取色",
@@ -2760,6 +3006,7 @@
     "name": "DropPoint",
     "repo": "GameGodS3/DropPoint",
     "category": "utilities",
+    "subcategory": "transfer",
     "description": "拖拽中转站，让跨窗口拖文件更顺手",
     "tags": [
       "拖拽",
@@ -2770,6 +3017,7 @@
     "name": "MacPacker",
     "repo": "MacPacker/MacPacker",
     "category": "utilities",
+    "subcategory": "file-manager",
     "description": "不解压也能预览压缩包里的内容",
     "tags": [
       "压缩",
@@ -2782,6 +3030,7 @@
     "name": "QLVideo",
     "repo": "Marginal/QuickLookVideo",
     "category": "utilities",
+    "subcategory": "quicklook",
     "description": "让 Finder 的快速预览支持更多视频格式",
     "tags": [
       "QuickLook",
@@ -2792,6 +3041,7 @@
     "name": "FreeCAD",
     "repo": "FreeCAD/FreeCAD",
     "category": "design",
+    "subcategory": "modeling",
     "description": "开源参数化 3D 建模工具",
     "tags": [
       "3D",
@@ -2804,6 +3054,7 @@
     "name": "Pencil2D",
     "repo": "pencil2d/pencil",
     "category": "design",
+    "subcategory": "painting",
     "description": "轻量的 2D 手绘动画工具",
     "tags": [
       "动画",
@@ -2815,6 +3066,7 @@
     "name": "ExifCleaner",
     "repo": "szTheory/exifcleaner",
     "category": "design",
+    "subcategory": "metadata",
     "description": "批量清除图片元数据，发布前保护隐私",
     "tags": [
       "元数据",
@@ -2827,6 +3079,7 @@
     "name": "Brave",
     "repo": "brave/brave-browser",
     "category": "browser",
+    "subcategory": "general",
     "description": "内置广告与追踪拦截的浏览器",
     "tags": [
       "浏览器",
@@ -2839,6 +3092,7 @@
     "name": "Min",
     "repo": "minbrowser/min",
     "category": "browser",
+    "subcategory": "general",
     "description": "极简快速的浏览器，专注阅读本身",
     "tags": [
       "浏览器",
@@ -2851,6 +3105,7 @@
     "name": "Finicky",
     "repo": "johnste/finicky",
     "category": "browser",
+    "subcategory": "router",
     "description": "按规则把不同链接分发给不同浏览器打开",
     "tags": [
       "浏览器",
@@ -2862,6 +3117,7 @@
     "name": "Cryptomator",
     "repo": "cryptomator/cryptomator",
     "category": "security",
+    "subcategory": "encryption",
     "description": "给云盘里的文件做透明加密",
     "tags": [
       "加密",
@@ -2875,6 +3131,7 @@
     "name": "Tunnelblick",
     "repo": "Tunnelblick/Tunnelblick",
     "category": "security",
+    "subcategory": "vpn",
     "description": "OpenVPN 的 macOS 图形客户端",
     "tags": [
       "VPN",
@@ -2886,6 +3143,7 @@
     "name": "LinkLiar",
     "repo": "halo/LinkLiar",
     "category": "security",
+    "subcategory": "vpn",
     "description": "一键随机化 MAC 地址，保护隐私",
     "tags": [
       "隐私",
@@ -2898,6 +3156,7 @@
     "name": "OpenRCT2",
     "repo": "OpenRCT2/OpenRCT2",
     "category": "games",
+    "subcategory": "strategy",
     "description": "过山车大亨 2 的开源重制版，支持联机",
     "tags": [
       "模拟经营",
@@ -2909,6 +3168,7 @@
     "name": "Battle for Wesnoth",
     "repo": "wesnoth/wesnoth",
     "category": "games",
+    "subcategory": "strategy",
     "description": "回合制战棋策略游戏，单机与联机都有",
     "tags": [
       "战棋",
@@ -2920,6 +3180,7 @@
     "name": "Widelands",
     "repo": "widelands/widelands",
     "category": "games",
+    "subcategory": "strategy",
     "description": "开源即时战略游戏，采资源、建城镇、打部落",
     "tags": [
       "即时战略",
@@ -2932,6 +3193,7 @@
     "name": "Sabaki",
     "repo": "SabakiHQ/Sabaki",
     "category": "games",
+    "subcategory": "board",
     "description": "优雅的围棋棋盘与 SGF 棋谱编辑器",
     "tags": [
       "围棋",
@@ -2944,6 +3206,7 @@
     "name": "shadPS4",
     "repo": "shadps4-emu/shadPS4",
     "category": "games",
+    "subcategory": "emulator",
     "description": "用 C++ 编写的 PlayStation 4 模拟器，可在 macOS 上运行 PS4 游戏（需自备固件与游戏）",
     "tags": [
       "模拟器",
@@ -2954,6 +3217,7 @@
     "name": "yabai",
     "repo": "asmvik/yabai",
     "category": "productivity",
+    "subcategory": "window",
     "description": "基于二叉空间分割的平铺窗口管理器，用快捷键自动排列与切换窗口",
     "tags": [
       "窗口管理",
@@ -2964,6 +3228,7 @@
     "name": "Amethyst",
     "repo": "ianyh/Amethyst",
     "category": "productivity",
+    "subcategory": "window",
     "description": "自动平铺窗口管理器，按布局规则排列窗口，并提供图形化偏好设置",
     "tags": [
       "窗口管理",
@@ -2975,6 +3240,7 @@
     "name": "CopyQ",
     "repo": "hluk/CopyQ",
     "category": "productivity",
+    "subcategory": "clipboard",
     "description": "带搜索、编辑和脚本功能的高级剪贴板管理器，保存历史记录随时粘贴",
     "tags": [
       "剪贴板"
@@ -2985,6 +3251,7 @@
     "name": "Cerebro",
     "repo": "cerebroapp/cerebro",
     "category": "productivity",
+    "subcategory": "launcher",
     "description": "可扩展的桌面启动器，快速搜索应用、文件并执行命令",
     "tags": [
       "启动器",
@@ -2996,6 +3263,7 @@
     "name": "Quicksilver",
     "repo": "quicksilver/Quicksilver",
     "category": "productivity",
+    "subcategory": "launcher",
     "description": "经典 macOS 启动器与效率工具，用键盘快速启动应用、操作文件",
     "tags": [
       "启动器",
@@ -3007,6 +3275,7 @@
     "name": "Pennywise",
     "repo": "nilbuild/pennywise",
     "category": "productivity",
+    "subcategory": "window",
     "description": "把任意网页或视频固定在置顶小窗里，始终悬浮在其他窗口之上",
     "tags": [
       "画中画",
@@ -3017,6 +3286,7 @@
     "name": "Timer",
     "repo": "michaelvillar/timer-app",
     "category": "productivity",
+    "subcategory": "focus",
     "description": "简洁的菜单栏倒计时工具，时间到了会弹出提醒",
     "tags": [
       "计时器",
@@ -3028,6 +3298,7 @@
     "name": "Clendar",
     "repo": "vinhnx/Clendar",
     "category": "productivity",
+    "subcategory": "calendar",
     "description": "用 SwiftUI 编写的全天候日历客户端，支持菜单栏与桌面小组件",
     "tags": [
       "日历",
@@ -3038,6 +3309,7 @@
     "name": "Thor",
     "repo": "gbammc/Thor",
     "category": "productivity",
+    "subcategory": "automation",
     "description": "按一个快捷键即可立刻切换到或唤起指定应用",
     "tags": [
       "快捷键",
@@ -3049,6 +3321,7 @@
     "name": "Lepton",
     "repo": "hackjutsu/Lepton",
     "category": "developer",
+    "subcategory": "workflow",
     "description": "跨平台代码片段管理器，把常用命令与代码片段存入 Gist 一键调用",
     "tags": [
       "代码片段"
@@ -3059,6 +3332,7 @@
     "name": "DbGate",
     "repo": "dbgate/dbgate",
     "category": "developer",
+    "subcategory": "database",
     "description": "支持 MySQL、PostgreSQL、SQL Server、MongoDB、SQLite 的数据库管理客户端",
     "tags": [
       "数据库",
@@ -3070,6 +3344,7 @@
     "name": "OpenInTerminal",
     "repo": "Ji4n1ng/OpenInTerminal",
     "category": "developer",
+    "subcategory": "workflow",
     "description": "Finder 工具栏与右键菜单扩展，一键在终端或编辑器中打开当前目录",
     "tags": [
       "Finder",
@@ -3081,6 +3356,7 @@
     "name": "Gitify",
     "repo": "gitify-app/gitify",
     "category": "developer",
+    "subcategory": "git",
     "description": "常驻菜单栏的 GitHub 通知工具，随时查看未读 issue 与 PR",
     "tags": [
       "GitHub",
@@ -3093,6 +3369,7 @@
     "name": "Platypus",
     "repo": "sveinbjornt/Platypus",
     "category": "developer",
+    "subcategory": "packaging",
     "description": "把命令行脚本打包成原生 macOS 应用的开发工具",
     "tags": [
       "打包",
@@ -3104,6 +3381,7 @@
     "name": "Asset Catalog Tinkerer",
     "repo": "insidegui/AssetCatalogTinkerer",
     "category": "developer",
+    "subcategory": "mobile",
     "description": "打开 .car 资源目录，浏览并导出其中的图片与图标资源",
     "tags": [
       "资源提取",
@@ -3115,6 +3393,7 @@
     "name": "GitAhead",
     "repo": "gitahead/gitahead",
     "category": "developer",
+    "subcategory": "git",
     "description": "图形化 Git 客户端，直观查看分支历史、提交记录与文件差异",
     "tags": [
       "Git",
@@ -3126,6 +3405,7 @@
     "name": "Postbird",
     "repo": "Paxa/postbird",
     "category": "developer",
+    "subcategory": "database",
     "description": "轻量级 PostgreSQL 图形客户端，方便日常查询与数据编辑",
     "tags": [
       "数据库",
@@ -3137,6 +3417,7 @@
     "name": "HTTP Toolkit",
     "repo": "httptoolkit/httptoolkit-desktop",
     "category": "developer",
+    "subcategory": "api",
     "description": "拦截、调试和模拟 HTTP(S) 请求的跨平台抓包工具，带图形界面",
     "tags": [
       "抓包",
@@ -3149,6 +3430,7 @@
     "name": "SubEthaEdit",
     "repo": "subethaedit/SubEthaEdit",
     "category": "developer",
+    "subcategory": "editor",
     "description": "支持多人实时协作的纯文本编辑器，适合结对编程与同步写作",
     "tags": [
       "文本编辑",
@@ -3160,6 +3442,7 @@
     "name": "Xournal++",
     "repo": "xournalpp/xournalpp",
     "category": "notes",
+    "subcategory": "handwriting",
     "description": "手写笔记与 PDF 批注工具，支持压感手写笔、图层与无限画布",
     "tags": [
       "手写笔记",
@@ -3171,6 +3454,7 @@
     "name": "NoteGen",
     "repo": "codexu/note-gen",
     "category": "notes",
+    "subcategory": "notes",
     "description": "本地优先的 Markdown 笔记应用，用 AI 把零散信息整理成结构化文档",
     "tags": [
       "Markdown",
@@ -3181,6 +3465,7 @@
     "name": "Standard Notes",
     "repo": "standardnotes/app",
     "category": "notes",
+    "subcategory": "notes",
     "description": "端到端加密的笔记应用，跨设备同步，注重长期数据安全与隐私",
     "tags": [
       "笔记",
@@ -3192,6 +3477,7 @@
     "name": "QOwnNotes",
     "repo": "pbek/QOwnNotes",
     "category": "notes",
+    "subcategory": "notes",
     "description": "纯文本 Markdown 笔记与待办管理，支持 ownCloud 和 Nextcloud 同步",
     "tags": [
       "Markdown",
@@ -3203,6 +3489,7 @@
     "name": "Vienna",
     "repo": "ViennaRSS/vienna-rss",
     "category": "notes",
+    "subcategory": "rss",
     "description": "经典 macOS RSS/Atom 阅读器，支持智能分组、自动刷新与样式自定义",
     "tags": [
       "RSS",
@@ -3214,6 +3501,7 @@
     "name": "Simplenote",
     "repo": "Automattic/simplenote-macos",
     "category": "notes",
+    "subcategory": "notes",
     "description": "极简跨平台笔记应用，支持标签、Markdown 与多端同步",
     "tags": [
       "笔记",
@@ -3224,6 +3512,7 @@
     "name": "PeaZip",
     "repo": "peazip/PeaZip",
     "category": "utilities",
+    "subcategory": "file-manager",
     "description": "支持 200 多种格式的开源压缩归档工具，支持加密、分卷与校验",
     "tags": [
       "压缩",
@@ -3234,6 +3523,7 @@
     "name": "OpenMTP",
     "repo": "ganeshrvel/openmtp",
     "category": "utilities",
+    "subcategory": "transfer",
     "description": "在 Mac 与 Android 手机之间互传文件的图形化工具",
     "tags": [
       "Android",
@@ -3245,6 +3535,7 @@
     "name": "Numi",
     "repo": "nikolaeu/numi",
     "category": "utilities",
+    "subcategory": "life",
     "description": "支持自然语言输入的桌面计算器，可做单位换算与变量计算",
     "tags": [
       "计算器",
@@ -3256,6 +3547,7 @@
     "name": "MTMR",
     "repo": "Toxblh/MTMR",
     "category": "utilities",
+    "subcategory": "keys",
     "description": "自定义 Touch Bar 的菜单栏应用，可放置状态、快捷操作与脚本",
     "tags": [
       "Touch Bar",
@@ -3267,6 +3559,7 @@
     "name": "Syncthing macOS",
     "repo": "syncthing/syncthing-macos",
     "category": "utilities",
+    "subcategory": "sync",
     "description": "Syncthing 的原生 macOS 菜单栏客户端，多设备间点对点同步文件",
     "tags": [
       "文件同步",
@@ -3278,6 +3571,7 @@
     "name": "MiddleClick",
     "repo": "artginzburg/MiddleClick",
     "category": "utilities",
+    "subcategory": "keys",
     "description": "用触控板三指轻点模拟鼠标中键，方便滚动点击与关闭标签页",
     "tags": [
       "触控板",
@@ -3289,6 +3583,7 @@
     "name": "Vorta",
     "repo": "borgbase/vorta",
     "category": "utilities",
+    "subcategory": "sync",
     "description": "BorgBackup 的图形化备份客户端，支持定时增量备份与恢复",
     "tags": [
       "备份",
@@ -3300,6 +3595,7 @@
     "name": "KeyEcho",
     "repo": "ZacharyL2/KeyEcho",
     "category": "utilities",
+    "subcategory": "keys",
     "description": "打字时播放机械键盘音效，可自定义键盘音色、音量与按键映射",
     "tags": [
       "键盘音效",
@@ -3311,6 +3607,7 @@
     "name": "Prism",
     "repo": "FortoGraphy/prism-download-manager",
     "category": "utilities",
+    "subcategory": "download",
     "description": "多线程下载管理器，支持断点续传，最高可拆分 32 个连接加速",
     "tags": [
       "下载",
@@ -3321,6 +3618,7 @@
     "name": "Phosphene",
     "repo": "kageroumado/phosphene",
     "category": "utilities",
+    "subcategory": "desktop",
     "description": "用任意视频作为桌面与锁屏壁纸的原生应用，支持多显示器",
     "tags": [
       "壁纸",
@@ -3332,6 +3630,7 @@
     "name": "Aerial",
     "repo": "AerialScreensaver/Aerial",
     "category": "system",
+    "subcategory": "appearance",
     "description": "把 Apple TV 航拍视频设为 macOS 动态屏保的经典开源项目",
     "tags": [
       "屏保",
@@ -3343,6 +3642,7 @@
     "name": "MenuMeters",
     "repo": "yujitach/MenuMeters",
     "category": "system",
+    "subcategory": "monitor",
     "description": "在菜单栏实时显示 CPU、内存、磁盘与网络占用的系统监控工具",
     "tags": [
       "系统监控",
@@ -3354,6 +3654,7 @@
     "name": "Mac Sai",
     "repo": "iliyami/MacSai",
     "category": "system",
+    "subcategory": "cleanup",
     "description": "Swift 6 编写的免费系统清理工具，扫描垃圾、大文件并提供应用卸载",
     "tags": [
       "清理",
@@ -3365,6 +3666,7 @@
     "name": "SensibleSideButtons",
     "repo": "archagon/sensible-side-buttons",
     "category": "system",
+    "subcategory": "pointing",
     "description": "让第三方鼠标的侧键在 macOS 中支持前进和后退导航",
     "tags": [
       "鼠标",
@@ -3376,6 +3678,7 @@
     "name": "Wireshark",
     "repo": "wireshark/wireshark",
     "category": "security",
+    "subcategory": "firewall",
     "description": "广泛使用的网络协议分析器，支持实时抓包与深度解析网络流量",
     "tags": [
       "抓包",
@@ -3387,6 +3690,7 @@
     "name": "Rowel",
     "repo": "fwdai/rowel",
     "category": "security",
+    "subcategory": "auth",
     "description": "本地优先的密码与密钥管理器，加密保险库并支持通行密钥",
     "tags": [
       "密码管理",
@@ -3398,6 +3702,7 @@
     "name": "Rocket.Chat",
     "repo": "RocketChat/Rocket.Chat.Electron",
     "category": "communication",
+    "subcategory": "team",
     "description": "开源团队聊天客户端，可连接自建服务器，Slack 的开源替代品",
     "tags": [
       "团队聊天",
@@ -3409,6 +3714,7 @@
     "name": "Telephone",
     "repo": "64characters/Telephone",
     "category": "communication",
+    "subcategory": "voip",
     "description": "轻量级 SIP 网络电话软电话，支持多账号与通话记录",
     "tags": [
       "SIP",
@@ -3419,6 +3725,7 @@
     "name": "Wire",
     "repo": "wireapp/wire-desktop",
     "category": "communication",
+    "subcategory": "im",
     "description": "端到端加密的团队通讯客户端，支持消息、语音通话与文件分享",
     "tags": [
       "加密通讯",
@@ -3429,6 +3736,7 @@
     "name": "BrowserOS",
     "repo": "browseros-ai/BrowserOS",
     "category": "browser",
+    "subcategory": "ai-browser",
     "description": "基于 Chromium、为 AI Agent 打造的开源浏览器，内置代理侧边栏操作",
     "tags": [
       "AI 浏览器",
@@ -3440,6 +3748,7 @@
     "name": "SculptForge",
     "repo": "islandmed/SculptForge",
     "category": "design",
+    "subcategory": "modeling",
     "description": "开源数字雕刻应用，风格类似 ZBrush，支持细分曲面与 SubTool",
     "tags": [
       "3D",
@@ -3450,6 +3759,7 @@
     "name": "GigaMail",
     "repo": "adecubed/gigamail",
     "category": "communication",
+    "subcategory": "email",
     "description": "把 Gmail、Outlook 与任意 IMAP 邮箱汇入统一收件箱的开源桌面邮件客户端，可让 Claude、ChatGPT 等 AI 智能体搜索、起草邮件，发送前须经你确认",
     "tags": [
       "邮件",
@@ -3462,6 +3772,7 @@
     "name": "Kekoso",
     "repo": "andrey-chmerev/kekoso",
     "category": "ai",
+    "subcategory": "transcription",
     "description": "Apple Silicon 上的本地听写、通话录音与音视频转录工具，支持说话人识别、按应用定制的 AI 改写与内置 MCP 服务",
     "tags": [
       "听写",
@@ -3474,6 +3785,7 @@
     "name": "Deadline",
     "repo": "shahriarpshuvo/menu-bar-deadline",
     "category": "productivity",
+    "subcategory": "focus",
     "description": "菜单栏截止日期倒计时应用，支持多任务计时、提醒、语音播报与 iCloud 同步",
     "tags": [
       "菜单栏",
@@ -3486,6 +3798,7 @@
     "name": "TricoreKit",
     "repo": "winterlzd/tricore-gcc-macos-arm64",
     "category": "developer",
+    "subcategory": "embedded",
     "description": "面向 Apple Silicon 的英飞凌 AURIX（TriCore）开发工具链，含原生桌面应用与 aurix CLI，支持编译、离线预演、在线调试和 PFlash 烧录",
     "tags": [
       "嵌入式",
@@ -3497,6 +3810,7 @@
     "name": "Torto",
     "repo": "TortoTech/torto",
     "category": "notes",
+    "subcategory": "ebook",
     "description": "本地优先的开源电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、CBZ 等格式，提供专注模式、高亮批注与 WebDAV 同步，可选接入 AI 翻译与排版",
     "license": "AGPL-3.0-only",
     "tags": [
@@ -3511,6 +3825,7 @@
     "name": "Sift",
     "repo": "dashaansinghvi/sift",
     "category": "design",
+    "subcategory": "photo",
     "description": "免费的 Mac 选片应用，按拍摄瞬间把连拍照片与视频分组，一个键丢掉整组、一个键只留最佳帧，本地处理、无需账号、不修改原片",
     "tags": [
       "照片",
@@ -3523,6 +3838,7 @@
     "name": "知意输入法",
     "repo": "dd1000001000/zhiyi_ime_mac",
     "category": "utilities",
+    "subcategory": "input-method",
     "description": "开源、离线、懂上文的中英文输入法，按光标前文字推荐候选，支持全拼、双拼、五笔、注音、粤拼与繁体，可导入形码码表，需 macOS 14+ 与 Apple 芯片",
     "tags": [
       "输入法",
@@ -3536,6 +3852,7 @@
     "name": "Lectern",
     "repo": "Julian-Schwabecher/lectern",
     "category": "productivity",
+    "subcategory": "study",
     "description": "面向学生的菜单栏课堂录音与本地转录应用，按课程自动归档讲座内容，支持重点标记、幻灯片对应、全文搜索与分章节回放，数据只留在本机",
     "tags": [
       "录音",
@@ -3549,6 +3866,7 @@
     "name": "Fresher",
     "repo": "AlexSergey/fresher",
     "category": "system",
+    "subcategory": "cleanup",
     "description": "面向开发者的开源 macOS 磁盘清理工具，用通俗说明标出每个文件的占用与风险等级，覆盖 Xcode、Homebrew、npm、Cargo 等缓存，不联网、删除前逐项确认且可撤销",
     "license": "MIT / Apache-2.0",
     "tags": [
@@ -3563,6 +3881,7 @@
     "name": "Winc",
     "repo": "DEEIX-AI/Winc",
     "category": "developer",
+    "subcategory": "editor",
     "description": "用 Rust 与自研 CPUI 界面库打造的轻量桌面代码编辑器，约 0.1 秒启动、可流畅打开 GB 级大文件，内置 LSP、Git、终端、Markdown/PDF 预览与 SSH 远程",
     "tags": [
       "编辑器",

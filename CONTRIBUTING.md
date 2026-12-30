@@ -37,7 +37,8 @@ npm run build      # 重新生成 README.md 与 site/index.html
 | --- | --- | --- |
 | `name` | ✅ | 应用名称，与项目官方名称保持一致 |
 | `repo` | ✅ | GitHub 仓库，`owner/name` 形式 |
-| `category` | ✅ | 分类 id，必须在 `data/categories.json` 中已定义 |
+| `category` | ✅ | 一级分类 id，必须在 `data/categories.json` 中已定义 |
+| `subcategory` | ✅ | 二级分类 id，必须是对应一级分类 `children` 中定义的 id |
 | `description` | ✅ | 一句话中文简介，说明它解决什么问题（≤ 200 字符） |
 | `license` | 选填 | 仅当 GitHub 无法自动识别许可证时才手填，例如 `AGPL-3.0` |
 | `tags` | 选填 | 标签数组，最多 6 个，用于站内搜索 |
@@ -55,6 +56,7 @@ npm run build      # 重新生成 README.md 与 site/index.html
   "name": "Rectangle",
   "repo": "rxhanson/Rectangle",
   "category": "productivity",
+  "subcategory": "window",
   "description": "用快捷键和屏幕边缘吸附来移动、缩放窗口，Spectacle 的现代替代品",
   "tags": ["窗口管理", "快捷键"],
   "homepage": "https://rectangleapp.com",
@@ -64,19 +66,31 @@ npm run build      # 重新生成 README.md 与 site/index.html
 
 ## 新增分类
 
-如果现有分类不合适，可以在 `data/categories.json` 中追加：
+如果现有分类或二级分类不合适，可以在 `data/categories.json` 中追加。每个一级分类都必须包含至少一个二级分类（`children` 不能为空）：
 
 ```json
-{ "id": "games", "name": "游戏", "icon": "🎮", "description": "开源的 macOS 游戏" }
+{
+  "id": "games",
+  "name": "游戏",
+  "icon": "🎮",
+  "description": "在 Mac 上玩游戏、运行其他平台游戏与模拟器的开源工具",
+  "children": [
+    { "id": "emulator", "name": "模拟器与兼容层", "description": "在 Mac 上运行 iOS、PS4 与 Windows 游戏" },
+    { "id": "board", "name": "棋牌对弈", "description": "围棋棋盘与 SGF 棋谱编辑" }
+  ]
+}
 ```
 
-注意：校验脚本要求每个分类下至少有一个应用，否则会报错。
+注意：
+
+- 一级分类 `id` 与二级分类 `id` 都要求全局唯一（二级分类 id 在全站范围内不能重复，例如不要在两个分类下都用 `tools`）。
+- 校验脚本要求每个一级分类、每个二级分类下都至少有一个应用，否则会报错。
 
 ## 目录结构
 
 ```
 data/apps.json        人工维护：应用清单
-data/categories.json  人工维护：分类定义
+data/categories.json  人工维护：一级分类与二级分类定义
 data/meta.json        自动生成：GitHub 元数据（star / 许可证 / 语言 / 最近提交 / Release）
 scripts/validate.mjs  数据校验
 scripts/sync-meta.mjs 同步 GitHub 元数据

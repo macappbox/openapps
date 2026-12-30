@@ -37,8 +37,14 @@ body:
         - 安全与网络
         - 实用小工具
         - 设计与图像
+        - 游戏
     validations:
       required: true
+  - type: input
+    id: subcategory
+    attributes:
+      label: 二级分类（可选）
+      description: 例如 窗口管理、终端模拟器、截图与录屏；不确定可留空，维护者会归类
   - type: textarea
     id: description
     attributes:

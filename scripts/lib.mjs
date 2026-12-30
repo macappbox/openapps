@@ -33,8 +33,36 @@ export function validateData({ categories, apps }) {
   if (!Array.isArray(categories) || categories.length === 0) return ['data/categories.json 缺少 categories 数组'];
 
   const categoryIds = new Set(categories.map((c) => c.id));
+  const subIdsByCategory = new Map();
+  const seenSubIds = new Map();
+  categories.forEach((c, ci) => {
+    if (!c || typeof c !== 'object') return;
+    if (!Array.isArray(c.children) || c.children.length === 0) {
+      errors.push(`categories[${ci}] (${c.id ?? '?'}): 缺少二级分类 children 数组`);
+      return;
+    }
+    const ids = new Set();
+    c.children.forEach((sub, si) => {
+      if (!sub || typeof sub !== 'object') return errors.push(`categories[${ci}].children[${si}]: 条目必须是对象`);
+      if (typeof sub.id !== 'string' || !/^[a-z0-9][a-z0-9-]*$/.test(sub.id)) {
+        errors.push(`categories[${ci}].children[${si}]: id 必须是小写字母、数字与连字符`);
+      } else {
+        if (ids.has(sub.id)) errors.push(`categories[${ci}] (${c.id}): 二级分类 id "${sub.id}" 重复`);
+        ids.add(sub.id);
+        if (seenSubIds.has(sub.id)) {
+          errors.push(`categories[${ci}] (${c.id}): 二级分类 id "${sub.id}" 与 ${seenSubIds.get(sub.id)} 重复，需全局唯一`);
+        } else {
+          seenSubIds.set(sub.id, c.id);
+        }
+      }
+      if (typeof sub.name !== 'string' || !sub.name.trim()) errors.push(`categories[${ci}].children[${si}]: 缺少 name`);
+      if (typeof sub.description !== 'string' || !sub.description.trim()) errors.push(`categories[${ci}].children[${si}]: 缺少 description`);
+    });
+    subIdsByCategory.set(c.id, ids);
+  });
   const seenRepos = new Map();
   const seenNames = new Map();
+  const usedSubs = new Set();
   const repoPattern = /^[\w.-]+\/[\w.-]+$/;
 
   apps.forEach((app, i) => {
@@ -55,6 +83,16 @@ export function validateData({ categories, apps }) {
     else if (app.description.length > 200) fail(i, 'description 过长（上限 200 字符）');
 
     if (!categoryIds.has(app.category)) fail(i, `category "${app.category}" 未在 categories.json 中定义`);
+    {
+      const subIds = subIdsByCategory.get(app.category);
+      if (typeof app.subcategory !== 'string' || !app.subcategory.trim()) {
+        fail(i, '缺少 subcategory（二级分类 id）');
+      } else if (subIds && !subIds.has(app.subcategory)) {
+        fail(i, `subcategory "${app.subcategory}" 不在分类 "${app.category}" 的 children 中`);
+      } else if (subIds) {
+        usedSubs.add(`${app.category}/${app.subcategory}`);
+      }
+    }
 
     if (app.name) {
       const nameKey = app.name.toLowerCase();
@@ -85,7 +123,7 @@ export function validateData({ categories, apps }) {
     if (app.featured !== undefined && typeof app.featured !== 'boolean') fail(i, 'featured 必须是布尔值');
 
     const unknown = Object.keys(app).filter(
-      (k) => !['name', 'repo', 'category', 'description', 'license', 'tags', 'homepage', 'cask', 'formula', 'featured'].includes(k),
+      (k) => !['name', 'repo', 'category', 'subcategory', 'description', 'license', 'tags', 'homepage', 'cask', 'formula', 'featured'].includes(k),
     );
     if (unknown.length) fail(i, `存在未知字段：${unknown.join(', ')}`);
 
@@ -104,6 +142,13 @@ export function validateData({ categories, apps }) {
   const usedCategories = new Set(apps.map((a) => a.category));
   categories.forEach((c) => {
     if (!usedCategories.has(c.id)) errors.push(`categories: "${c.id}" 分类下没有任何应用`);
+    if (Array.isArray(c.children)) {
+      c.children.forEach((sub) => {
+        if (sub && sub.id && !usedSubs.has(`${c.id}/${sub.id}`)) {
+          errors.push(`categories: "${c.id}" 的二级分类 "${sub.id}"（${sub.name ?? ''}）没有任何应用`);
+        }
+      });
+    }
   });
 
   return errors;

@@ -4,73 +4,582 @@
       "id": "productivity",
       "name": "效率工具",
       "icon": "⚡",
-      "description": "窗口管理、剪贴板、启动器、菜单栏等提升日常效率的工具"
+      "description": "窗口管理、剪贴板、启动器、菜单栏等提升日常效率的工具",
+      "children": [
+        {
+          "id": "window",
+          "name": "窗口管理",
+          "description": "窗口布局、吸附、切换与置顶小窗"
+        },
+        {
+          "id": "menubar",
+          "name": "菜单栏与刘海",
+          "description": "菜单栏图标管理、状态栏定制与刘海/灵动岛增强"
+        },
+        {
+          "id": "clipboard",
+          "name": "剪贴板管理",
+          "description": "剪贴板历史记录、搜索与快速粘贴"
+        },
+        {
+          "id": "launcher",
+          "name": "启动器与命令面板",
+          "description": "应用启动、文件搜索与命令面板"
+        },
+        {
+          "id": "automation",
+          "name": "快捷操作与自动化",
+          "description": "快捷键、文本扩展、右键菜单与脚本自动化"
+        },
+        {
+          "id": "focus",
+          "name": "专注与计时",
+          "description": "番茄钟、倒计时、休息提醒与网站屏蔽"
+        },
+        {
+          "id": "timetrack",
+          "name": "时间追踪与待办",
+          "description": "自动记录屏幕活动、应用用时与每日计划"
+        },
+        {
+          "id": "calendar",
+          "name": "日历与日程",
+          "description": "菜单栏日历、会议入口与日程客户端"
+        },
+        {
+          "id": "study",
+          "name": "学习与课堂",
+          "description": "课堂录音、本地转录与学习回放"
+        },
+        {
+          "id": "app-manager",
+          "name": "应用与包管理",
+          "description": "用图形界面管理 Homebrew 应用"
+        }
+      ]
     },
     {
       "id": "system",
       "name": "系统与硬件",
       "icon": "🖥️",
-      "description": "系统监控、显示器、鼠标触控板、清理与维护"
+      "description": "系统监控、显示器、鼠标触控板、清理与维护",
+      "children": [
+        {
+          "id": "monitor",
+          "name": "系统监控",
+          "description": "CPU、内存、磁盘、网络与温度监控"
+        },
+        {
+          "id": "display",
+          "name": "显示器控制",
+          "description": "外接显示器亮度、音量与 HiDPI 缩放"
+        },
+        {
+          "id": "pointing",
+          "name": "鼠标与触控板",
+          "description": "指针速度、滚动方向与手势增强"
+        },
+        {
+          "id": "keyboard",
+          "name": "键盘与外设",
+          "description": "改键、延迟优化与触控反馈"
+        },
+        {
+          "id": "audio",
+          "name": "音频与音量",
+          "description": "分应用音量、系统均衡器与音频录制"
+        },
+        {
+          "id": "cleanup",
+          "name": "磁盘清理与卸载",
+          "description": "清理缓存、释放空间与卸载应用"
+        },
+        {
+          "id": "storage",
+          "name": "磁盘与存储",
+          "description": "空间分析、外接存储与 NTFS 读写"
+        },
+        {
+          "id": "hardware",
+          "name": "硬件与接口",
+          "description": "USB-C 等硬件接口信息查看"
+        },
+        {
+          "id": "appearance",
+          "name": "界面与屏保",
+          "description": "菜单栏图标收纳与动态视频屏保"
+        },
+        {
+          "id": "upgrade",
+          "name": "系统升级与兼容",
+          "description": "让老款 Mac 升级到新版 macOS"
+        }
+      ]
     },
     {
       "id": "developer",
       "name": "开发者工具",
       "icon": "🛠️",
-      "description": "终端、编辑器、数据库客户端、调试与构建工具"
+      "description": "终端、编辑器、数据库客户端、调试与构建工具",
+      "children": [
+        {
+          "id": "editor",
+          "name": "代码编辑器",
+          "description": "原生与轻量代码编辑器"
+        },
+        {
+          "id": "terminal",
+          "name": "终端模拟器",
+          "description": "终端与多路复用工具"
+        },
+        {
+          "id": "ai-coding",
+          "name": "AI 编程工具",
+          "description": "管理 AI 编程助手配置与会话的工作台"
+        },
+        {
+          "id": "database",
+          "name": "数据库客户端",
+          "description": "SQL、Redis 等数据库图形管理工具"
+        },
+        {
+          "id": "git",
+          "name": "Git 与版本控制",
+          "description": "Git 图形客户端、GitHub 通知与 SSH 密钥管理"
+        },
+        {
+          "id": "virt",
+          "name": "虚拟机与容器",
+          "description": "运行其他系统、Linux 图形应用与容器"
+        },
+        {
+          "id": "api",
+          "name": "网络与接口调试",
+          "description": "REST/GraphQL、MQTT 与 HTTP 抓包调试"
+        },
+        {
+          "id": "mobile",
+          "name": "移动与 Apple 开发",
+          "description": "Xcode 管理、模拟器、投屏调试与资源提取"
+        },
+        {
+          "id": "reverse",
+          "name": "逆向与二进制",
+          "description": "十六进制编辑与二进制分析"
+        },
+        {
+          "id": "debugging",
+          "name": "调试与排错",
+          "description": "剪贴板查看、崩溃日志符号化与端口管理"
+        },
+        {
+          "id": "embedded",
+          "name": "嵌入式与工具链",
+          "description": "AURIX/TriCore 交叉编译、调试与烧录"
+        },
+        {
+          "id": "workflow",
+          "name": "开发辅助",
+          "description": "文件管理、配置编辑、文本对比、代码片段与终端入口"
+        },
+        {
+          "id": "packaging",
+          "name": "打包与分发",
+          "description": "把网页或脚本打包成原生应用"
+        }
+      ]
     },
     {
       "id": "media",
       "name": "影音播放与处理",
       "icon": "🎬",
-      "description": "播放器、录屏、转码、音频编辑"
+      "description": "播放器、录屏、转码、音频编辑",
+      "children": [
+        {
+          "id": "video",
+          "name": "视频播放器",
+          "description": "本地与在线视频播放、家庭影音中心"
+        },
+        {
+          "id": "music",
+          "name": "音乐播放器",
+          "description": "本地与流媒体音乐播放"
+        },
+        {
+          "id": "lyrics",
+          "name": "歌词与音乐控制",
+          "description": "滚动歌词与菜单栏音乐控制"
+        },
+        {
+          "id": "recording",
+          "name": "录屏与演示",
+          "description": "屏幕录制、直播推流与产品演示视频"
+        },
+        {
+          "id": "transcode",
+          "name": "压缩与转码",
+          "description": "视频转码、压缩、GIF 与音频格式转换"
+        },
+        {
+          "id": "editing",
+          "name": "剪辑与音频编辑",
+          "description": "无损剪切、视频剪辑与多轨音频编辑"
+        },
+        {
+          "id": "subtitle",
+          "name": "字幕处理",
+          "description": "视频转字幕、翻译与 AI 配音"
+        },
+        {
+          "id": "podcast",
+          "name": "播客客户端",
+          "description": "播客订阅、下载与同步"
+        },
+        {
+          "id": "streaming",
+          "name": "流媒体下载",
+          "description": "边下边播的种子流媒体客户端"
+        }
+      ]
     },
     {
       "id": "notes",
       "name": "笔记与阅读",
       "icon": "📚",
-      "description": "Markdown 编辑器、知识库、RSS 阅读器、电子书"
+      "description": "Markdown 编辑器、知识库、RSS 阅读器、电子书",
+      "children": [
+        {
+          "id": "markdown",
+          "name": "Markdown 编辑器",
+          "description": "专注写作的 Markdown 编辑与实时预览"
+        },
+        {
+          "id": "notes",
+          "name": "笔记与知识库",
+          "description": "双向链接、加密与本地笔记管理"
+        },
+        {
+          "id": "academic",
+          "name": "学术与写作",
+          "description": "文献管理、学术写作与 AI 小说创作"
+        },
+        {
+          "id": "ebook",
+          "name": "电子书",
+          "description": "电子书管理、格式转换与阅读器"
+        },
+        {
+          "id": "rss",
+          "name": "RSS 订阅阅读",
+          "description": "RSS/Atom 阅读器与 AI 信息聚合"
+        },
+        {
+          "id": "handwriting",
+          "name": "手写与批注",
+          "description": "手写笔记与 PDF 批注"
+        }
+      ]
     },
     {
       "id": "communication",
       "name": "通讯与邮件",
       "icon": "💬",
-      "description": "即时通讯、邮件客户端、团队协作"
+      "description": "即时通讯、邮件客户端、团队协作",
+      "children": [
+        {
+          "id": "email",
+          "name": "邮件客户端",
+          "description": "多账户、统一收件箱与 AI 邮件助手"
+        },
+        {
+          "id": "im",
+          "name": "即时通讯",
+          "description": "加密聊天、去中心化协议与桌面客户端"
+        },
+        {
+          "id": "team",
+          "name": "团队协作",
+          "description": "自建团队聊天与协作"
+        },
+        {
+          "id": "voip",
+          "name": "网络电话",
+          "description": "SIP 软电话与通话管理"
+        },
+        {
+          "id": "aggregator",
+          "name": "聚合聊天",
+          "description": "把多个聊天服务聚合到一个窗口"
+        }
+      ]
     },
     {
       "id": "ai",
       "name": "AI 客户端",
       "icon": "🤖",
-      "description": "本地大模型、AI 聊天与智能体客户端"
+      "description": "本地大模型、AI 聊天与智能体客户端",
+      "children": [
+        {
+          "id": "chat",
+          "name": "AI 助手与知识库",
+          "description": "多模型桌面客户端、本地助手与 RAG 知识库"
+        },
+        {
+          "id": "local-model",
+          "name": "本地模型运行",
+          "description": "在本地一键运行开源大模型"
+        },
+        {
+          "id": "ai-assist",
+          "name": "AI 编程辅助",
+          "description": "编程智能体与 Claude Code 会话分析"
+        },
+        {
+          "id": "quota",
+          "name": "AI 用量与额度",
+          "description": "监控 Claude 等 AI 编程与聊天工具的额度"
+        },
+        {
+          "id": "transcription",
+          "name": "会议与语音转录",
+          "description": "本地会议记录、听写与音视频转录"
+        }
+      ]
     },
     {
       "id": "browser",
       "name": "浏览器",
       "icon": "🌐",
-      "description": "开源浏览器与网页工具"
+      "description": "开源浏览器与网页工具",
+      "children": [
+        {
+          "id": "general",
+          "name": "通用浏览器",
+          "description": "隐私、可定制与极简浏览器"
+        },
+        {
+          "id": "ai-browser",
+          "name": "AI 浏览器",
+          "description": "为 AI 智能体打造的内置代理浏览器"
+        },
+        {
+          "id": "router",
+          "name": "链接路由",
+          "description": "按规则把链接分发给不同浏览器"
+        }
+      ]
     },
     {
       "id": "security",
       "name": "安全与网络",
       "icon": "🔒",
-      "description": "防火墙、远程桌面、网络监控、传输工具"
+      "description": "防火墙、远程桌面、网络监控、传输工具",
+      "children": [
+        {
+          "id": "remote",
+          "name": "远程桌面与串流",
+          "description": "自托管远程桌面、内网穿透与游戏串流"
+        },
+        {
+          "id": "firewall",
+          "name": "防火墙与流量分析",
+          "description": "应用防火墙、流量监控与抓包分析"
+        },
+        {
+          "id": "vpn",
+          "name": "VPN 与隐私",
+          "description": "OpenVPN 客户端与 MAC 地址随机化"
+        },
+        {
+          "id": "file-transfer",
+          "name": "协议文件传输",
+          "description": "FTP/SFTP/S3/WebDAV 传输客户端"
+        },
+        {
+          "id": "malware",
+          "name": "系统安全与排查",
+          "description": "持久化监控、启动项检查与外设防护"
+        },
+        {
+          "id": "encryption",
+          "name": "文件加密",
+          "description": "本地文件与云盘透明加密"
+        },
+        {
+          "id": "auth",
+          "name": "密码与认证",
+          "description": "密码管理器与手机指纹认证"
+        }
+      ]
     },
     {
       "id": "utilities",
       "name": "实用小工具",
       "icon": "🧰",
-      "description": "文件传输、文件管理、格式转换等杂项工具"
+      "description": "文件传输、文件管理、格式转换等杂项工具",
+      "children": [
+        {
+          "id": "transfer",
+          "name": "文件互传",
+          "description": "局域网、安卓与跨设备文件传输"
+        },
+        {
+          "id": "sync",
+          "name": "同步与备份",
+          "description": "云盘同步、点对点同步与增量备份"
+        },
+        {
+          "id": "file-manager",
+          "name": "文件与压缩管理",
+          "description": "文件管理器、重复文件清理与压缩包工具"
+        },
+        {
+          "id": "android",
+          "name": "安卓投屏与控制",
+          "description": "在 Mac 上显示并控制安卓设备"
+        },
+        {
+          "id": "translate",
+          "name": "翻译与 OCR",
+          "description": "划词翻译、词典与图片文字识别"
+        },
+        {
+          "id": "voice",
+          "name": "听写与语音转写",
+          "description": "离线语音听写与语音转文字"
+        },
+        {
+          "id": "screenshot",
+          "name": "截图与录屏",
+          "description": "截图、标注、长截图与 GIF 录制"
+        },
+        {
+          "id": "download",
+          "name": "下载工具",
+          "description": "多协议、BT 与多线程断点续传下载"
+        },
+        {
+          "id": "quicklook",
+          "name": "快速预览扩展",
+          "description": "Quick Look 的代码、Markdown 与视频预览增强"
+        },
+        {
+          "id": "input-method",
+          "name": "输入法增强",
+          "description": "按应用切换输入法与离线中英文输入法"
+        },
+        {
+          "id": "keys",
+          "name": "按键与外设控制",
+          "description": "按键显示、键盘音效、触控板中键与 Touch Bar 定制"
+        },
+        {
+          "id": "boot",
+          "name": "启动盘制作",
+          "description": "制作 macOS 启动盘与刷写系统镜像"
+        },
+        {
+          "id": "desktop",
+          "name": "桌面美化",
+          "description": "视频壁纸与鼠标指针主题"
+        },
+        {
+          "id": "fun",
+          "name": "趣味小工具",
+          "description": "桌面宠物与键盘互动"
+        },
+        {
+          "id": "sys-tools",
+          "name": "系统小工具",
+          "description": "防休眠、更新检查、DNS 切换与进程查看"
+        },
+        {
+          "id": "life",
+          "name": "计算与生活",
+          "description": "计算器、取色器、习惯打卡与提词器"
+        }
+      ]
     },
     {
       "id": "design",
       "name": "设计与图像",
       "icon": "🎨",
-      "description": "图像处理、三维建模、截图与标注"
+      "description": "图像处理、三维建模、截图与标注",
+      "children": [
+        {
+          "id": "modeling",
+          "name": "三维建模与雕刻",
+          "description": "三维建模、参数化设计与数字雕刻"
+        },
+        {
+          "id": "painting",
+          "name": "绘画与动画",
+          "description": "数字绘画与手绘动画"
+        },
+        {
+          "id": "capture",
+          "name": "截图与标注",
+          "description": "截图、标注、OCR 与录屏"
+        },
+        {
+          "id": "compress",
+          "name": "图片压缩",
+          "description": "PNG/JPEG 无损压缩与批量压缩"
+        },
+        {
+          "id": "image-host",
+          "name": "图床上传",
+          "description": "拖拽上传图片到图床并复制链接"
+        },
+        {
+          "id": "photo",
+          "name": "照片管理",
+          "description": "本地图库管理与连拍选片"
+        },
+        {
+          "id": "image-tools",
+          "name": "图像处理与浏览",
+          "description": "AI 放大图片与瀑布流图片浏览"
+        },
+        {
+          "id": "diagram",
+          "name": "图表与流程图",
+          "description": "流程图、架构图与白板"
+        },
+        {
+          "id": "wallpaper",
+          "name": "动态壁纸",
+          "description": "制作随时间变化的 macOS 动态壁纸"
+        },
+        {
+          "id": "metadata",
+          "name": "元数据清理",
+          "description": "批量清除图片元数据保护隐私"
+        }
+      ]
     },
     {
       "id": "games",
       "name": "游戏",
       "icon": "🎮",
-      "description": "在 Mac 上玩游戏、运行其他平台游戏与模拟器的开源工具"
+      "description": "在 Mac 上玩游戏、运行其他平台游戏与模拟器的开源工具",
+      "children": [
+        {
+          "id": "emulator",
+          "name": "模拟器与兼容层",
+          "description": "在 Mac 上运行 iOS、PS4 与 Windows 游戏"
+        },
+        {
+          "id": "strategy",
+          "name": "策略与模拟经营",
+          "description": "即时战略、战棋与模拟经营游戏"
+        },
+        {
+          "id": "board",
+          "name": "棋牌对弈",
+          "description": "围棋棋盘与 SGF 棋谱编辑"
+        }
+      ]
     }
   ]
 }
