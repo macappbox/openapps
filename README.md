@@ -207,7 +207,7 @@
 | [CopyQ](https://github.com/hluk/CopyQ) | 带搜索、编辑和脚本功能的高级剪贴板管理器，保存历史记录随时粘贴 | `brew install --cask copyq` | C++ | GPL-3.0 | 13k | 2026-12-29 |
 | [Flycut](https://github.com/TermiT/Flycut) | 面向开发者的剪贴板历史工具，搜索并粘贴历史内容 | `brew install --cask flycut` | Objective-C | MIT | 2.7k | 2026-08-07 |
 | [Clipbara](https://github.com/mobrava/Clipbara) | 类 Paste 的剪贴板管理器，支持看板与 Quick Look 预览 | — | Swift | GPL-3.0 | 288 | 2026-12-26 |
-| [Pesty](https://github.com/momenbasel/pesty) | 类 Paste 的开源剪贴板管理器，底部滑出式面板 | — | Swift | MIT | 226 | 2026-12-29 |
+| [Pesty](https://github.com/momenbasel/pesty) | 类 Paste 的开源剪贴板管理器，底部滑出式面板 | — | Swift | MIT | 227 | 2026-12-29 |
 
 <a id="productivity-launcher"></a>
 
@@ -379,7 +379,7 @@
 | [Mac Sai](https://github.com/iliyami/MacSai) | Swift 6 编写的免费系统清理工具，扫描垃圾、大文件并提供应用卸载 | `brew install --cask mac-sai` | Swift | BSD-3-Clause | 2.3k | 2026-12-14 |
 | [Purge](https://github.com/jithin-sabu/purge-app) | 开源缓存清理工具，把文件移到废纸篓而不是直接删除 | `brew install --cask purge` | Swift | MIT | 2.3k | 2026-12-29 |
 | [ClearDisk](https://github.com/bysiber/cleardisk) | 可视化并清理 Xcode、node_modules 等开发者缓存 | — | Swift | MIT | 775 | 2026-09-10 |
-| [Fresher](https://github.com/AlexSergey/fresher) | 面向开发者的开源 macOS 磁盘清理工具，用通俗说明标出每个文件的占用与风险等级，覆盖 Xcode、Homebrew、npm、Cargo 等缓存，不联网、删除前逐项确认且可撤销 [官网](https://getfresher.app) | `brew install --cask alexsergey/tap/fresher` | Rust | MIT / Apache-2.0 | 556 | 2026-12-29 |
+| [Fresher](https://github.com/AlexSergey/fresher) | 面向开发者的开源 macOS 磁盘清理工具，用通俗说明标出每个文件的占用与风险等级，覆盖 Xcode、Homebrew、npm、Cargo 等缓存，不联网、删除前逐项确认且可撤销 [官网](https://getfresher.app) | `brew install --cask alexsergey/tap/fresher` | Rust | MIT / Apache-2.0 | 558 | 2026-12-29 |
 
 <a id="system-storage"></a>
 
@@ -441,7 +441,7 @@
 | [Zed](https://github.com/zed-industries/zed) | Rust 编写的高性能多人协作代码编辑器，内置 AI 辅助 [官网](https://zed.dev) | `brew install --cask zed` | Rust | GPL-3.0 / Apache-2.0 | 98k | 2026-12-29 |
 | [VSCodium](https://github.com/VSCodium/vscodium) | 去掉微软品牌与遥测的 VS Code 构建 [官网](https://vscodium.com/) | `brew install --cask vscodium` | Shell | MIT | 35k | 2026-12-30 |
 | [CodeEdit](https://github.com/CodeEditApp/CodeEdit) | 原生 macOS 代码编辑器，目标是替代臃肿的 Electron 编辑器 | `brew install --cask codeedit` | Swift | MIT | 23k | 2026-10-17 |
-| [Winc](https://github.com/DEEIX-AI/Winc) | 用 Rust 与自研 CPUI 界面库打造的轻量桌面代码编辑器，约 0.1 秒启动、可流畅打开 GB 级大文件，内置 LSP、Git、终端、Markdown/PDF 预览与 SSH 远程 [官网](https://winc.si/) | `brew install --cask winc` | Rust | GPL-3.0 | 8.7k | 2026-12-30 |
+| [Winc](https://github.com/DEEIX-AI/Winc) | 用 Rust 与自研 CPUI 界面库打造的轻量桌面代码编辑器，约 0.1 秒启动、可流畅打开 GB 级大文件，内置 LSP、Git、终端、Markdown/PDF 预览与 SSH 远程 [官网](https://winc.si/) | `brew install --cask winc` | Rust | GPL-3.0 | 8.8k | 2026-12-30 |
 | [MacVim](https://github.com/macvim-dev/macvim) | Vim 的 macOS 图形版，完整支持 Vim 生态与插件 [官网](https://macvim.org) | `brew install macvim` | Vim Script | Vim | 7.9k | 2026-12-25 |
 | [VimR](https://github.com/qvacua/vimr) | macOS 上的 Neovim 图形前端 | `brew install --cask vimr` | Swift | MIT | 7.0k | 2026-12-10 |
 | [SubEthaEdit](https://github.com/subethaedit/SubEthaEdit) | 支持多人实时协作的纯文本编辑器，适合结对编程与同步写作 | `brew install --cask subethaedit` | Objective-C | MIT | 1.4k | 2026-11-29 |
@@ -457,7 +457,7 @@
 | [Tabby](https://github.com/Eugeny/tabby) | 跨平台终端，内置 SSH 连接、标签分屏与高度自定义 [官网](https://tabby.sh) | `brew install --cask tabby` | TypeScript | MIT | 76k | 2026-12-23 |
 | [Alacritty](https://github.com/alacritty/alacritty) | 基于 OpenGL 的高性能跨平台终端模拟器 | `brew install --cask alacritty` | Rust | Apache-2.0 | 67k | 2026-12-20 |
 | ✨ [Ghostty](https://github.com/ghostty-org/ghostty) | 由 Zig 编写的快速、原生、跨平台终端模拟器，原生支持 macOS [官网](https://ghostty.org) | `brew install --cask ghostty` | Zig | MIT | 66k | 2026-12-30 |
-| [kitty](https://github.com/kovidgoyal/kitty) | 基于 GPU 加速的终端模拟器，支持图片显示、连字与分屏布局 [官网](https://sw.kovidgoyal.net/kitty/) | `brew install --cask kitty` | Go | GPL-3.0 | 36k | 2026-12-29 |
+| [kitty](https://github.com/kovidgoyal/kitty) | 基于 GPU 加速的终端模拟器，支持图片显示、连字与分屏布局 [官网](https://sw.kovidgoyal.net/kitty/) | `brew install --cask kitty` | Go | GPL-3.0 | 36k | 2026-12-30 |
 | [WezTerm](https://github.com/wezterm/wezterm) | Rust 编写的跨平台终端与多路复用器，配置能力极强 | `brew install --cask wezterm` | Rust | MIT | 30k | 2026-12-28 |
 | [cmux](https://github.com/manaflow-ai/cmux) | 基于 Ghostty 的 macOS 终端，支持垂直标签和任务通知 [官网](https://cmux.com) | `brew install --cask cmux` | Swift | GPL-3.0 | 29k | 2026-12-30 |
 | [Wave](https://github.com/wavetermdev/waveterm) | 开源终端，内置文件预览、网页浏览与 AI 助手 [官网](https://waveterm.dev) | `brew install --cask wave` | Go | Apache-2.0 | 23k | 2026-12-23 |
@@ -474,7 +474,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [CC-Switch](https://github.com/farion1231/cc-switch) | 管理和切换 Claude Code、Codex、OpenCode 等 AI 编程助手的配置与账号 | `brew install --cask cc-switch` | Rust | MIT | 165k | 2026-12-30 |
 | [Muxy](https://github.com/muxy-app/muxy) | 管理 AI 编程会话的图形终端，支持分屏与 Git 集成 | — | Rust | Apache-2.0 | 2.4k | 2026-12-30 |
-| [Runner](https://github.com/yicheng47/runner) | 让 Claude Code、Codex 等命令行智能体在同一任务上协作的工作台 | — | Rust | MIT | 695 | 2026-12-30 |
+| [Runner](https://github.com/yicheng47/runner) | 让 Claude Code、Codex 等命令行智能体在同一任务上协作的工作台 | — | Rust | MIT | 696 | 2026-12-30 |
 | [Calyx](https://github.com/yuuichieguchi/Calyx) | 并行运行与看管多个编程智能体的原生终端 | `brew install --cask calyx` | Swift | MIT | 376 | 2026-12-24 |
 
 <a id="developer-database"></a>
@@ -531,8 +531,8 @@
 
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Insomnia](https://github.com/Kong/insomnia) | REST、GraphQL 与 gRPC 的接口调试客户端 | `brew install --cask insomnia` | TypeScript | Apache-2.0 | 40k | 2026-12-29 |
-| [MQTTX](https://github.com/emqx/MQTTX) | MQTT 5.0 桌面客户端，调试物联网消息很方便 | `brew install --cask mqttx` | TypeScript | Apache-2.0 | 5.1k | 2026-12-29 |
+| [Insomnia](https://github.com/Kong/insomnia) | REST、GraphQL 与 gRPC 的接口调试客户端 | `brew install --cask insomnia` | TypeScript | Apache-2.0 | 40k | 2026-12-30 |
+| [MQTTX](https://github.com/emqx/MQTTX) | MQTT 5.0 桌面客户端，调试物联网消息很方便 | `brew install --cask mqttx` | TypeScript | Apache-2.0 | 5.1k | 2026-12-30 |
 | [HTTP Toolkit](https://github.com/httptoolkit/httptoolkit-desktop) | 拦截、调试和模拟 HTTP(S) 请求的跨平台抓包工具，带图形界面 | `brew install --cask http-toolkit` | TypeScript | AGPL-3.0 | 746 | 2026-12-23 |
 
 <a id="developer-mobile"></a>
@@ -546,7 +546,7 @@
 | [Xcodes](https://github.com/XcodesOrg/XcodesApp) | 一键安装并在多个 Xcode 版本之间切换 | — | Swift | MIT | 8.7k | 2026-11-24 |
 | [MiniSim](https://github.com/okwasniewski/MiniSim) | 菜单栏里快速启动 iOS 与 Android 模拟器 [官网](https://www.minisim.app/) | `brew install --cask minisim` | Swift | MIT | 3.2k | 2026-12-07 |
 | [Asset Catalog Tinkerer](https://github.com/insidegui/AssetCatalogTinkerer) | 打开 .car 资源目录，浏览并导出其中的图片与图标资源 | `brew install --cask asset-catalog-tinkerer` | Swift | BSD-2-Clause | 2.9k | 2026-04-27 |
-| [Device Hub Pro](https://github.com/gitemre/device-hub-pro) | 镜像、控制与测试安卓模拟器、手机和 iOS 模拟器 | — | Swift | MIT | 225 | 2026-12-23 |
+| [Device Hub Pro](https://github.com/gitemre/device-hub-pro) | 镜像、控制与测试安卓模拟器、手机和 iOS 模拟器 | — | Swift | MIT | 226 | 2026-12-23 |
 
 <a id="developer-reverse"></a>
 
@@ -621,7 +621,7 @@
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
 | ✨ [IINA](https://github.com/iina/iina) | 为 macOS 打造的现代视频播放器，基于 mpv，界面原生 [官网](https://iina.io) | `brew install --cask iina` | Swift | GPL-3.0 | 48k | 2026-12-29 |
-| [Kazumi](https://github.com/Predidit/Kazumi) | 基于自定义规则的番剧采集与在线观看应用，支持弹幕 | — | Dart | GPL-3.0 | 47k | 2026-12-28 |
+| [Kazumi](https://github.com/Predidit/Kazumi) | 基于自定义规则的番剧采集与在线观看应用，支持弹幕 | — | Dart | GPL-3.0 | 47k | 2026-12-30 |
 | [Kodi](https://github.com/xbmc/xbmc) | 老牌家庭影院与媒体中心 [官网](https://kodi.tv/) | `brew install --cask kodi` | C++ | GPL-2.0 | 22k | 2026-12-30 |
 | [VLC](https://github.com/videolan/vlc) | 老牌开源跨平台多媒体播放器，几乎支持所有格式 [官网](https://www.videolan.org/vlc/) | `brew install --cask vlc` | C | GPL-2.0 | 21k | 2026-12-29 |
 | [WWDC](https://github.com/insidegui/WWDC) | 非官方的 WWDC 应用，可观看与下载历年开发者大会视频 | `brew install --cask wwdc` | Swift | BSD-2-Clause | 8.7k | 2026-06-17 |
@@ -638,7 +638,7 @@
 | [YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 第三方网易云音乐桌面客户端，界面清爽 [官网](https://yesplaymusic.0xtangerine.com) | `brew install --cask yesplaymusic` | Go | GPL-3.0 | 34k | 2026-12-29 |
 | [Spotifast](https://github.com/crmne/spotifast) | Rust 写的原生 Spotify 客户端，启动快、占用低 [官网](https://spotifast.rocks) | — | Rust | MIT | 13k | 2026-12-29 |
 | [ytm-rs](https://github.com/grapedjuice/ytm-rs) | 原生 YouTube Music 桌面客户端，带全局媒体键支持 [官网](https://grapedjuice.github.io/ytm-rs) | — | Rust | GPL-3.0 | 7.1k | 2026-12-30 |
-| [Clementine](https://github.com/clementine-player/Clementine) | 音乐播放器与曲库管理工具 [官网](https://www.clementine-player.org/) | `brew install --cask clementine` | C++ | GPL-3.0 | 4.3k | 2026-12-29 |
+| [Clementine](https://github.com/clementine-player/Clementine) | 音乐播放器与曲库管理工具 [官网](https://www.clementine-player.org/) | `brew install --cask clementine` | C++ | GPL-3.0 | 4.3k | 2026-12-30 |
 | [Kaset](https://github.com/sozercan/kaset) | 原生的 YouTube Music 客户端 | — | Swift | MIT | 2.8k | 2026-12-29 |
 | [Petrichor](https://github.com/kushalpandya/Petrichor) | 离线音乐播放器，支持多种格式、歌词与播放列表 | `brew install --cask petrichor` | Swift | MIT | 1.8k | 2026-12-22 |
 | [Cog](https://github.com/losnoco/Cog) | 轻巧的无损音频播放器 [官网](https://cogx.org/) | — | C | GPL-2.0 | 1.1k | 2026-12-24 |
@@ -653,7 +653,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [LyricsX](https://github.com/ddddxxx/LyricsX) | 为 Apple Music、Spotify 匹配并显示滚动歌词的菜单栏应用 | `brew install --cask lyricsx` | Swift | MPL-2.0 | 5.3k | 2026-07-22 |
 | [SpotMenu](https://github.com/kmikiy/SpotMenu) | 在菜单栏控制 Spotify 与 Apple Music 播放 | `brew install --cask spotmenu` | Swift | MIT | 3.1k | 2026-12-26 |
-| [Lyrimuse](https://github.com/Yudaotor/lyrimuse) | 逐字同步歌词应用，支持 Apple Music、Spotify、QQ 音乐、网易云 | — | Swift | GPL-3.0 | 639 | 2026-12-29 |
+| [Lyrimuse](https://github.com/Yudaotor/lyrimuse) | 逐字同步歌词应用，支持 Apple Music、Spotify、QQ 音乐、网易云 | — | Swift | GPL-3.0 | 640 | 2026-12-30 |
 
 <a id="media-recording"></a>
 
@@ -689,7 +689,7 @@
 
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LosslessCut](https://github.com/mifi/lossless-cut) | 不重新编码即可无损剪切、合并音视频文件 | `brew install --cask losslesscut` | TypeScript | GPL-2.0 | 48k | 2026-12-16 |
+| [LosslessCut](https://github.com/mifi/lossless-cut) | 不重新编码即可无损剪切、合并音视频文件 | `brew install --cask losslesscut` | TypeScript | GPL-2.0 | 48k | 2026-12-30 |
 | [Audacity](https://github.com/audacity/audacity) | 多轨音频编辑与录音软件，适合播客与简单剪辑 [官网](https://www.audacityteam.org) | `brew install --cask audacity` | C++ | GPL-3.0 | 20k | 2026-12-29 |
 | [Palmier Pro](https://github.com/palmier-io/palmier-pro) | 为 AI 生成素材打造的 macOS 视频剪辑器 [官网](https://palmier.io) | `brew install --cask palmier-pro` | Swift | GPL-3.0 | 15k | 2026-12-22 |
 
@@ -753,7 +753,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [Joplin](https://github.com/laurent22/joplin) | 端到端加密的笔记与待办应用，支持自建同步服务 [官网](https://joplinapp.org) | `brew install --cask joplin` | TypeScript | AGPL-3.0 | 58k | 2026-12-30 |
 | ✨ [Logseq](https://github.com/logseq/logseq) | 面向知识管理的双链大纲笔记工具，支持本地 Markdown 文件 [官网](https://logseq.com) | `brew install --cask logseq` | Clojure | AGPL-3.0 | 46k | 2026-12-30 |
-| [Notesnook](https://github.com/streetwriters/notesnook) | 端到端加密的笔记应用，Evernote 的替代品 [官网](https://notesnook.com) | `brew install --cask notesnook` | TypeScript | GPL-3.0 | 15k | 2026-12-29 |
+| [Notesnook](https://github.com/streetwriters/notesnook) | 端到端加密的笔记应用，Evernote 的替代品 [官网](https://notesnook.com) | `brew install --cask notesnook` | TypeScript | GPL-3.0 | 15k | 2026-12-30 |
 | [NoteGen](https://github.com/codexu/note-gen) | 本地优先的 Markdown 笔记应用，用 AI 把零散信息整理成结构化文档 | — | TypeScript | GPL-3.0 | 13k | 2026-12-27 |
 | [FSNotes](https://github.com/glushchenko/fsnotes) | macOS 上的纯文本与 Markdown 笔记管理器 | `brew install --cask fsnotes` | Swift | MIT | 7.7k | 2026-12-26 |
 | [Standard Notes](https://github.com/standardnotes/app) | 端到端加密的笔记应用，跨设备同步，注重长期数据安全与隐私 | `brew install --cask standard-notes` | TypeScript | AGPL-3.0 | 6.8k | 2026-12-29 |
@@ -769,7 +769,7 @@
 
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Zotero](https://github.com/zotero/zotero) | 文献管理与引文工具，学术写作必备 [官网](https://www.zotero.org) | `brew install --cask zotero` | JavaScript | AGPL-3.0 | 16k | 2026-12-29 |
+| [Zotero](https://github.com/zotero/zotero) | 文献管理与引文工具，学术写作必备 [官网](https://www.zotero.org) | `brew install --cask zotero` | JavaScript | AGPL-3.0 | 16k | 2026-12-30 |
 | [Zettlr](https://github.com/Zettlr/Zettlr) | 面向学术写作的 Markdown 编辑器，支持引用与导出 [官网](https://www.zettlr.com/) | `brew install --cask zettlr` | TypeScript | GPL-3.0 | 14k | 2026-12-29 |
 | [Pagekin](https://github.com/EthanYoQ/Pagekin) | 免费的 AI 小说写作工具，适合长篇与网文创作 | — | TypeScript | GPL-3.0 | 4.0k | 2026-12-30 |
 
@@ -783,8 +783,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [Koodo Reader](https://github.com/koodo-reader/koodo-reader) | 电子书管理与阅读器，多格式、可同步 [官网](https://koodoreader.com) | `brew install --cask koodo-reader` | JavaScript | AGPL-3.0 | 29k | 2026-12-30 |
 | [Readest](https://github.com/readest/readest) | 现代电子书阅读器，支持 EPUB、PDF、笔记与多端同步 [官网](https://readest.com) | `brew install --cask readest` | TypeScript | AGPL-3.0 | 28k | 2026-12-30 |
-| [calibre](https://github.com/kovidgoyal/calibre) | 电子书管理与格式转换工具，支持书库同步到设备 [官网](https://calibre-ebook.com) | `brew install --cask calibre` | Python | GPL-3.0 | 27k | 2026-12-29 |
-| [Torto](https://github.com/TortoTech/torto) | 本地优先的开源电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、CBZ 等格式，提供专注模式、高亮批注与 WebDAV 同步，可选接入 AI 翻译与排版 [官网](https://tortotech.github.io/) | — | Rust | AGPL-3.0-only | 363 | 2026-12-29 |
+| [calibre](https://github.com/kovidgoyal/calibre) | 电子书管理与格式转换工具，支持书库同步到设备 [官网](https://calibre-ebook.com) | `brew install --cask calibre` | Python | GPL-3.0 | 27k | 2026-12-30 |
+| [Torto](https://github.com/TortoTech/torto) | 本地优先的开源电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、CBZ 等格式，提供专注模式、高亮批注与 WebDAV 同步，可选接入 AI 翻译与排版 [官网](https://tortotech.github.io/) | — | Rust | AGPL-3.0-only | 374 | 2026-12-29 |
 
 <a id="notes-rss"></a>
 
@@ -826,7 +826,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [Mailspring](https://github.com/Foundry376/Mailspring) | 界面现代的开源邮件客户端，支持统一收件箱与邮件追踪 [官网](https://getmailspring.com) | `brew install --cask mailspring` | TypeScript | GPL-3.0 | 18k | 2026-12-24 |
 | [ElectronMail](https://github.com/vladimiry/ElectronMail) | ProtonMail 的第三方桌面客户端 | `brew install --cask electronmail` | TypeScript | GPL-3.0 | 1.7k | 2026-12-16 |
-| [Thunderbird](https://github.com/thunderbird/thunderbird-desktop) | Mozilla 出品的开源邮件客户端，支持多账户、日历与扩展 [官网](https://www.thunderbird.net) | `brew install --cask thunderbird` | JavaScript | MPL-2.0 | 309 | 2026-12-29 |
+| [Thunderbird](https://github.com/thunderbird/thunderbird-desktop) | Mozilla 出品的开源邮件客户端，支持多账户、日历与扩展 [官网](https://www.thunderbird.net) | `brew install --cask thunderbird` | JavaScript | MPL-2.0 | 310 | 2026-12-29 |
 | [GigaMail](https://github.com/adecubed/gigamail) | 把 Gmail、Outlook 与任意 IMAP 邮箱汇入统一收件箱的开源桌面邮件客户端，可让 Claude、ChatGPT 等 AI 智能体搜索、起草邮件，发送前须经你确认 [官网](https://gigamail.ai) | — | Python | AGPL-3.0 | 55 | 2026-12-29 |
 
 <a id="communication-im"></a>
@@ -924,7 +924,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [Quotio](https://github.com/nguyenphutrong/quotio) | 在菜单栏统一查看和管理多个 AI 账号的用量配额 [官网](https://www.quotio.dev) | — | Rust | MIT | 4.9k | 2026-12-29 |
 | [Claude Usage Tracker](https://github.com/hamed-elfayome/Claude-Usage-Tracker) | 菜单栏实时显示 Claude 的用量与限额，快超额时提醒 [官网](https://claudetracker.com) | — | Swift | MIT | 3.9k | 2026-12-20 |
-| [Pulse](https://github.com/qunqin24/Pulse) | 实时查看 Claude Code、Codex、Cursor 等 AI 编程工具的剩余额度 | — | Swift | Apache-2.0 | 714 | 2026-12-30 |
+| [Pulse](https://github.com/qunqin24/Pulse) | 实时查看 Claude Code、Codex、Cursor 等 AI 编程工具的剩余额度 | — | Swift | Apache-2.0 | 715 | 2026-12-30 |
 | [Usage4Claude](https://github.com/f-is-h/Usage4Claude) | 实时监控 Claude 各时间窗口与套餐的用量额度 | — | Swift | MIT | 427 | 2026-12-17 |
 
 <a id="ai-transcription"></a>
@@ -1154,7 +1154,7 @@
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Kap](https://github.com/wulkano/kap) ⏳ | 开源的屏幕录制工具，擅长导出 GIF 与多种视频格式 | `brew install --cask kap` | TypeScript | MIT | 19k | 2024-11-12 |
-| [Snapzy](https://github.com/duongductrong/Snapzy) | 原生截图与录屏工具，自带标注和美化 [官网](https://snapzy.app) | `brew install --cask snapzy` | Swift | BSD-3-Clause | 3.8k | 2026-12-29 |
+| [Snapzy](https://github.com/duongductrong/Snapzy) | 原生截图与录屏工具，自带标注和美化 [官网](https://snapzy.app) | `brew install --cask snapzy` | Swift | BSD-3-Clause | 3.8k | 2026-12-30 |
 | [Screendrop](https://github.com/fayazara/Screendrop) | 原生截图与录屏工具，一键生成可分享的链接，自带服务可自建，Loom 的替代品 | `brew install --cask screendrop` | Swift | CC0-1.0 | 2.7k | 2026-12-25 |
 
 <a id="utilities-download"></a>
@@ -1165,7 +1165,7 @@
 
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Gopeed](https://github.com/GopeedLab/gopeed) | 支持 HTTP、BT、磁力链的多协议下载器 [官网](https://gopeed.com) | `brew install gopeed` | Go | GPL-3.0 | 31k | 2026-12-29 |
+| [Gopeed](https://github.com/GopeedLab/gopeed) | 支持 HTTP、BT、磁力链的多协议下载器 [官网](https://gopeed.com) | `brew install gopeed` | Go | GPL-3.0 | 31k | 2026-12-30 |
 | [Prism](https://github.com/FortoGraphy/prism-download-manager) | 多线程下载管理器，支持断点续传，最高可拆分 32 个连接加速 | — | Rust | MIT | 7.9k | 2026-12-29 |
 | [Harbor](https://github.com/thsnkhn/harbor) | 原生下载管理器，支持直链、磁力与 BT 种子 | — | Swift | GPL-3.0 | 856 | 2026-12-29 |
 
@@ -1190,7 +1190,7 @@
 
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Input Source Pro](https://github.com/runjuu/InputSourcePro) | 按应用自动切换输入法，多语言用户的救星 [官网](https://inputsource.pro) | `brew install --cask input-source-pro` | Swift | GPL-3.0 | 3.8k | 2026-12-27 |
+| [Input Source Pro](https://github.com/runjuu/InputSourcePro) | 按应用自动切换输入法，多语言用户的救星 [官网](https://inputsource.pro) | `brew install --cask input-source-pro` | Swift | GPL-3.0 | 3.8k | 2026-12-30 |
 | [知意输入法](https://github.com/dd1000001000/zhiyi_ime_mac) | 开源、离线、懂上文的中英文输入法，按光标前文字推荐候选，支持全拼、双拼、五笔、注音、粤拼与繁体，可导入形码码表，需 macOS 14+ 与 Apple 芯片 [官网](https://dd1000001000.github.io/zhiyi_ime/) | — | C++ | GPL-3.0 | 12 | 2026-12-27 |
 
 <a id="utilities-keys"></a>
@@ -1279,7 +1279,7 @@
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | 开源参数化 3D 建模工具 [官网](https://www.freecad.org/) | `brew install --cask freecad` | C++ | LGPL-2.1 | 37k | 2026-12-30 |
-| [Blender](https://github.com/blender/blender) | 开源的三维建模、动画与渲染套件，macOS 上有原生版本 [官网](https://www.blender.org) | `brew install --cask blender` | C++ | GPL-3.0 | 25k | 2026-12-29 |
+| [Blender](https://github.com/blender/blender) | 开源的三维建模、动画与渲染套件，macOS 上有原生版本 [官网](https://www.blender.org) | `brew install --cask blender` | C++ | GPL-3.0 | 25k | 2026-12-30 |
 | [SculptForge](https://github.com/islandmed/SculptForge) | 开源数字雕刻应用，风格类似 ZBrush，支持细分曲面与 SubTool | — | C++ | GPL-3.0 | 946 | 2026-12-30 |
 
 <a id="design-painting"></a>
@@ -1335,7 +1335,7 @@
 
 | 应用 | 简介 | 安装 | 语言 | 许可证 | ⭐ Star | 最近提交 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Lap](https://github.com/julyx10/lap) | 离线优先的照片管理器，适合整理本地大型图库 | `brew install --cask lap` | Rust | GPL-3.0 | 5.0k | 2026-12-29 |
+| [Lap](https://github.com/julyx10/lap) | 离线优先的照片管理器，适合整理本地大型图库 | `brew install --cask lap` | Rust | GPL-3.0 | 5.0k | 2026-12-30 |
 | [Sift](https://github.com/dashaansinghvi/sift) | 免费的 Mac 选片应用，按拍摄瞬间把连拍照片与视频分组，一个键丢掉整组、一个键只留最佳帧，本地处理、无需账号、不修改原片 [官网](https://dashaansinghvi.github.io/sift/) | — | Swift | MIT | 2 | 2026-12-27 |
 
 <a id="design-image-tools"></a>
@@ -1395,7 +1395,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [shadPS4](https://github.com/shadps4-emu/shadPS4) | 用 C++ 编写的 PlayStation 4 模拟器，可在 macOS 上运行 PS4 游戏（需自备固件与游戏） | — | C++ | GPL-2.0 | 35k | 2026-12-29 |
 | ✨ [PlayCover](https://github.com/PlayCover/PlayCover) | 在 Apple Silicon Mac 上运行 iOS 应用与游戏，支持键鼠和手柄 [官网](https://playcover.io) | — | Swift | GPL-3.0 | 12k | 2026-10-22 |
-| [Whisky](https://github.com/frankea/Whisky) | 在 macOS 上运行 Windows 应用与游戏的 Wine 图形前端 | `brew install --cask whisky` | Swift | GPL-3.0 | 1.3k | 2026-12-21 |
+| [Whisky](https://github.com/frankea/Whisky) | 在 macOS 上运行 Windows 应用与游戏的 Wine 图形前端 | `brew install --cask whisky` | Swift | GPL-3.0 | 1.3k | 2026-12-30 |
 
 <a id="games-strategy"></a>
 
@@ -1428,7 +1428,7 @@
 | 二级分类 | 97 |
 | 编辑精选 | 18 |
 | 可通过 Homebrew 安装 | 222 |
-| Star 总数 | 4,627,470 |
+| Star 总数 | 4,627,970 |
 | 原生语言（Swift / ObjC / C / C++）实现 | 189 |
 | 超过一年未提交 | 9 |
 | 元数据同步时间 | 2026-12-30 |
